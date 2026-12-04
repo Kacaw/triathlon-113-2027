@@ -5,87 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="2027 113課表" />
-  <title>2027 113 鐵人三項｜訓練實績與 16 週週期儀表板</title>
+  <title>2027 113 鐵人三項｜Intervals.icu 實績與 16 週週期儀表板</title>
   <style>
     :root {
-      --bg: #0b1120;
-      --surface: #111827;
-      --surface-2: #1e293b;
-      --border: #334155;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --swim: #06b6d4;
-      --bike: #22c55e;
-      --run: #f97316;
-      --tss: #60a5fa;
-      --ctl: #facc15;
-      --race-a: #ef4444;
-      --race-b: #a855f7;
-      --race-c: #eab308;
-      --deload: #38bdf8;
+      --bg: #0b1120; --surface: #111827; --surface-2: #1e293b; --border: #334155;
+      --text: #f1f5f9; --muted: #94a3b8;
+      --swim: #06b6d4; --bike: #22c55e; --run: #f97316;
+      --tss: #60a5fa; --ctl: #facc15;
+      --race-a: #ef4444; --race-b: #a855f7; --race-c: #eab308; --deload: #38bdf8;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
+      background: var(--bg); color: var(--text); line-height: 1.55;
     }
-    .container {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 20px 14px 64px;
-    }
+    .container { max-width: 1320px; margin: 0 auto; padding: 20px 14px 64px; }
     header {
       background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 55%, #0c4a6e 100%);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 22px 22px;
-      margin-bottom: 20px;
+      border: 1px solid var(--border); border-radius: 18px; padding: 22px; margin-bottom: 20px;
     }
-    .header-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
+    .header-top { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px; }
     header h1 { margin: 0 0 6px; font-size: 1.6rem; }
     header p { margin: 0; color: #cbd5e1; font-size: 0.9rem; }
     .sync-pill {
-      background: rgba(15, 23, 42, 0.72);
-      border: 1px solid rgba(56, 189, 248, 0.45);
-      color: #7dd3fc;
-      border-radius: 999px;
-      padding: 6px 14px;
-      font-size: 0.78rem;
-      white-space: nowrap;
+      background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #7dd3fc; border-radius: 999px; padding: 6px 14px; font-size: 0.78rem; white-space: nowrap;
     }
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-      gap: 10px;
-      margin-top: 18px;
-    }
-    .kpi {
-      background: rgba(15, 23, 42, 0.8);
-      border: 1px solid rgba(148, 163, 184, 0.25);
-      border-radius: 12px;
-      padding: 12px 14px;
-    }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-top: 18px; }
+    .kpi { background: rgba(15, 23, 42, 0.8); border: 1px solid rgba(148, 163, 184, 0.25); border-radius: 12px; padding: 12px 14px; }
     .kpi .label { font-size: 0.76rem; color: var(--muted); }
     .kpi .val { font-size: 1.15rem; font-weight: 700; margin-top: 4px; }
     .kpi .sub { font-size: 0.78rem; color: #cbd5e1; margin-top: 2px; }
-
-    .badge {
-      display: inline-block;
-      padding: 2px 8px;
-      border-radius: 999px;
-      font-size: 0.72rem;
-      font-weight: 700;
-      vertical-align: middle;
-    }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; vertical-align: middle; }
     .b-a { background: rgba(239, 68, 68, 0.2); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.5); }
     .b-b { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; border: 1px solid rgba(168, 85, 247, 0.5); }
     .b-c { background: rgba(234, 179, 8, 0.2); color: #fde047; border: 1px solid rgba(234, 179, 8, 0.5); }
@@ -95,93 +47,26 @@
     .b-p2 { background: rgba(34, 197, 94, 0.18); color: #86efac; }
     .b-p3 { background: rgba(249, 115, 22, 0.18); color: #fdba74; }
     .b-p4 { background: rgba(239, 68, 68, 0.18); color: #fca5a5; }
-
-    .section {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 18px 18px;
-      margin-bottom: 18px;
-    }
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
+    .section { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 18px; margin-bottom: 18px; }
+    .section-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
     .section h2 { margin: 0; font-size: 1.15rem; }
-    .race-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 12px;
-    }
-    .race-card {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-      border-left: 4px solid var(--race-a);
-    }
+    .race-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    .race-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 14px; border-left: 4px solid var(--race-a); }
     .race-card.b-race { border-left-color: var(--race-b); }
     .race-card.c-race { border-left-color: var(--race-c); }
     .race-card h3 { margin: 6px 0 5px; font-size: 1rem; }
     .race-card p { margin: 0; font-size: 0.86rem; color: #cbd5e1; }
-
     .tabs { display: flex; flex-wrap: wrap; gap: 7px; }
-    .tab-btn {
-      background: var(--surface-2);
-      color: #cbd5e1;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 6px 12px;
-      font-size: 0.81rem;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .tab-btn:hover { border-color: #64748b; color: #fff; }
-    .tab-btn.active {
-      background: #2563eb;
-      border-color: #3b82f6;
-      color: #fff;
-      font-weight: 600;
-    }
-
+    .tab-btn { background: var(--surface-2); color: #cbd5e1; border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; font-size: 0.81rem; cursor: pointer; }
+    .tab-btn.active { background: #2563eb; border-color: #3b82f6; color: #fff; font-weight: 600; }
     .chart-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 4px; }
-    .legend {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 10px;
-      font-size: 0.8rem;
-      color: #cbd5e1;
-    }
+    .legend { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 10px; font-size: 0.8rem; color: #cbd5e1; }
     .legend span { display: inline-flex; align-items: center; gap: 5px; }
     .dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
-
     .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 12px; }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.8rem;
-      min-width: 1080px;
-    }
-    th, td {
-      border-bottom: 1px solid #1f2937;
-      padding: 9px 7px;
-      text-align: left;
-      vertical-align: top;
-    }
-    th {
-      background: #0f172a;
-      color: #cbd5e1;
-      font-weight: 600;
-      position: sticky;
-      top: 0;
-      z-index: 1;
-    }
-    tr:hover td { background: rgba(30, 41, 59, 0.55); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.8rem; min-width: 1080px; }
+    th, td { border-bottom: 1px solid #1f2937; padding: 9px 7px; text-align: left; vertical-align: top; }
+    th { background: #0f172a; color: #cbd5e1; font-weight: 600; position: sticky; top: 0; z-index: 1; }
     tr.is-hist td { background: rgba(15, 23, 42, 0.45); }
     tr.is-deload td { background: rgba(56, 189, 248, 0.06); }
     tr.is-race td { background: rgba(168, 85, 247, 0.08); }
@@ -193,50 +78,16 @@
     .tag-bike { color: #86efac; font-weight: 700; }
     .tag-run { color: #fdba74; font-weight: 700; }
     .tag-rest { color: #64748b; }
-    .mini-tss {
-      display: inline-block;
-      font-size: 0.69rem;
-      color: #93c5fd;
-      background: rgba(59, 130, 246, 0.14);
-      padding: 0 4px;
-      border-radius: 4px;
-      margin-left: 2px;
-    }
-    .act-box {
-      margin-top: 5px;
-      padding-top: 4px;
-      border-top: 1px dashed #334155;
-      color: #e2e8f0;
-      font-size: 0.76rem;
-    }
+    .mini-tss { display: inline-block; font-size: 0.69rem; color: #93c5fd; background: rgba(59, 130, 246, 0.14); padding: 0 4px; border-radius: 4px; margin-left: 2px; }
+    .act-box { margin-top: 5px; padding-top: 4px; border-top: 1px dashed #334155; color: #e2e8f0; font-size: 0.76rem; }
     .done-check { transform: scale(1.12); cursor: pointer; accent-color: #22c55e; }
     tr.row-done td { opacity: 0.52; }
-
-    .ref-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 14px;
-    }
-    .ref-card {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
-    }
+    .ref-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+    .ref-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
     .ref-card h3 { margin: 0 0 8px; font-size: 0.96rem; }
     .ref-card ul { margin: 0; padding-left: 18px; color: #cbd5e1; font-size: 0.84rem; }
     .ref-card li { margin-bottom: 5px; }
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.78rem;
-      margin-top: 22px;
-    }
-    @media print {
-      body { background: #fff; color: #111; }
-      header, .section, .race-card, .ref-card { background: #fff; border-color: #cbd5e1; color: #111; }
-      .tabs, .done-check { display: none; }
-    }
+    footer { text-align: center; color: var(--muted); font-size: 0.78rem; margin-top: 22px; }
   </style>
 </head>
 <body>
@@ -245,7 +96,7 @@
       <div class="header-top">
         <div>
           <h1>2027 113 鐵人三項｜訓練實績與 16 週週期儀表板</h1>
-          <p>整合 GoldenCheetah 歷史實績（2026/09/07 起）＋ 16 週極簡高效率週期規劃（至 2027/03/27 113 賽日）</p>
+          <p>自動同步 Intervals.icu（Coros ＋ MyWhoosh）實績 ＋ 16 週極簡高效率週期規劃</p>
         </div>
         <div class="sync-pill" id="syncPill"></div>
       </div>
@@ -253,9 +104,7 @@
     </header>
 
     <section class="section">
-      <div class="section-head">
-        <h2>三場賽事定位與銜接策略</h2>
-      </div>
+      <div class="section-head"><h2>三場賽事定位與銜接策略</h2></div>
       <div class="race-grid">
         <div class="race-card b-race">
           <span class="badge b-b">B 級賽事｜賽前 5 週（W11）</span>
@@ -280,7 +129,7 @@
         <h2>訓練趨勢總覽（過去實績 ⇄ 未來 16 週規劃）</h2>
         <div class="tabs" id="chartModeTabs">
           <button class="tab-btn active" data-mode="hours">各單項每週時數（小時）</button>
-          <button class="tab-btn" data-mode="tss">每週 TriScore (TSS) 與 CTL 趨勢</button>
+          <button class="tab-btn" data-mode="tss">每週 Load / TSS 與 CTL 趨勢</button>
         </div>
       </div>
       <div class="legend" id="chartLegend"></div>
@@ -288,13 +137,13 @@
         <svg id="mainChart" viewBox="0 0 1240 330" width="100%" style="min-width:920px;display:block;"></svg>
       </div>
       <div id="chartTooltip" style="margin-top:8px;font-size:0.84rem;color:#cbd5e1;min-height:22px;">
-        點選或將滑鼠移至任一週柱狀圖上，可查看該週三項時數、每週 TriScore (TSS) 與 CTL 細節。
+        點選或將滑鼠移至任一週柱狀圖上，可查看該週三項時數、每週 Load / TSS 與 CTL 細節。
       </div>
     </section>
 
     <section class="section">
       <div class="section-head">
-        <h2>週訓練紀錄與課表總表（含單項時數 &amp; 每週 TriScore / TSS）</h2>
+        <h2>週訓練紀錄與課表總表（含單項時數 &amp; 每週 Load / TSS）</h2>
         <div class="tabs" id="phaseTabs">
           <button class="tab-btn active" data-phase="all">全部週次（實績＋規劃）</button>
           <button class="tab-btn" data-phase="HIST">過去已訓練紀錄</button>
@@ -310,7 +159,7 @@
             <tr>
               <th style="width:34px;">✓</th>
               <th style="width:94px;">週次 / 日期</th>
-              <th style="width:138px;">單項時數 &amp; 週 TSS</th>
+              <th style="width:138px;">單項時數 &amp; 週 Load</th>
               <th>週一</th>
               <th>週二（游泳）</th>
               <th>週三（間歇／閾值）</th>
@@ -326,9 +175,7 @@
     </section>
 
     <section class="section">
-      <div class="section-head">
-        <h2>四階段極簡課表演進摘要</h2>
-      </div>
+      <div class="section-head"><h2>四階段極簡課表演進摘要</h2></div>
       <div class="ref-grid">
         <div class="ref-card">
           <h3><span class="tag-swim">週二・週五 游泳四階段演進（45–50m）</span></h3>
@@ -360,25 +207,26 @@
     </section>
 
     <footer>
-      2027 113 鐵人三項實績與週期儀表板｜資料來源：GoldenCheetah rideDB.json｜iPhone Safari 可點「分享 → 加入主畫面」當作專屬 App
+      2027 113 鐵人三項自動同步儀表板｜資料來源：Intervals.icu API（每日 06:00 與 22:00 自動更新）
     </footer>
   </div>
 
   <script>
-    const WEEKS = [{"w": "P-13", "mon_date": "2026-09-07", "dates": "09/07–09/13", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.8, "bike": 2.0, "run": 1.6, "swim_km": 1.6, "bike_km": 18.2, "run_km": 15.3, "tss": 257, "ctl": 21.9, "tsb": -8.9, "mon": "<span class='tag-rest'>休息</span>", "tue": "<span class='tag-run'>跑</span> 4m / 0.7km (6:07/km HR125) <span class='mini-tss'>T:3</span><br><span class='tag-run'>跑</span> 7m / 1.3km (5:38/km HR144) <span class='mini-tss'>T:7</span><br><span class='tag-run'>跑</span> 12m / 1.4km (8:51/km HR118) <span class='mini-tss'>T:5</span>", "wed": "<span class='tag-run'>跑</span> 74m / 12.0km (5:53/km HR136) <span class='mini-tss'>T:70</span><br><span class='tag-swim'>游</span> 48m / 1650m (2:55/100m) <span class='mini-tss'>T:70</span>", "thu": "<span class='tag-bike'>騎</span> 41m / 8.1km <span class='mini-tss'>T:37</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-bike'>騎</span> 80m / 10.0km <span class='mini-tss'>T:65</span>", "focus": "實際完成 7 堂課｜游 1.6km・騎 18.2km・跑 15.3km｜週末 CTL 21.9 / TSB -8.9"}, {"w": "P-12", "mon_date": "2026-09-14", "dates": "09/14–09/20", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 1.7, "bike": 0.0, "run": 3.2, "swim_km": 2.0, "bike_km": 0.0, "run_km": 32.5, "tss": 277, "ctl": 24.7, "tsb": -12.4, "mon": "<span class='tag-run'>跑</span> 7m / 1.0km (6:37/km HR113) <span class='mini-tss'>T:4</span>", "tue": "<span class='tag-swim'>游</span> 44m / 700m (6:19/100m) <span class='mini-tss'>T:34</span><br><span class='tag-run'>跑</span> 13m / 1.7km (6:46/km HR115) <span class='mini-tss'>T:7</span>", "wed": "<span class='tag-run'>跑</span> 39m / 6.7km (5:44/km HR133) <span class='mini-tss'>T:38</span><br><span class='tag-swim'>游</span> 56m / 1300m (4:20/100m) <span class='mini-tss'>T:59</span>", "thu": "<span class='tag-run'>跑</span> 17m / 2.2km (7:45/km HR111) <span class='mini-tss'>T:8</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-run'>跑</span> 119m / 21.0km (5:37/km HR150) <span class='mini-tss'>T:126</span>", "sun": "<span class='tag-rest'>休息</span>", "focus": "實際完成 7 堂課｜游 2.0km・騎 0.0km・跑 32.5km｜週末 CTL 24.7 / TSB -12.4"}, {"w": "P-11", "mon_date": "2026-09-21", "dates": "09/21–09/27", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.9, "bike": 1.2, "run": 0.9, "swim_km": 1.1, "bike_km": 21.2, "run_km": 8.9, "tss": 151, "ctl": 24.1, "tsb": 0.5, "mon": "<span class='tag-rest'>休息</span>", "tue": "<span class='tag-bike'>騎</span> 30m / 9.4km NP 122W <span class='mini-tss'>T:27</span><br><span class='tag-swim'>游</span> 55m / 1125m (4:55/100m) <span class='mini-tss'>T:33</span><br><span class='tag-bike'>騎</span> 23m / 5.9km <span class='mini-tss'>T:24</span><br><span class='tag-run'>跑</span> 12m / 1.9km (6:11/km HR93) <span class='mini-tss'>T:9</span>", "wed": "<span class='tag-run'>跑</span> 31m / 5.1km (6:01/km HR135) <span class='mini-tss'>T:28</span>", "thu": "<span class='tag-bike'>騎</span> 21m / 5.9km <span class='mini-tss'>T:21</span><br><span class='tag-run'>跑</span> 14m / 2.0km (6:59/km HR125) <span class='mini-tss'>T:9</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-rest'>休息</span>", "focus": "實際完成 7 堂課｜游 1.1km・騎 21.2km・跑 8.9km｜週末 CTL 24.1 / TSB 0.5"}, {"w": "P-10", "mon_date": "2026-09-28", "dates": "09/28–10/04", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 1.3, "bike": 2.4, "run": 1.5, "swim_km": 2.2, "bike_km": 44.6, "run_km": 12.9, "tss": 261, "ctl": 25.9, "tsb": -0.7, "mon": "<span class='tag-bike'>騎</span> 61m / 20.8km NP 110W <span class='mini-tss'>T:45</span><br><span class='tag-bike'>騎</span> 21m / 4.5km <span class='mini-tss'>T:19</span>", "tue": "<span class='tag-swim'>游</span> 38m / 1480m (2:35/100m) <span class='mini-tss'>T:42</span><br><span class='tag-run'>跑</span> 11m / 1.7km (5:32/km HR139) <span class='mini-tss'>T:11</span><br><span class='tag-bike'>騎</span> 18m / 5.8km <span class='mini-tss'>T:21</span><br><span class='tag-run'>跑</span> 13m / 2.0km (6:32/km HR135) <span class='mini-tss'>T:9</span>", "wed": "<span class='tag-run'>跑</span> 10m / 1.4km (7:01/km HR100) <span class='mini-tss'>T:6</span><br><span class='tag-run'>跑</span> 39m / 6.0km (6:22/km HR131) <span class='mini-tss'>T:29</span><br><span class='tag-swim'>游</span> 37m / 700m (5:17/100m) <span class='mini-tss'>T:34</span>", "thu": "<span class='tag-bike'>騎</span> 21m / 7.5km NP 122W <span class='mini-tss'>T:17</span><br><span class='tag-bike'>騎</span> 20m / 6.0km <span class='mini-tss'>T:21</span><br><span class='tag-run'>跑</span> 15m / 2.0km (7:30/km HR125) <span class='mini-tss'>T:8</span><br><span class='tag-bike'>騎</span> 1m / 0.0km <span class='mini-tss'>T:1</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-rest'>休息</span>", "focus": "實際完成 13 堂課｜游 2.2km・騎 44.6km・跑 12.9km｜週末 CTL 25.9 / TSB -0.7"}, {"w": "P-9", "mon_date": "2026-10-05", "dates": "10/05–10/11", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.0, "bike": 2.4, "run": 1.0, "swim_km": 0.0, "bike_km": 30.8, "run_km": 8.7, "tss": 226, "ctl": 27.1, "tsb": -7.8, "mon": "<span class='tag-rest'>休息</span>", "tue": "<span class='tag-rest'>休息</span>", "wed": "<span class='tag-run'>跑</span> 50m / 8.2km (5:46/km HR135) <span class='mini-tss'>T:47</span>", "thu": "<span class='tag-rest'>休息</span>", "fri": "<span class='tag-bike'>騎</span> 60m / 13.2km <span class='mini-tss'>T:49</span><br><span class='tag-run'>跑</span> 8m / 0.4km (8:55/km HR98) <span class='mini-tss'>T:2</span>", "sat": "<span class='tag-bike'>騎</span> 86m / 17.6km <span class='mini-tss'>T:70</span>", "sun": "<span class='tag-rest'>Hiking</span> 77m <span class='mini-tss'>T:59</span>", "focus": "實際完成 5 堂課｜游 0.0km・騎 30.8km・跑 8.7km｜週末 CTL 27.1 / TSB -7.8"}, {"w": "P-8", "mon_date": "2026-10-12", "dates": "10/12–10/18", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.9, "bike": 5.2, "run": 5.2, "swim_km": 1.1, "bike_km": 92.1, "run_km": 45.5, "tss": 568, "ctl": 35.4, "tsb": -27.6, "mon": "<span class='tag-bike'>騎</span> 48m / 14.6km NP 133W <span class='mini-tss'>T:52</span><br><span class='tag-run'>跑</span> 55m / 8.3km (6:06/km HR134) <span class='mini-tss'>T:44</span>", "tue": "<span class='tag-bike'>騎</span> 46m / 14.4km NP 138W <span class='mini-tss'>T:52</span><br><span class='tag-run'>跑</span> 54m / 7.8km (6:34/km HR130) <span class='mini-tss'>T:42</span><br><span class='tag-bike'>騎</span> 12m / 4.0km <span class='mini-tss'>T:13</span><br><span class='tag-run'>跑</span> 16m / 1.9km (8:12/km HR114) <span class='mini-tss'>T:7</span>", "wed": "<span class='tag-bike'>騎</span> 33m / 11.6km NP 142W <span class='mini-tss'>T:40</span><br><span class='tag-bike'>騎</span> 34m / 8.1km <span class='mini-tss'>T:30</span>", "thu": "<span class='tag-bike'>騎</span> 52m / 15.1km NP 126W <span class='mini-tss'>T:49</span><br><span class='tag-swim'>游</span> 52m / 1075m (4:49/100m) <span class='mini-tss'>T:27</span><br><span class='tag-run'>跑</span> 5m / 0.6km (7:53/km HR132) <span class='mini-tss'>T:2</span><br><span class='tag-run'>跑</span> 38m / 4.7km (6:55/km HR137) <span class='mini-tss'>T:30</span>", "fri": "<span class='tag-run'>跑</span> 36m / 6.1km (5:56/km HR137) <span class='mini-tss'>T:33</span>", "sat": "<span class='tag-bike'>騎</span> 90m / 24.3km NP 112W <span class='mini-tss'>T:69</span>", "sun": "<span class='tag-run'>跑</span> 110m / 16.1km (6:30/km HR127) <span class='mini-tss'>T:78</span>", "focus": "實際完成 15 堂課｜游 1.1km・騎 92.1km・跑 45.5km｜週末 CTL 35.4 / TSB -27.6"}, {"w": "P-7", "mon_date": "2026-10-19", "dates": "10/19–10/25", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.6, "bike": 3.9, "run": 1.7, "swim_km": 0.8, "bike_km": 89.5, "run_km": 14.7, "tss": 349, "ctl": 37.4, "tsb": -10.7, "mon": "<span class='tag-bike'>騎</span> 53m / 24.5km NP 139W <span class='mini-tss'>T:58</span><br><span class='tag-swim'>游</span> 33m / 792m (4:11/100m) <span class='mini-tss'>T:17</span><br><span class='tag-run'>跑</span> 57m / 9.0km (6:14/km HR132) <span class='mini-tss'>T:45</span>", "tue": "<span class='tag-bike'>騎</span> 54m / 15.4km NP 136W <span class='mini-tss'>T:58</span><br><span class='tag-run'>跑</span> 14m / 2.1km (6:50/km HR114) <span class='mini-tss'>T:9</span>", "wed": "<span class='tag-bike'>騎</span> 36m / 17.0km NP 159W <span class='mini-tss'>T:53</span><br><span class='tag-run'>跑</span> 31m / 3.6km (6:45/km HR115) <span class='mini-tss'>T:16</span>", "thu": "<span class='tag-bike'>騎</span> 28m / 13.4km NP 143W <span class='mini-tss'>T:35</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-bike'>騎</span> 62m / 19.2km NP 123W <span class='mini-tss'>T:57</span>", "sun": "<span class='tag-rest'>休息</span>", "focus": "實際完成 9 堂課｜游 0.8km・騎 89.5km・跑 14.7km｜週末 CTL 37.4 / TSB -10.7"}, {"w": "P-6", "mon_date": "2026-10-26", "dates": "10/26–11/01", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.0, "bike": 0.8, "run": 5.6, "swim_km": 0.0, "bike_km": 7.6, "run_km": 46.5, "tss": 273, "ctl": 37.9, "tsb": -10.9, "mon": "<span class='tag-run'>跑</span> 25m / 1.4km (6:39/km HR131) <span class='mini-tss'>T:6</span>", "tue": "<span class='tag-run'>跑</span> 36m / 5.4km (6:09/km HR126) <span class='mini-tss'>T:28</span>", "wed": "<span class='tag-run'>跑</span> 50m / 6.4km (6:33/km HR128) <span class='mini-tss'>T:30</span>", "thu": "<span class='tag-rest'>休息</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-bike'>騎</span> 12m / 1.7km <span class='mini-tss'>T:8</span><br><span class='tag-run'>跑</span> 79m / 12.7km (6:00/km HR127) <span class='mini-tss'>T:67</span><br><span class='tag-bike'>騎</span> 36m / 6.0km <span class='mini-tss'>T:23</span>", "sun": "<span class='tag-run'>跑</span> 146m / 20.6km (6:02/km HR128) <span class='mini-tss'>T:111</span>", "focus": "實際完成 7 堂課｜游 0.0km・騎 7.6km・跑 46.5km｜週末 CTL 37.9 / TSB -10.9"}, {"w": "P-5", "mon_date": "2026-11-02", "dates": "11/02–11/08", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.0, "bike": 6.7, "run": 1.8, "swim_km": 0.0, "bike_km": 148.5, "run_km": 17.4, "tss": 440, "ctl": 41.9, "tsb": -21.4, "mon": "<span class='tag-bike'>騎</span> 31m / 13.4km NP 120W <span class='mini-tss'>T:26</span><br><span class='tag-run'>跑</span> 56m / 9.0km (6:12/km HR129) <span class='mini-tss'>T:46</span>", "tue": "<span class='tag-rest'>休息</span>", "wed": "<span class='tag-bike'>騎</span> 50m / 20.7km NP 123W <span class='mini-tss'>T:46</span>", "thu": "<span class='tag-bike'>騎</span> 38m / 17.0km NP 126W <span class='mini-tss'>T:36</span><br><span class='tag-bike'>騎</span> 26m / 11.8km NP 129W <span class='mini-tss'>T:26</span>", "fri": "<span class='tag-bike'>騎</span> 33m / 13.6km NP 136W <span class='mini-tss'>T:36</span>", "sat": "<span class='tag-bike'>騎</span> 116m / 51.0km NP 123W <span class='mini-tss'>T:105</span><br><span class='tag-run'>跑</span> 6m / 1.0km (5:50/km HR122) <span class='mini-tss'>T:6</span>", "sun": "<span class='tag-run'>跑</span> 49m / 7.5km (6:08/km HR144) <span class='mini-tss'>T:38</span><br><span class='tag-bike'>騎</span> 107m / 20.9km <span class='mini-tss'>T:76</span>", "focus": "實際完成 10 堂課｜游 0.0km・騎 148.5km・跑 17.4km｜週末 CTL 41.9 / TSB -21.4"}, {"w": "P-4", "mon_date": "2026-11-09", "dates": "11/09–11/15", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 1.3, "bike": 4.6, "run": 1.7, "swim_km": 1.9, "bike_km": 71.7, "run_km": 16.0, "tss": 368, "ctl": 43.5, "tsb": -10.9, "mon": "<span class='tag-bike'>騎</span> 44m / 19.5km NP 126W <span class='mini-tss'>T:42</span>", "tue": "<span class='tag-run'>跑</span> 62m / 10.4km (5:44/km HR129) <span class='mini-tss'>T:59</span><br><span class='tag-rest'>Gym</span> 0m <span class='mini-tss'>T:0</span>", "wed": "<span class='tag-bike'>騎</span> 33m / 14.6km NP 121W <span class='mini-tss'>T:29</span><br><span class='tag-bike'>騎</span> 44m / 10.8km <span class='mini-tss'>T:46</span>", "thu": "<span class='tag-run'>跑</span> 31m / 4.5km (6:39/km HR123) <span class='mini-tss'>T:21</span><br><span class='tag-swim'>游</span> 79m / 1946m (4:02/100m) <span class='mini-tss'>T:63</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-bike'>騎</span> 155m / 26.7km <span class='mini-tss'>T:104</span>", "sun": "<span class='tag-run'>跑</span> 8m / 1.0km (6:54/km HR130) <span class='mini-tss'>T:4</span>", "focus": "實際完成 9 堂課｜游 1.9km・騎 71.7km・跑 16.0km｜週末 CTL 43.5 / TSB -10.9"}, {"w": "P-3", "mon_date": "2026-11-16", "dates": "11/16–11/22", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 1.2, "bike": 2.4, "run": 6.9, "swim_km": 1.9, "bike_km": 65.1, "run_km": 59.7, "tss": 540, "ctl": 48.7, "tsb": -20.2, "mon": "<span class='tag-run'>跑</span> 11m / 1.6km (6:26/km HR145) <span class='mini-tss'>T:8</span><br><span class='tag-run'>跑</span> 57m / 8.5km (6:20/km HR132) <span class='mini-tss'>T:43</span>", "tue": "<span class='tag-bike'>騎</span> 50m / 22.3km NP 140W <span class='mini-tss'>T:58</span><br><span class='tag-swim'>游</span> 73m / 1875m (3:52/100m) <span class='mini-tss'>T:79</span>", "wed": "<span class='tag-run'>跑</span> 61m / 10.1km (5:55/km HR124) <span class='mini-tss'>T:55</span><br><span class='tag-bike'>騎</span> 52m / 24.1km NP 137W <span class='mini-tss'>T:58</span><br><span class='tag-run'>跑</span> 19m / 2.4km (7:08/km HR110) <span class='mini-tss'>T:10</span>", "thu": "<span class='tag-bike'>騎</span> 40m / 18.6km NP 125W <span class='mini-tss'>T:38</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-run'>跑</span> 121m / 16.9km (6:02/km HR129) <span class='mini-tss'>T:90</span>", "sun": "<span class='tag-run'>跑</span> 147m / 20.2km (6:06/km HR125) <span class='mini-tss'>T:102</span>", "focus": "實際完成 10 堂課｜游 1.9km・騎 65.1km・跑 59.7km｜週末 CTL 48.7 / TSB -20.2"}, {"w": "P-2", "mon_date": "2026-11-23", "dates": "11/23–11/29", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 2.2, "bike": 4.8, "run": 3.0, "swim_km": 3.0, "bike_km": 109.2, "run_km": 26.5, "tss": 547, "ctl": 53.4, "tsb": -24.1, "mon": "<span class='tag-rest'>休息</span>", "tue": "<span class='tag-bike'>騎</span> 48m / 20.5km NP 142W <span class='mini-tss'>T:49</span><br><span class='tag-swim'>游</span> 64m / 1575m (4:04/100m) <span class='mini-tss'>T:80</span>", "wed": "<span class='tag-bike'>騎</span> 45m / 19.4km NP 122W <span class='mini-tss'>T:36</span><br><span class='tag-run'>跑</span> 6m / 0.5km (7:48/km HR94) <span class='mini-tss'>T:2</span><br><span class='tag-run'>跑</span> 50m / 6.7km (6:28/km HR124) <span class='mini-tss'>T:42</span>", "thu": "<span class='tag-bike'>騎</span> 32m / 14.0km NP 149W <span class='mini-tss'>T:38</span><br><span class='tag-run'>跑</span> 56m / 8.6km (6:25/km HR122) <span class='mini-tss'>T:42</span>", "fri": "<span class='tag-run'>跑</span> 65m / 10.7km (5:45/km HR124) <span class='mini-tss'>T:65</span><br><span class='tag-swim'>游</span> 66m / 1471m (4:28/100m) <span class='mini-tss'>T:56</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-bike'>騎</span> 54m / 25.6km NP 130W <span class='mini-tss'>T:49</span><br><span class='tag-bike'>騎</span> 82m / 16.8km <span class='mini-tss'>T:63</span><br><span class='tag-bike'>騎</span> 28m / 12.8km NP 129W <span class='mini-tss'>T:24</span>", "focus": "實際完成 12 堂課｜游 3.0km・騎 109.2km・跑 26.5km｜週末 CTL 53.4 / TSB -24.1"}, {"w": "本週", "mon_date": "2026-11-30", "dates": "11/30–12/06", "phase": "HIST", "phaseName": "進行中", "type": "hist", "isActual": true, "swim": 0.6, "bike": 1.9, "run": 2.2, "swim_km": 1.5, "bike_km": 55.1, "run_km": 18.3, "tss": 284, "ctl": 53.7, "tsb": -9.8, "mon": "<span class='tag-bike'>騎</span> 35m / 17.5km NP 161W <span class='mini-tss'>T:46</span><br><span class='tag-run'>跑</span> 20m / 1.7km (8:47/km HR104) <span class='mini-tss'>T:6</span>", "tue": "<span class='tag-run'>跑</span> 43m / 7.5km (5:40/km HR130) <span class='mini-tss'>T:45</span><br><span class='tag-swim'>游</span> 38m / 1500m (2:33/100m) <span class='mini-tss'>T:49</span>", "wed": "<span class='tag-bike'>騎</span> 44m / 20.8km NP 135W <span class='mini-tss'>T:43</span><br><span class='tag-run'>跑</span> 66m / 9.0km (5:55/km HR132) <span class='mini-tss'>T:58</span>", "thu": "<span class='tag-bike'>騎</span> 35m / 16.8km NP 142W <span class='mini-tss'>T:37</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-rest'>休息</span>", "focus": "實際完成 7 堂課｜游 1.5km・騎 55.1km・跑 18.3km｜週末 CTL 53.7 / TSB -9.8"}, {"w": "W1", "mon_date": "2026-12-07", "dates": "12/07–12/13", "phase": "P1", "phaseName": "基礎收尾高峰", "type": "normal", "swim": 1.6, "bike": 4.8, "run": 3.5, "tss": 580, "mon": "休息 或 40m Z1 恢復騎", "tue": "游 45m (10×100m 休20s) + 騎 55m Z2", "wed": "田徑場 400m×14（休60–75s，基礎期收尾）", "thu": "單車甜蜜點 2×20m @ 88–92% FTP (60m)", "fri": "游 50m (3×400m+200m) + 輕鬆跑 40m", "sat": "長騎 2h (50–55km，練 50g/h 補給) + 15m 轉換跑", "sun": "長跑 95m (16–17km 純有氧 Z2)", "focus": "銜接前 3 週 500+ 打底滿 4 週！單車首破 2 小時＋甜蜜點 2×20m。", "isActual": false, "hasActual": false, "ctl": 58.2, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W2", "mon_date": "2026-12-14", "dates": "12/14–12/20", "phase": "P1", "phaseName": "恢復＋校準 #1", "type": "deload", "swim": 1.3, "bike": 3.0, "run": 2.2, "tss": 360, "mon": "完全休息", "tue": "游 40m (6×100m 輕鬆技術) + 騎 45m Z1-Z2", "wed": "田徑場 400m×6（輕快流暢，維持彈性）", "thu": "單車 20m FTP 測試 (55m，新鮮雙腿精準校準)", "fri": "游 40m (1,400m 輕鬆巡航)", "sat": "長騎縮短 75m (輕鬆有氧)", "sun": "長跑縮短 65m (輕鬆有氧)", "focus": "收掉連 4 週 500+ 疲勞！週四用新鮮雙腿測 20m FTP，準備進專項建構。", "isActual": false, "hasActual": false, "ctl": 57.2, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W3", "mon_date": "2026-12-21", "dates": "12/21–12/27", "phase": "P2", "phaseName": "專項建構 I", "type": "normal", "swim": 1.6, "bike": 5.2, "run": 3.5, "tss": 600, "mon": "休息 或 45m Z1 恢復騎", "tue": "游 45m (6×200m CSS閾值 休20s) + 騎 55m Z2", "wed": "早上自跑：1000m×5（閾值配速，休75–90s）", "thu": "單車閾值 3×10m @ 95–100% FTP (58m)", "fri": "游 50m (4×400m 練抬頭定位) + 輕鬆跑 40m", "sat": "長騎 2h15m (55–65km) + 15m 轉換跑", "sun": "長跑 95m (16km 穩定有氧)", "focus": "提前進入專項建構期！全面升級中長段閾值（200m 游／10m 閾值騎／1000m 跑）。", "isActual": false, "hasActual": false, "ctl": 61.6, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W4", "mon_date": "2026-12-28", "dates": "12/28–01/03", "phase": "P2", "phaseName": "專項建構 I", "type": "normal", "swim": 1.7, "bike": 5.5, "run": 3.6, "tss": 640, "mon": "休息 或 45m Z1 恢復騎", "tue": "游 50m (6×200m 閾值) + 騎 55m Z2", "wed": "早上自跑：1600m×3（閾值巡航，休90s）", "thu": "單車低轉肌耐 3×10m @ 65–70rpm / 85–90% (58m)", "fri": "游 50m (2×800m 含定位) + 輕鬆跑 40m", "sat": "長騎 2h30m (65–70km，元旦連假) + 20m 轉換跑", "sun": "長跑 100m (17km 穩定有氧)", "focus": "趁元旦連假拉出 2.5 小時長騎，週四導入低轉速肌耐力，週五升級 2×800m。", "isActual": false, "hasActual": false, "ctl": 66.2, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W5", "mon_date": "2027-01-04", "dates": "01/04–01/10", "phase": "P2", "phaseName": "專項高峰 I", "type": "normal", "swim": 1.7, "bike": 5.8, "run": 3.8, "tss": 680, "mon": "休息 或 45m Z1 恢復騎", "tue": "游 50m (7×200m 閾值) + 騎 55m Z2", "wed": "早上自跑：2000m×3（閾值配速，休2m）", "thu": "單車閾值 3×10m @ 95–100% FTP (58m)", "fri": "游 50m (2×800m+400m) + 輕鬆跑 40m", "sat": "長騎 2h45m (70–75km，含 2×20m 113賽速) + 20m 跑", "sun": "長跑 105m (18–19km 穩定長跑)", "focus": "專項第一波高峰（TSS ~680）：2000m×3 閾值跑＋長騎首加 113 賽速段。", "isActual": false, "hasActual": false, "ctl": 71.0, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W6", "mon_date": "2027-01-11", "dates": "01/11–01/17", "phase": "P2", "phaseName": "恢復週 #2", "type": "deload", "swim": 1.3, "bike": 3.4, "run": 2.4, "tss": 400, "mon": "完全休息", "tue": "游 40m (4×200m 輕鬆) + 騎 45m Z2", "wed": "早上自跑：1000m×3（輕鬆閾值）", "thu": "單車輕鬆騎 45m (Z2，不拚強度)", "fri": "游 40m (1,500m 輕鬆游)", "sat": "長騎縮短 90m (Z2 輕鬆踩)", "sun": "長跑縮短 70m (11–12km Z2)", "focus": "練 3 減 1（W3–W5 → W6）！吸收第一波專項負荷，檢視體重是否逼近 68–69 kg。", "isActual": false, "hasActual": false, "ctl": 68.9, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W7", "mon_date": "2027-01-18", "dates": "01/18–01/24", "phase": "P2", "phaseName": "專項強化 II", "type": "normal", "swim": 1.7, "bike": 6.0, "run": 3.7, "tss": 680, "mon": "休息 或 45m Z1 恢復騎", "tue": "游 50m (4×300m 略快賽速 休20s) + 騎 55m Z2", "wed": "早上自跑：1600m×4（12K 目標賽速，休90s）", "thu": "單車高甜蜜點 2×20m @ 92–96% FTP (60m)", "fri": "游 50m (1,500m 連續游) + 輕鬆跑 40m", "sat": "長騎 3h (75–80km，含 2×25m 賽速) + 20m 轉換跑", "sun": "長跑 95m (16–17km Z2)", "focus": "單車首次突破 3 小時（75–80 km），週五進入 1,500m 連續游不休。", "isActual": false, "hasActual": false, "ctl": 73.3, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W8", "mon_date": "2027-01-25", "dates": "01/25–01/31", "phase": "P3", "phaseName": "巔峰建構", "type": "normal", "swim": 1.8, "bike": 6.3, "run": 3.8, "tss": 720, "mon": "休息 或 45m Z1 恢復騎", "tue": "游 50m (5×300m 休20s) + 騎 55m Z2", "wed": "早上自跑：2000m×3（12K 目標賽速，休2m）", "thu": "單車 113 連續巡航 1×35m @ 80–85% FTP (55m)", "fri": "游 50m (1,600m 連續游) + 輕鬆跑 40m", "sat": "長騎 3h15m (80km，練 65–70g/h 補給) + 25m 跑", "sun": "長跑 100m (17–18km Z2)", "focus": "TSS 站上 720！單車距離推到 80 km，週四練 35 分鐘連續賽速巡航。", "isActual": false, "hasActual": false, "ctl": 77.9, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W9", "mon_date": "2027-02-01", "dates": "02/01–02/07", "phase": "P3", "phaseName": "春節訓練營", "type": "normal", "swim": 1.8, "bike": 6.6, "run": 3.8, "tss": 760, "mon": "休息 或 45m Z1 恢復騎", "tue": "游 50m (5×300m 休20s) + 騎 55m Z2", "wed": "早上自跑：3000m×2（12K 賽速，休2.5m）", "thu": "單車高甜蜜點 2×20m @ 92–96% FTP (60m)", "fri": "游 50m (1,700m 連續游) + 輕鬆跑 40m", "sat": "🔥 春節長騎 3h15–3h30 (85km) + 20m 轉換跑", "sun": "長跑 100m (17–18km 穩定有氧)", "focus": "趁春節連假時間充裕吃下高量訓練營（TSS ~760），3000m×2 替 B 賽熱機！", "isActual": false, "hasActual": false, "ctl": 82.6, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W10", "mon_date": "2027-02-08", "dates": "02/08–02/14", "phase": "P3", "phaseName": "恢復週 #3", "type": "deload", "swim": 1.4, "bike": 3.5, "run": 2.4, "tss": 420, "mon": "完全休息", "tue": "游 40m (4×200m 輕鬆水感) + 騎 45m Z2", "wed": "早上自跑：1000m×3（12K 賽速開腳，不累積疲勞）", "thu": "單車輕鬆騎 45m（含 2×8m 賽速維持手感）", "fri": "游 45m (1,500m 輕鬆巡航)", "sat": "長騎縮短 90m (Z2 輕鬆踩)", "sun": "長跑縮短 65m (輕鬆有氧)", "focus": "練 3 減 1（W7–W9 → W10）！徹底恢復並替下週 2/21 12K B 賽養出新鮮雙腿。", "isActual": false, "hasActual": false, "ctl": 79.1, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W11", "mon_date": "2027-02-15", "dates": "02/15–02/21", "phase": "P3", "phaseName": "B 級賽事週", "type": "brace", "swim": 1.5, "bike": 3.6, "run": 2.8, "tss": 500, "mon": "完全休息", "tue": "游 45m (4×300m 輕鬆巡航) + 騎 45m Z2", "wed": "田徑場 400m×6（陪兒子輕鬆開腳）", "thu": "單車輕鬆騎 45m（含 3×3m 賽速維持手感）", "fri": "游 45m (1,500m 輕鬆水感)", "sat": "輕鬆單車 60m Z1-Z2（留腿給週日比賽）", "sun": "🏁 2/21 12K 路跑 B 級賽（新鮮雙腿全力驗收！）", "focus": "W10 剛恢復完、週六主動保腿，2/21 12K B 賽準備跑出漂亮成績！", "isActual": false, "hasActual": false, "ctl": 77.9, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W12", "mon_date": "2027-02-22", "dates": "02/22–02/28", "phase": "P3", "phaseName": "113 終極模擬", "type": "normal", "swim": 1.8, "bike": 6.5, "run": 3.2, "tss": 760, "mon": "完全休息（B 賽後恢復）", "tue": "游 50m (4×300m) + 騎 50m Z1 恢復騎", "wed": "輕鬆跑 45m（B 賽後保護，不跑間歇）", "thu": "單車 113 連續巡航 1×35m @ 80–85% FTP (55m)", "fri": "游 50m (1,900m 一次游完 113 距離模擬)", "sat": "🔥 終極模擬日：2/27 長騎 3h15–3h30 (85–90km) + 10km 轉換跑", "sun": "輕鬆恢復跑 50m 或完全休息（接 228 連假充分恢復）", "focus": "113 最關鍵的一週（TSS ~760）！2/27 完整演練 90km 補給、裝備與轉換跑。", "isActual": false, "hasActual": false, "ctl": 82.7, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W13", "mon_date": "2027-03-01", "dates": "03/01–03/07", "phase": "P3", "phaseName": "恢復過渡 #4", "type": "deload", "swim": 1.5, "bike": 3.8, "run": 2.7, "tss": 460, "mon": "完全休息（228 連假補眠）", "tue": "游 45m (4×300m 輕鬆巡航) + 騎 45m Z2", "wed": "早上自跑：8 km 穩定節奏跑（113 目標半馬配速）", "thu": "單車 50m（含 2×12m 113 比賽瓦數）", "fri": "游 45m (1,600m 巡航)", "sat": "長騎縮短 105m (50km 輕鬆巡航) + 10m 轉換跑", "sun": "長跑縮短 75m (12–13km 輕鬆有氧)", "focus": "吸收終極模擬疲勞；3/7 起正式停止減重熱量赤字，體重定型於 66–68 kg！", "isActual": false, "hasActual": false, "ctl": 80.0, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W14", "mon_date": "2027-03-08", "dates": "03/08–03/14", "phase": "P4", "phaseName": "調整賽週", "type": "crace", "swim": 1.5, "bike": 3.5, "run": 2.4, "tss": 460, "mon": "完全休息", "tue": "游 45m (6×100m 賽速抓水) + 騎 45m Z2", "wed": "早上自跑：1000m×3（113 賽速，休90s）", "thu": "單車 45m（含 2×10m 113 比賽瓦數）", "fri": "游 45m (1,400m 輕鬆水感)", "sat": "🏁 3/13 太平洋馬拉松 12K（以 113 半馬配速順跑，勿力竭）", "sun": "輕鬆長騎 90m（Z2 排乳酸、活動雙腿）", "focus": "報 12K 當作最後一次 113 賽速節奏課順跑完賽，保護兩週後的 A 賽。", "isActual": false, "hasActual": false, "ctl": 77.8, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W15", "mon_date": "2027-03-15", "dates": "03/15–03/21", "phase": "P4", "phaseName": "減量 Taper", "type": "deload", "swim": 1.3, "bike": 3.0, "run": 1.9, "tss": 350, "mon": "完全休息", "tue": "游 40m (6×100m 賽速抓水) + 騎 45m Z2", "wed": "田徑場 400m×6（陪兒子輕快開腳，休90s）", "thu": "單車 45m（含 3×5m 113 賽速瓦數）", "fri": "游 40m (1,200m 輕鬆水感)", "sat": "最後長騎 75m（輕鬆＋10m 賽速）+ 10m 轉換跑", "sun": "輕鬆跑 50m（含 4 趟 20s 加速跑）", "focus": "減量期把總量降約 45%，保留短段賽速維持神經彈性；檢查器材與胎壓。", "isActual": false, "hasActual": false, "ctl": 73.5, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W16", "mon_date": "2027-03-22", "dates": "03/22–03/27", "phase": "P4", "phaseName": "113 比賽週", "type": "arace", "swim": 0.7, "bike": 1.1, "run": 0.6, "tss": 380, "mon": "完全休息（打包檢查清單）", "tue": "游 30m (1,000m 輕鬆水感) + 騎 35m Z1-Z2", "wed": "輕鬆跑 30m（含 3 趟 20s 加速跑）", "thu": "單車 30m（含 2×3m 賽速開腳，開始碳水超補）", "fri": "休息＋交車報到（可輕游 10m 或散步 15m）", "sat": "🏆 3/27 113 鐵人三項正式開賽！穩配速、照表補給！", "focus": "TSB 回彈至 +8 至 +15，週四起碳水超補、早睡補眠，享受比賽！", "isActual": false, "hasActual": false, "ctl": 70.5, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}];
-    const META = {"updatedAt": "2026/12/04 09:10", "dbMtime": "2026/12/03 08:21", "latestRide": "2026/12/03", "ctl": 53.7, "atl": 63.5, "tsb": -9.8, "peakCtl": 82.7, "ytdSwimH": 22.6, "ytdBikeH": 55.5, "ytdRunH": 150.2, "ytdSwimKm": 37.0, "ytdBikeKm": 930.3, "ytdRunKm": 1384.6, "nHist": 13};
+    const WEEKS = [{"w": "P-13", "mon_date": "2026-09-07", "dates": "09/07–09/13", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.0, "bike": 0.0, "run": 0.0, "tss": 0, "ctl": 2.6, "tsb": 2.6, "mon": "<span class='tag-rest'>休息</span>", "tue": "<span class='tag-rest'>休息</span>", "wed": "<span class='tag-rest'>休息</span>", "thu": "<span class='tag-rest'>休息</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-rest'>休息</span>", "focus": "無紀錄"}, {"w": "P-12", "mon_date": "2026-09-14", "dates": "09/14–09/20", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.0, "bike": 0.0, "run": 0.0, "tss": 0, "ctl": 2.2, "tsb": 2.2, "mon": "<span class='tag-rest'>休息</span>", "tue": "<span class='tag-rest'>休息</span>", "wed": "<span class='tag-rest'>休息</span>", "thu": "<span class='tag-rest'>休息</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-rest'>休息</span>", "focus": "無紀錄"}, {"w": "P-11", "mon_date": "2026-09-21", "dates": "09/21–09/27", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.6, "bike": 0.7, "run": 0.9, "tss": 86, "ctl": 3.7, "tsb": -2.7, "mon": "<span class='tag-rest'>休息</span>", "tue": "<span class='tag-swim'>游</span> 35m / 1125m (3:05/100m) <span class='mini-tss'>L:18</span><br><span class='tag-bike'>騎</span> 23m / 5.9km <span class='mini-tss'>L:9</span><br><span class='tag-run'>跑</span> 12m / 1.9km (6:12/km HR93) <span class='mini-tss'>L:4</span>", "wed": "<span class='tag-run'>跑</span> 31m / 5.1km (6:02/km HR135) <span class='mini-tss'>L:34</span>", "thu": "<span class='tag-bike'>騎</span> 20m / 5.9km <span class='mini-tss'>L:9</span><br><span class='tag-run'>跑</span> 14m / 2.0km (6:59/km HR125) <span class='mini-tss'>L:12</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-rest'>休息</span>", "focus": "實際完成 6 堂課｜游 1.1km・騎 11.8km・跑 8.9km｜CTL 3.7 / TSB -2.7"}, {"w": "P-10", "mon_date": "2026-09-28", "dates": "09/28–10/04", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.9, "bike": 1.3, "run": 1.4, "tss": 176, "ctl": 6.9, "tsb": -8.3, "mon": "<span class='tag-bike'>騎</span> 19m / 4.5km <span class='mini-tss'>L:5</span>", "tue": "<span class='tag-swim'>游</span> 37m / 1475m (2:31/100m) <span class='mini-tss'>L:34</span><br><span class='tag-run'>跑</span> 9m / 1.7km (5:34/km HR138) <span class='mini-tss'>L:12</span><br><span class='tag-bike'>騎</span> 18m / 5.9km <span class='mini-tss'>L:14</span><br><span class='tag-run'>跑</span> 13m / 2.0km (6:33/km HR135) <span class='mini-tss'>L:15</span>", "wed": "<span class='tag-run'>跑</span> 10m / 1.4km (7:03/km HR99) <span class='mini-tss'>L:4</span><br><span class='tag-run'>跑</span> 38m / 6.0km (6:27/km HR131) <span class='mini-tss'>L:40</span><br><span class='tag-swim'>游</span> 17m / 700m (2:26/100m) <span class='mini-tss'>L:16</span>", "thu": "<span class='tag-bike'>騎</span> 19m / 7.5km NP 124W <span class='mini-tss'>L:15</span><br><span class='tag-bike'>騎</span> 20m / 6.0km <span class='mini-tss'>L:9</span><br><span class='tag-run'>跑</span> 15m / 2.0km (7:30/km HR125) <span class='mini-tss'>L:12</span><br><span class='tag-bike'>騎</span> 0m / 0.0km <span class='mini-tss'>L:0</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-rest'>休息</span>", "focus": "實際完成 12 堂課｜游 2.2km・騎 23.9km・跑 12.9km｜CTL 6.9 / TSB -8.3"}, {"w": "P-9", "mon_date": "2026-10-05", "dates": "10/05–10/11", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.0, "bike": 2.1, "run": 0.8, "tss": 95, "ctl": 7.9, "tsb": -6.4, "mon": "<span class='tag-rest'>休息</span>", "tue": "<span class='tag-rest'>休息</span>", "wed": "<span class='tag-run'>跑</span> 47m / 8.2km (5:47/km HR135) <span class='mini-tss'>L:55</span>", "thu": "<span class='tag-rest'>休息</span>", "fri": "<span class='tag-bike'>騎</span> 51m / 13.2km <span class='mini-tss'>L:13</span><br><span class='tag-run'>跑</span> 4m / 0.4km (8:38/km HR98) <span class='mini-tss'>L:1</span>", "sat": "<span class='tag-bike'>騎</span> 73m / 17.6km <span class='mini-tss'>L:18</span>", "sun": "<span class='tag-rest'>Hike</span> 53m <span class='mini-tss'>L:8</span>", "focus": "實際完成 5 堂課｜游 0.0km・騎 30.8km・跑 8.7km｜CTL 7.9 / TSB -6.4"}, {"w": "P-8", "mon_date": "2026-10-12", "dates": "10/12–10/18", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.6, "bike": 0.7, "run": 5.0, "tss": 341, "ctl": 14.2, "tsb": -22.3, "mon": "<span class='tag-run'>跑</span> 51m / 8.3km (6:08/km HR134) <span class='mini-tss'>L:57</span>", "tue": "<span class='tag-run'>跑</span> 51m / 7.8km (6:33/km HR130) <span class='mini-tss'>L:51</span><br><span class='tag-bike'>騎</span> 12m / 4.0km <span class='mini-tss'>L:8</span><br><span class='tag-run'>跑</span> 16m / 1.9km (8:10/km HR114) <span class='mini-tss'>L:10</span>", "wed": "<span class='tag-bike'>騎</span> 31m / 8.1km <span class='mini-tss'>L:10</span>", "thu": "<span class='tag-swim'>游</span> 34m / 1075m (3:11/100m) <span class='mini-tss'>L:15</span><br><span class='tag-run'>跑</span> 5m / 0.6km (7:55/km HR132) <span class='mini-tss'>L:5</span><br><span class='tag-run'>跑</span> 36m / 4.7km (7:41/km HR138) <span class='mini-tss'>L:45</span>", "fri": "<span class='tag-run'>跑</span> 36m / 6.1km (5:56/km HR137) <span class='mini-tss'>L:44</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-run'>跑</span> 104m / 16.1km (6:30/km HR127) <span class='mini-tss'>L:96</span>", "focus": "實際完成 10 堂課｜游 1.1km・騎 12.1km・跑 45.5km｜CTL 14.2 / TSB -22.3"}, {"w": "P-7", "mon_date": "2026-10-19", "dates": "10/19–10/25", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.4, "bike": 0.0, "run": 1.6, "tss": 95, "ctl": 14.0, "tsb": -5.2, "mon": "<span class='tag-swim'>游</span> 24m / 775m (3:02/100m) <span class='mini-tss'>L:12</span><br><span class='tag-run'>跑</span> 56m / 9.0km (6:13/km HR132) <span class='mini-tss'>L:58</span>", "tue": "<span class='tag-run'>跑</span> 14m / 2.1km (6:45/km HR114) <span class='mini-tss'>L:9</span>", "wed": "<span class='tag-run'>跑</span> 24m / 3.6km (6:55/km HR115) <span class='mini-tss'>L:16</span>", "thu": "<span class='tag-rest'>休息</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-rest'>休息</span>", "focus": "實際完成 4 堂課｜游 0.8km・騎 0.0km・跑 14.7km｜CTL 14.0 / TSB -5.2"}, {"w": "P-6", "mon_date": "2026-10-26", "dates": "10/26–11/01", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.0, "bike": 0.5, "run": 4.7, "tss": 273, "ctl": 18.0, "tsb": -18.9, "mon": "<span class='tag-run'>跑</span> 9m / 1.4km (6:39/km HR131) <span class='mini-tss'>L:10</span>", "tue": "<span class='tag-run'>跑</span> 33m / 5.4km (6:09/km HR126) <span class='mini-tss'>L:30</span>", "wed": "<span class='tag-run'>跑</span> 41m / 6.4km (6:27/km HR128) <span class='mini-tss'>L:39</span>", "thu": "<span class='tag-rest'>休息</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-bike'>騎</span> 7m / 1.7km <span class='mini-tss'>L:2</span><br><span class='tag-run'>跑</span> 76m / 12.7km (6:01/km HR127) <span class='mini-tss'>L:69</span><br><span class='tag-bike'>騎</span> 23m / 6.0km <span class='mini-tss'>L:8</span>", "sun": "<span class='tag-run'>跑</span> 123m / 20.6km (6:00/km HR128) <span class='mini-tss'>L:115</span>", "focus": "實際完成 7 堂課｜游 0.0km・騎 7.6km・跑 46.5km｜CTL 18.0 / TSB -18.9"}, {"w": "P-5", "mon_date": "2026-11-02", "dates": "11/02–11/08", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.0, "bike": 1.3, "run": 1.8, "tss": 151, "ctl": 23.9, "tsb": -28.0, "mon": "<span class='tag-run'>跑</span> 55m / 9.0km (6:10/km HR129) <span class='mini-tss'>L:53</span>", "tue": "<span class='tag-rest'>休息</span>", "wed": "<span class='tag-rest'>休息</span>", "thu": "<span class='tag-rest'>休息</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-run'>跑</span> 6m / 1.0km (5:51/km HR122) <span class='mini-tss'>L:5</span>", "sun": "<span class='tag-run'>跑</span> 46m / 7.5km (6:08/km HR144) <span class='mini-tss'>L:71</span><br><span class='tag-bike'>騎</span> 79m / 20.9km <span class='mini-tss'>L:22</span>", "focus": "實際完成 4 堂課｜游 0.0km・騎 20.9km・跑 17.4km｜CTL 23.9 / TSB -28.0"}, {"w": "P-4", "mon_date": "2026-11-09", "dates": "11/09–11/15", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.9, "bike": 2.5, "run": 1.6, "tss": 158, "ctl": 24.9, "tsb": -11.5, "mon": "<span class='tag-rest'>休息</span>", "tue": "<span class='tag-run'>跑</span> 60m / 10.4km (5:42/km HR128) <span class='mini-tss'>L:64</span>", "wed": "<span class='tag-bike'>騎</span> 41m / 10.8km <span class='mini-tss'>L:0</span>", "thu": "<span class='tag-run'>跑</span> 30m / 4.5km (6:37/km HR123) <span class='mini-tss'>L:25</span><br><span class='tag-swim'>游</span> 54m / 1925m (2:47/100m) <span class='mini-tss'>L:36</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-bike'>騎</span> 111m / 26.7km <span class='mini-tss'>L:26</span>", "sun": "<span class='tag-run'>跑</span> 7m / 1.0km (7:03/km HR130) <span class='mini-tss'>L:7</span>", "focus": "實際完成 6 堂課｜游 1.9km・騎 37.5km・跑 16.0km｜CTL 24.9 / TSB -11.5"}, {"w": "P-3", "mon_date": "2026-11-16", "dates": "11/16–11/22", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 0.8, "bike": 0.0, "run": 6.1, "tss": 368, "ctl": 32.1, "tsb": -27.3, "mon": "<span class='tag-run'>跑</span> 11m / 1.6km (6:27/km HR145) <span class='mini-tss'>L:16</span><br><span class='tag-run'>跑</span> 54m / 8.5km (6:20/km HR132) <span class='mini-tss'>L:57</span>", "tue": "<span class='tag-swim'>游</span> 50m / 1875m (2:40/100m) <span class='mini-tss'>L:33</span>", "wed": "<span class='tag-run'>跑</span> 59m / 10.1km (5:55/km HR124) <span class='mini-tss'>L:49</span><br><span class='tag-run'>跑</span> 17m / 2.4km (7:02/km HR110) <span class='mini-tss'>L:9</span>", "thu": "<span class='tag-rest'>休息</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-run'>跑</span> 101m / 16.9km (6:00/km HR129) <span class='mini-tss'>L:99</span>", "sun": "<span class='tag-run'>跑</span> 122m / 20.2km (6:05/km HR125) <span class='mini-tss'>L:105</span>", "focus": "實際完成 7 堂課｜游 1.9km・騎 0.0km・跑 59.7km｜CTL 32.1 / TSB -27.3"}, {"w": "P-2", "mon_date": "2026-11-23", "dates": "11/23–11/29", "phase": "HIST", "phaseName": "已訓練", "type": "hist", "isActual": true, "swim": 1.4, "bike": 1.1, "run": 2.7, "tss": 211, "ctl": 36.1, "tsb": -23.4, "mon": "<span class='tag-rest'>休息</span>", "tue": "<span class='tag-swim'>游</span> 43m / 1575m (2:44/100m) <span class='mini-tss'>L:27</span>", "wed": "<span class='tag-run'>跑</span> 4m / 0.5km (7:56/km HR94) <span class='mini-tss'>L:1</span><br><span class='tag-run'>跑</span> 43m / 6.7km (6:36/km HR124) <span class='mini-tss'>L:40</span>", "thu": "<span class='tag-run'>跑</span> 55m / 8.6km (6:25/km HR122) <span class='mini-tss'>L:43</span>", "fri": "<span class='tag-run'>跑</span> 61m / 10.7km (5:45/km HR125) <span class='mini-tss'>L:55</span><br><span class='tag-swim'>游</span> 43m / 1450m (2:57/100m) <span class='mini-tss'>L:30</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-bike'>騎</span> 66m / 16.8km <span class='mini-tss'>L:15</span>", "focus": "實際完成 7 堂課｜游 3.0km・騎 16.8km・跑 26.5km｜CTL 36.1 / TSB -23.4"}, {"w": "本週", "mon_date": "2026-11-30", "dates": "11/30–12/06", "phase": "HIST", "phaseName": "進行中", "type": "hist", "isActual": true, "swim": 1.4, "bike": 0.0, "run": 1.8, "tss": 160, "ctl": 38.3, "tsb": -17.7, "mon": "<span class='tag-run'>跑</span> 15m / 1.7km (9:23/km HR104) <span class='mini-tss'>L:7</span>", "tue": "<span class='tag-run'>跑</span> 42m / 7.5km (5:39/km HR130) <span class='mini-tss'>L:42</span><br><span class='tag-swim'>游</span> 38m / 1500m (2:30/100m) <span class='mini-tss'>L:31</span>", "wed": "<span class='tag-run'>跑</span> 53m / 9.0km (6:06/km HR132) <span class='mini-tss'>L:61</span>", "thu": "<span class='tag-swim'>游</span> 44m / 1475m (2:58/100m) <span class='mini-tss'>L:19</span>", "fri": "<span class='tag-rest'>休息</span>", "sat": "<span class='tag-rest'>休息</span>", "sun": "<span class='tag-rest'>休息</span>", "focus": "實際完成 5 堂課｜游 3.0km・騎 0.0km・跑 18.3km｜CTL 38.3 / TSB -17.7"}, {"w": "W1", "mon_date": "2026-12-07", "dates": "12/07–12/13", "phase": "P1", "phaseName": "基礎收尾高峰", "type": "normal", "swim": 1.6, "bike": 4.8, "run": 3.5, "tss": 580, "mon": "休息 或 40m Z1 恢復騎", "tue": "游 45m (10×100m 休20s) + 騎 55m Z2", "wed": "田徑場 400m×14（休60–75s，基礎期收尾）", "thu": "單車甜蜜點 2×20m @ 88–92% FTP (60m)", "fri": "游 50m (3×400m+200m) + 輕鬆跑 40m", "sat": "長騎 2h (50–55km，練 50g/h 補給) + 15m 轉換跑", "sun": "長跑 95m (16–17km 純有氧 Z2)", "focus": "銜接前 3 週 500+ 打底滿 4 週！單車首破 2 小時＋甜蜜點 2×20m。", "isActual": false, "hasActual": false, "ctl": 45.2, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W2", "mon_date": "2026-12-14", "dates": "12/14–12/20", "phase": "P1", "phaseName": "恢復＋校準 #1", "type": "deload", "swim": 1.3, "bike": 3.0, "run": 2.2, "tss": 360, "mon": "完全休息", "tue": "游 40m (6×100m 輕鬆技術) + 騎 45m Z1-Z2", "wed": "田徑場 400m×6（輕快流暢，維持彈性）", "thu": "單車 20m FTP 測試 (55m，新鮮雙腿精準校準)", "fri": "游 40m (1,400m 輕鬆巡航)", "sat": "長騎縮短 75m (輕鬆有氧)", "sun": "長跑縮短 65m (輕鬆有氧)", "focus": "收掉連 4 週 500+ 疲勞！週四用新鮮雙腿測 20m FTP，準備進專項建構。", "isActual": false, "hasActual": false, "ctl": 46.2, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W3", "mon_date": "2026-12-21", "dates": "12/21–12/27", "phase": "P2", "phaseName": "專項建構 I", "type": "normal", "swim": 1.6, "bike": 5.2, "run": 3.5, "tss": 600, "mon": "休息 或 45m Z1 恢復騎", "tue": "游 45m (6×200m CSS閾值 休20s) + 騎 55m Z2", "wed": "早上自跑：1000m×5（閾值配速，休75–90s）", "thu": "單車閾值 3×10m @ 95–100% FTP (58m)", "fri": "游 50m (4×400m 練抬頭定位) + 輕鬆跑 40m", "sat": "長騎 2h15m (55–65km) + 15m 轉換跑", "sun": "長跑 95m (16km 穩定有氧)", "focus": "提前進入專項建構期！全面升級中長段閾值（200m 游／10m 閾值騎／1000m 跑）。", "isActual": false, "hasActual": false, "ctl": 52.3, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W4", "mon_date": "2026-12-28", "dates": "12/28–01/03", "phase": "P2", "phaseName": "專項建構 I", "type": "normal", "swim": 1.7, "bike": 5.5, "run": 3.6, "tss": 640, "mon": "休息 或 45m Z1 恢復騎", "tue": "游 50m (6×200m 閾值) + 騎 55m Z2", "wed": "早上自跑：1600m×3（閾值巡航，休90s）", "thu": "單車低轉肌耐 3×10m @ 65–70rpm / 85–90% (58m)", "fri": "游 50m (2×800m 含定位) + 輕鬆跑 40m", "sat": "長騎 2h30m (65–70km，元旦連假) + 20m 轉換跑", "sun": "長跑 100m (17km 穩定有氧)", "focus": "趁元旦連假拉出 2.5 小時長騎，週四導入低轉速肌耐力，週五升級 2×800m。", "isActual": false, "hasActual": false, "ctl": 58.4, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W5", "mon_date": "2027-01-04", "dates": "01/04–01/10", "phase": "P2", "phaseName": "專項高峰 I", "type": "normal", "swim": 1.7, "bike": 5.8, "run": 3.8, "tss": 680, "mon": "休息 或 45m Z1 恢復騎", "tue": "游 50m (7×200m 閾值) + 騎 55m Z2", "wed": "早上自跑：2000m×3（閾值配速，休2m）", "thu": "單車閾值 3×10m @ 95–100% FTP (58m)", "fri": "游 50m (2×800m+400m) + 輕鬆跑 40m", "sat": "長騎 2h45m (70–75km，含 2×20m 113賽速) + 20m 跑", "sun": "長跑 105m (18–19km 穩定長跑)", "focus": "專項第一波高峰（TSS ~680）：2000m×3 閾值跑＋長騎首加 113 賽速段。", "isActual": false, "hasActual": false, "ctl": 64.4, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W6", "mon_date": "2027-01-11", "dates": "01/11–01/17", "phase": "P2", "phaseName": "恢復週 #2", "type": "deload", "swim": 1.3, "bike": 3.4, "run": 2.4, "tss": 400, "mon": "完全休息", "tue": "游 40m (4×200m 輕鬆) + 騎 45m Z2", "wed": "早上自跑：1000m×3（輕鬆閾值）", "thu": "單車輕鬆騎 45m (Z2，不拚強度)", "fri": "游 40m (1,500m 輕鬆游)", "sat": "長騎縮短 90m (Z2 輕鬆踩)", "sun": "長跑縮短 70m (11–12km Z2)", "focus": "練 3 減 1（W3–W5 → W6）！吸收第一波專項負荷，檢視體重是否逼近 68–69 kg。", "isActual": false, "hasActual": false, "ctl": 63.3, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W7", "mon_date": "2027-01-18", "dates": "01/18–01/24", "phase": "P2", "phaseName": "專項強化 II", "type": "normal", "swim": 1.7, "bike": 6.0, "run": 3.7, "tss": 680, "mon": "休息 或 45m Z1 恢復騎", "tue": "游 50m (4×300m 略快賽速 休20s) + 騎 55m Z2", "wed": "早上自跑：1600m×4（12K 目標賽速，休90s）", "thu": "單車高甜蜜點 2×20m @ 92–96% FTP (60m)", "fri": "游 50m (1,500m 連續游) + 輕鬆跑 40m", "sat": "長騎 3h (75–80km，含 2×25m 賽速) + 20m 轉換跑", "sun": "長跑 95m (16–17km Z2)", "focus": "單車首次突破 3 小時（75–80 km），週五進入 1,500m 連續游不休。", "isActual": false, "hasActual": false, "ctl": 68.5, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W8", "mon_date": "2027-01-25", "dates": "01/25–01/31", "phase": "P3", "phaseName": "巔峰建構", "type": "normal", "swim": 1.8, "bike": 6.3, "run": 3.8, "tss": 720, "mon": "休息 或 45m Z1 恢復騎", "tue": "游 50m (5×300m 休20s) + 騎 55m Z2", "wed": "早上自跑：2000m×3（12K 目標賽速，休2m）", "thu": "單車 113 連續巡航 1×35m @ 80–85% FTP (55m)", "fri": "游 50m (1,600m 連續游) + 輕鬆跑 40m", "sat": "長騎 3h15m (80km，練 65–70g/h 補給) + 25m 跑", "sun": "長跑 100m (17–18km Z2)", "focus": "TSS 站上 720！單車距離推到 80 km，週四練 35 分鐘連續賽速巡航。", "isActual": false, "hasActual": false, "ctl": 73.9, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W9", "mon_date": "2027-02-01", "dates": "02/01–02/07", "phase": "P3", "phaseName": "春節訓練營", "type": "normal", "swim": 1.8, "bike": 6.6, "run": 3.8, "tss": 760, "mon": "休息 或 45m Z1 恢復騎", "tue": "游 50m (5×300m 休20s) + 騎 55m Z2", "wed": "早上自跑：3000m×2（12K 賽速，休2.5m）", "thu": "單車高甜蜜點 2×20m @ 92–96% FTP (60m)", "fri": "游 50m (1,700m 連續游) + 輕鬆跑 40m", "sat": "🔥 春節長騎 3h15–3h30 (85km) + 20m 轉換跑", "sun": "長跑 100m (17–18km 穩定有氧)", "focus": "趁春節連假時間充裕吃下高量訓練營（TSS ~760），3000m×2 替 B 賽熱機！", "isActual": false, "hasActual": false, "ctl": 79.2, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W10", "mon_date": "2027-02-08", "dates": "02/08–02/14", "phase": "P3", "phaseName": "恢復週 #3", "type": "deload", "swim": 1.4, "bike": 3.5, "run": 2.4, "tss": 420, "mon": "完全休息", "tue": "游 40m (4×200m 輕鬆水感) + 騎 45m Z2", "wed": "早上自跑：1000m×3（12K 賽速開腳，不累積疲勞）", "thu": "單車輕鬆騎 45m（含 2×8m 賽速維持手感）", "fri": "游 45m (1,500m 輕鬆巡航)", "sat": "長騎縮短 90m (Z2 輕鬆踩)", "sun": "長跑縮短 65m (輕鬆有氧)", "focus": "練 3 減 1（W7–W9 → W10）！徹底恢復並替下週 2/21 12K B 賽養出新鮮雙腿。", "isActual": false, "hasActual": false, "ctl": 76.3, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W11", "mon_date": "2027-02-15", "dates": "02/15–02/21", "phase": "P3", "phaseName": "B 級賽事週", "type": "brace", "swim": 1.5, "bike": 3.6, "run": 2.8, "tss": 500, "mon": "完全休息", "tue": "游 45m (4×300m 輕鬆巡航) + 騎 45m Z2", "wed": "田徑場 400m×6（陪兒子輕鬆開腳）", "thu": "單車輕鬆騎 45m（含 3×3m 賽速維持手感）", "fri": "游 45m (1,500m 輕鬆水感)", "sat": "輕鬆單車 60m Z1-Z2（留腿給週日比賽）", "sun": "🏁 2/21 12K 路跑 B 級賽（新鮮雙腿全力驗收！）", "focus": "W10 剛恢復完、週六主動保腿，2/21 12K B 賽準備跑出漂亮成績！", "isActual": false, "hasActual": false, "ctl": 75.5, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W12", "mon_date": "2027-02-22", "dates": "02/22–02/28", "phase": "P3", "phaseName": "113 終極模擬", "type": "normal", "swim": 1.8, "bike": 6.5, "run": 3.2, "tss": 760, "mon": "完全休息（B 賽後恢復）", "tue": "游 50m (4×300m) + 騎 50m Z1 恢復騎", "wed": "輕鬆跑 45m（B 賽後保護，不跑間歇）", "thu": "單車 113 連續巡航 1×35m @ 80–85% FTP (55m)", "fri": "游 50m (1,900m 一次游完 113 距離模擬)", "sat": "🔥 終極模擬日：2/27 長騎 3h15–3h30 (85–90km) + 10km 轉換跑", "sun": "輕鬆恢復跑 50m 或完全休息（接 228 連假充分恢復）", "focus": "113 最關鍵的一週（TSS ~760）！2/27 完整演練 90km 補給、裝備與轉換跑。", "isActual": false, "hasActual": false, "ctl": 80.6, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W13", "mon_date": "2027-03-01", "dates": "03/01–03/07", "phase": "P3", "phaseName": "恢復過渡 #4", "type": "deload", "swim": 1.5, "bike": 3.8, "run": 2.7, "tss": 460, "mon": "完全休息（228 連假補眠）", "tue": "游 45m (4×300m 輕鬆巡航) + 騎 45m Z2", "wed": "早上自跑：8 km 穩定節奏跑（113 目標半馬配速）", "thu": "單車 50m（含 2×12m 113 比賽瓦數）", "fri": "游 45m (1,600m 巡航)", "sat": "長騎縮短 105m (50km 輕鬆巡航) + 10m 轉換跑", "sun": "長跑縮短 75m (12–13km 輕鬆有氧)", "focus": "吸收終極模擬疲勞；3/7 起正式停止減重熱量赤字，體重定型於 66–68 kg！", "isActual": false, "hasActual": false, "ctl": 78.3, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W14", "mon_date": "2027-03-08", "dates": "03/08–03/14", "phase": "P4", "phaseName": "調整賽週", "type": "crace", "swim": 1.5, "bike": 3.5, "run": 2.4, "tss": 460, "mon": "完全休息", "tue": "游 45m (6×100m 賽速抓水) + 騎 45m Z2", "wed": "早上自跑：1000m×3（113 賽速，休90s）", "thu": "單車 45m（含 2×10m 113 比賽瓦數）", "fri": "游 45m (1,400m 輕鬆水感)", "sat": "🏁 3/13 太平洋馬拉松 12K（以 113 半馬配速順跑，勿力竭）", "sun": "輕鬆長騎 90m（Z2 排乳酸、活動雙腿）", "focus": "報 12K 當作最後一次 113 賽速節奏課順跑完賽，保護兩週後的 A 賽。", "isActual": false, "hasActual": false, "ctl": 76.4, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W15", "mon_date": "2027-03-15", "dates": "03/15–03/21", "phase": "P4", "phaseName": "減量 Taper", "type": "deload", "swim": 1.3, "bike": 3.0, "run": 1.9, "tss": 350, "mon": "完全休息", "tue": "游 40m (6×100m 賽速抓水) + 騎 45m Z2", "wed": "田徑場 400m×6（陪兒子輕快開腳，休90s）", "thu": "單車 45m（含 3×5m 113 賽速瓦數）", "fri": "游 40m (1,200m 輕鬆水感)", "sat": "最後長騎 75m（輕鬆＋10m 賽速）+ 10m 轉換跑", "sun": "輕鬆跑 50m（含 4 趟 20s 加速跑）", "focus": "減量期把總量降約 45%，保留短段賽速維持神經彈性；檢查器材與胎壓。", "isActual": false, "hasActual": false, "ctl": 72.3, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}, {"w": "W16", "mon_date": "2027-03-22", "dates": "03/22–03/27", "phase": "P4", "phaseName": "113 比賽週", "type": "arace", "swim": 0.7, "bike": 1.1, "run": 0.6, "tss": 380, "mon": "完全休息（打包檢查清單）", "tue": "游 30m (1,000m 輕鬆水感) + 騎 35m Z1-Z2", "wed": "輕鬆跑 30m（含 3 趟 20s 加速跑）", "thu": "單車 30m（含 2×3m 賽速開腳，開始碳水超補）", "fri": "休息＋交車報到（可輕游 10m 或散步 15m）", "sat": "🏆 3/27 113 鐵人三項正式開賽！穩配速、照表補給！", "focus": "TSB 回彈至 +8 至 +15，週四起碳水超補、早睡補眠，享受比賽！", "isActual": false, "hasActual": false, "ctl": 69.5, "tsb": null, "act_swim": null, "act_bike": null, "act_run": null, "act_tss": null}];
+    const META = {"source": "Intervals.icu API（自動同步）", "syncedAt": "2026/12/04 10:03", "latestRide": "2026/12/03", "ctl": 38.3, "atl": 56.0, "tsb": -17.7, "peakCtl": 80.6, "weight": null, "histSwimH": 7.0, "histBikeH": 10.2, "histRunH": 28.4, "nHist": 13};
 
-    document.getElementById("syncPill").textContent = `資料同步：${META.dbMtime}（最新紀錄 ${META.latestRide}）`;
+    document.getElementById("syncPill").textContent = `Intervals.icu 自動同步：${META.syncedAt}（最新紀錄 ${META.latestRide}）`;
+    const wtSub = META.weight ? `目前紀錄 ${META.weight} kg → 目標 66–68 kg` : `體重 72 → 66–68 kg｜W2 測 20m FTP`;
     document.getElementById("kpiGrid").innerHTML = `
       <div class="kpi">
-        <div class="label">目前體能狀態（PMC）</div>
+        <div class="label">目前體能狀態（Intervals.icu）</div>
         <div class="val">CTL ${META.ctl}｜ATL ${META.atl}</div>
         <div class="sub">TSB：${META.tsb > 0 ? "+" : ""}${META.tsb}｜預估巔峰 CTL ${META.peakCtl}</div>
       </div>
       <div class="kpi">
-        <div class="label">2026 年度累計</div>
-        <div class="val">${(META.ytdSwimH + META.ytdBikeH + META.ytdRunH).toFixed(1)} 小時</div>
-        <div class="sub">游 ${META.ytdSwimH}h (${META.ytdSwimKm}k)｜騎 ${META.ytdBikeH}h (${META.ytdBikeKm}k)｜跑 ${META.ytdRunH}h (${META.ytdRunKm}k)</div>
+        <div class="label">9/7 起累計實績</div>
+        <div class="val">${(META.histSwimH + META.histBikeH + META.histRunH).toFixed(1)} 小時</div>
+        <div class="sub">游 ${META.histSwimH}h｜騎 ${META.histBikeH}h｜跑 ${META.histRunH}h</div>
       </div>
       <div class="kpi">
         <div class="label">A 級目標賽</div>
@@ -388,7 +236,7 @@
       <div class="kpi">
         <div class="label">負荷與體重目標</div>
         <div class="val">TSS 580 → 760</div>
-        <div class="sub">體重 72 → 66–68 kg｜W2 測 20m FTP</div>
+        <div class="sub">${wtSub}</div>
       </div>
     `;
 
@@ -417,18 +265,18 @@
           : "b-" + item.phase.toLowerCase();
 
         const checkHtml = item.isActual
-          ? `<span title="已由 GoldenCheetah 匯入" style="color:#22c55e;font-weight:700;">●</span>`
+          ? `<span title="已由 Intervals.icu 自動匯入" style="color:#22c55e;font-weight:700;">●</span>`
           : `<input type="checkbox" class="done-check" data-w="${item.w}" ${doneMap[item.w] ? "checked" : ""} />`;
 
         let metricsHtml = `
           <span class="badge ${phaseClass}">${item.phaseName}</span>
-          <div style="margin-top:4px;"><strong>${totalH}h</strong>｜<strong>TSS ${item.tss}</strong></div>
+          <div style="margin-top:4px;"><strong>${totalH}h</strong>｜<strong>Load ${item.tss}</strong></div>
           <div><span class="tag-swim">游 ${item.swim}h</span> · <span class="tag-bike">騎 ${item.bike}h</span> · <span class="tag-run">跑 ${item.run}h</span></div>
           <div style="color:#94a3b8;">CTL ${item.ctl}${item.tsb !== null && item.tsb !== undefined ? "｜TSB " + item.tsb : "（預估）"}</div>
         `;
         if (!item.isActual && item.hasActual) {
           const actTot = (item.act_swim + item.act_bike + item.act_run).toFixed(1);
-          metricsHtml += `<div style="color:#86efac;margin-top:3px;">實績：${actTot}h｜TSS ${item.act_tss}</div>`;
+          metricsHtml += `<div style="color:#86efac;margin-top:3px;">實績：${actTot}h｜Load ${item.act_tss}</div>`;
         }
 
         tr.innerHTML = `
@@ -486,32 +334,28 @@
       const barW = Math.min(28, step * 0.64);
       const splitIdx = META.nHist;
 
-      if (chartMode === "hours") {
-        legend.innerHTML = `
-          <span><i class="dot" style="background:var(--swim)"></i>游泳（小時）</span>
-          <span><i class="dot" style="background:var(--bike)"></i>自行車（小時）</span>
-          <span><i class="dot" style="background:var(--run)"></i>跑步（小時）</span>
-          <span><i class="dot" style="background:#cbd5e1;opacity:0.45"></i>右側半透明為未來 16 週規劃</span>
-          <span><i class="dot" style="background:var(--race-b)"></i>2/21 B 賽</span>
-          <span><i class="dot" style="background:var(--race-c)"></i>3/13 太平洋 12K</span>
-          <span><i class="dot" style="background:var(--race-a)"></i>3/27 113 A 賽</span>
-        `;
-      } else {
-        legend.innerHTML = `
-          <span><i class="dot" style="background:var(--tss)"></i>每週 TriScore / TSS（左軸）</span>
-          <span><i class="dot" style="background:var(--ctl)"></i>體能負荷 CTL 曲線（右軸）</span>
-          <span><i class="dot" style="background:var(--race-b)"></i>2/21 B 賽</span>
-          <span><i class="dot" style="background:var(--race-c)"></i>3/13 太平洋 12K</span>
-          <span><i class="dot" style="background:var(--race-a)"></i>3/27 113 A 賽</span>
-        `;
-      }
+      legend.innerHTML = chartMode === "hours" ? `
+        <span><i class="dot" style="background:var(--swim)"></i>游泳（小時）</span>
+        <span><i class="dot" style="background:var(--bike)"></i>自行車（小時）</span>
+        <span><i class="dot" style="background:var(--run)"></i>跑步（小時）</span>
+        <span><i class="dot" style="background:#cbd5e1;opacity:0.45"></i>右側半透明為未來 16 週規劃</span>
+        <span><i class="dot" style="background:var(--race-b)"></i>2/21 B 賽</span>
+        <span><i class="dot" style="background:var(--race-c)"></i>3/13 太平洋 12K</span>
+        <span><i class="dot" style="background:var(--race-a)"></i>3/27 113 A 賽</span>
+      ` : `
+        <span><i class="dot" style="background:var(--tss)"></i>每週 Load / TSS（左軸）</span>
+        <span><i class="dot" style="background:var(--ctl)"></i>體能負荷 CTL 曲線（右軸）</span>
+        <span><i class="dot" style="background:var(--race-b)"></i>2/21 B 賽</span>
+        <span><i class="dot" style="background:var(--race-c)"></i>3/13 太平洋 12K</span>
+        <span><i class="dot" style="background:var(--race-a)"></i>3/27 113 A 賽</span>
+      `;
 
       let html = "";
       const splitX = padL + splitIdx * step;
       html += `<rect x="${padL}" y="${padT}" width="${splitX - padL}" height="${plotH}" fill="rgba(148,163,184,0.05)"/>`;
       html += `<rect x="${splitX}" y="${padT}" width="${W - padR - splitX}" height="${plotH}" fill="rgba(37,99,235,0.04)"/>`;
       html += `<line x1="${splitX}" y1="${padT - 10}" x2="${splitX}" y2="${padT + plotH}" stroke="#38bdf8" stroke-dasharray="4,3" stroke-width="1.5"/>`;
-      html += `<text x="${splitX - 6}" y="${padT - 14}" text-anchor="end" fill="#94a3b8" font-size="11" font-weight="600">◀ 過去實績（GoldenCheetah）</text>`;
+      html += `<text x="${splitX - 6}" y="${padT - 14}" text-anchor="end" fill="#94a3b8" font-size="11" font-weight="600">◀ 過去實績（Intervals.icu）</text>`;
       html += `<text x="${splitX + 6}" y="${padT - 14}" text-anchor="start" fill="#7dd3fc" font-size="11" font-weight="600">未來 16 週規劃 ▶</text>`;
 
       if (chartMode === "hours") {
@@ -586,7 +430,7 @@
           const wk = WEEKS[Number(g.dataset.idx)];
           const tot = (wk.swim + wk.bike + wk.run).toFixed(1);
           const tag = wk.isActual ? "實績" : "規劃";
-          tooltip.innerHTML = `<strong>[${tag}] ${wk.w}（${wk.dates}｜${wk.phaseName}）</strong>：總時 <strong>${tot}h</strong>（游 ${wk.swim}h・騎 ${wk.bike}h・跑 ${wk.run}h）｜週 TriScore/TSS <strong>${wk.tss}</strong>｜CTL <strong>${wk.ctl}</strong> — ${wk.focus}`;
+          tooltip.innerHTML = `<strong>[${tag}] ${wk.w}（${wk.dates}｜${wk.phaseName}）</strong>：總時 <strong>${tot}h</strong>（游 ${wk.swim}h・騎 ${wk.bike}h・跑 ${wk.run}h）｜週 Load <strong>${wk.tss}</strong>｜CTL <strong>${wk.ctl}</strong> — ${wk.focus}`;
         };
         g.addEventListener("mouseenter", showTip);
         g.addEventListener("click", showTip);
