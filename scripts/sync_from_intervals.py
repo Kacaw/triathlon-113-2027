@@ -11,6 +11,7 @@ import base64
 import datetime
 import json
 import os
+import sys
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -218,9 +219,23 @@ PLANNED_WEEKS = [
 def api_get(path, api_key):
     url = f"https://intervals.icu{path}"
     token = base64.b64encode(f"API_KEY:{api_key}".encode("utf-8")).decode("ascii")
-    req = urllib.request.Request(url, headers={"Authorization": f"Basic {token}", "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    headers = {
+        "Authorization": f"Basic {token}",
+        "Accept": "application/json",
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    }
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        body = ""
+        try:
+            body = e.read().decode("utf-8", errors="replace")[:300]
+        except Exception:
+            pass
+        print(f"HTTP {e.code} calling {path}: {body}", file=sys.stderr)
+        raise
 
 
 def map_sport(t):
@@ -264,7 +279,7 @@ def fetch_intervals_data():
         raise RuntimeError("缺少環境變數 INTERVALS_API_KEY")
     athlete_id = os.environ.get("INTERVALS_ATHLETE_ID", "0").strip() or "0"
 
-    tw_now = datetime.datetime.utcnow() + datetime.timedelta(hours=8)
+    tw_now = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=8)
     today = tw_now.date()
     oldest = HISTORY_START.isoformat()
     newest = today.isoformat()
@@ -293,6 +308,9 @@ def fetch_intervals_data():
     seen = []
     for a in sorted(acts, key=lambda x: (x.get("start_date_local") or "", 1 if x.get("source") == "STRAVA" else 0)):
         if a.get("ignored"):
+            continue
+        # Skip empty Strava API stubs that contain no duration/load data
+        if a.get("source") == "STRAVA" and not (a.get("moving_time") or a.get("elapsed_time") or a.get("icu_training_load")):
             continue
         sdl = a.get("start_date_local") or ""
         if len(sdl) < 10:
