@@ -6,6 +6,11 @@ Intervals.icu API -> 2027 113 鐵人三項實績與 16 週週期儀表板自動�
   INTERVALS_API_KEY  (於 Intervals.icu 設定頁 Developer Settings 取得)
 選用環境變數：
   INTERVALS_ATHLETE_ID (預設 "0"，代表 API Key 所屬運動員)
+
+說明：
+  因 Strava API 條款限制，透過 Strava 匯入 Intervals.icu 的舊紀錄在 API 中僅回傳空白占位物件。
+  本腳本會自動合併 scripts/history_baseline.json（2026/09/07–12/03 完整基準紀錄）與
+  Intervals.icu API 即時原生紀錄（Coros ＋ MyWhoosh 直連），自動去重不重複計算。
 """
 import base64
 import datetime
@@ -17,8 +22,10 @@ import urllib.parse
 import urllib.request
 from collections import defaultdict
 
-REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+REPO_ROOT = os.path.dirname(SCRIPT_DIR)
 OUT_HTML = os.path.join(REPO_ROOT, "index.html")
+BASELINE_FILE = os.path.join(SCRIPT_DIR, "history_baseline.json")
 HISTORY_START = datetime.date(2026, 9, 7)
 
 PLANNED_WEEKS = [
@@ -273,6 +280,13 @@ def fmt_pace_swim(sec, km):
     return f"{mm}:{ss:02d}/100m"
 
 
+def load_baseline():
+    if not os.path.exists(BASELINE_FILE):
+        return []
+    with open(BASELINE_FILE, "r", encoding="utf-8") as fp:
+        return json.load(fp)
+
+
 def fetch_intervals_data():
     api_key = os.environ.get("INTERVALS_API_KEY", "").strip()
     if not api_key:
@@ -287,29 +301,17 @@ def fetch_intervals_data():
     acts = api_get(f"/api/v1/athlete/{athlete_id}/activities?oldest={oldest}&newest={newest}", api_key)
     wellness = api_get(f"/api/v1/athlete/{athlete_id}/wellness?oldest={oldest}&newest={newest}", api_key)
 
-    # Index wellness by date
-    well_by_date = {}
     latest_weight = None
-    latest_ctl, latest_atl = 0.0, 0.0
     for w in wellness:
-        wid = w.get("id")
-        if not wid:
-            continue
-        well_by_date[wid] = w
-        if w.get("ctl") is not None:
-            latest_ctl = round(float(w["ctl"]), 1)
-        if w.get("atl") is not None:
-            latest_atl = round(float(w["atl"]), 1)
         if w.get("weight") is not None and float(w["weight"]) > 0:
             latest_weight = round(float(w["weight"]), 1)
 
-    # Deduplicate potential Strava + native duplicates (same sport within 5 min)
+    # 1. Collect valid non-stub activities from Intervals.icu API first
     cleaned = []
-    seen = []
+    seen = []  # (sport, ts, sec)
     for a in sorted(acts, key=lambda x: (x.get("start_date_local") or "", 1 if x.get("source") == "STRAVA" else 0)):
         if a.get("ignored"):
             continue
-        # Skip empty Strava API stubs that contain no duration/load data
         if a.get("source") == "STRAVA" and not (a.get("moving_time") or a.get("elapsed_time") or a.get("icu_training_load")):
             continue
         sdl = a.get("start_date_local") or ""
@@ -320,15 +322,43 @@ def fetch_intervals_data():
             ts = datetime.datetime.fromisoformat(sdl[:19])
         except Exception:
             continue
+        sec = float(a.get("moving_time") or a.get("elapsed_time") or 0)
+        if any(p_sp == sp and abs((ts - p_ts).total_seconds()) <= 600 for p_sp, p_ts, _ in seen):
+            continue
+        seen.append((sp, ts, sec))
+        cleaned.append((sp, ts, a))
+
+    # 2. Fill Strava-blocked historical gaps (2026-09-07 to 2026-12-03) from baseline
+    baseline_added = 0
+    for b in load_baseline():
+        sdl = b.get("start_date_local") or ""
+        if len(sdl) < 10:
+            continue
+        sp = map_sport(b.get("type"))
+        try:
+            ts = datetime.datetime.fromisoformat(sdl[:19])
+        except Exception:
+            continue
+        b_sec = float(b.get("moving_time") or 0)
+        # Skip if Intervals.icu already returned a matching native activity (same sport within 45 min, or same day with similar duration)
         is_dup = False
-        for prev_sp, prev_ts in seen:
-            if prev_sp == sp and abs((ts - prev_ts).total_seconds()) <= 300:
+        for p_sp, p_ts, p_sec in seen:
+            if p_sp != sp:
+                continue
+            if abs((ts - p_ts).total_seconds()) <= 2700:
+                is_dup = True
+                break
+            if ts.date() == p_ts.date() and p_sec > 0 and b_sec > 0 and abs(p_sec - b_sec) / max(p_sec, b_sec) <= 0.20:
                 is_dup = True
                 break
         if is_dup:
             continue
-        seen.append((sp, ts))
-        cleaned.append((sp, ts, a))
+        seen.append((sp, ts, b_sec))
+        cleaned.append((sp, ts, b))
+        baseline_added += 1
+
+    cleaned.sort(key=lambda x: x[1])
+    print(f"Intervals native={len(cleaned) - baseline_added}, baseline_filled={baseline_added}, total={len(cleaned)}")
 
     actual_weeks = defaultdict(lambda: {
         "swim_h": 0.0, "bike_h": 0.0, "run_h": 0.0, "other_h": 0.0,
@@ -336,6 +366,7 @@ def fetch_intervals_data():
         "tss": 0.0, "sessions": 0,
         "days": {i: [] for i in range(7)},
     })
+    daily_load = defaultdict(float)
     latest_ride_date = HISTORY_START
 
     for sp, ts, a in cleaned:
@@ -355,6 +386,7 @@ def fetch_intervals_data():
         np_w = float(a.get("icu_weighted_avg_watts") or a.get("icu_average_watts") or 0)
         avg_mps = float(a.get("average_speed") or 0)
 
+        daily_load[d] += load
         wk["tss"] += load
         wk["sessions"] += 1
         if sp == "Swim":
@@ -384,6 +416,20 @@ def fetch_intervals_data():
             desc = f"<span class='tag-rest'>{a.get('type', 'Other')}</span> {mins:.0f}m <span class='mini-tss'>L:{load:.0f}</span>"
         wk["days"][d.weekday()].append(desc)
 
+    # Compute consistent daily PMC (CTL 42d / ATL 7d) from merged daily_load
+    # Seeded at actual 2026-09-06 baseline (CTL 20.0, ATL 20.0)
+    pmc = {}
+    ctl, atl = 20.0, 20.0
+    cur = HISTORY_START
+    while cur <= today:
+        dl = daily_load.get(cur, 0.0)
+        ctl = ctl + (dl - ctl) / 42.0
+        atl = atl + (dl - atl) / 7.0
+        pmc[cur] = (round(ctl, 1), round(atl, 1), round(ctl - atl, 1))
+        cur += datetime.timedelta(days=1)
+
+    latest_ctl, latest_atl, latest_tsb = pmc.get(today, (round(ctl, 1), round(atl, 1), round(ctl - atl, 1)))
+
     combined = []
     first_plan_mon = datetime.date.fromisoformat(PLANNED_WEEKS[0]["mon_date"])
     hist_mon = HISTORY_START
@@ -395,11 +441,7 @@ def fetch_intervals_data():
         sun = hist_mon + datetime.timedelta(days=6)
         mon_iso = hist_mon.isoformat()
         wk = actual_weeks.get(mon_iso)
-        w_key = min(sun, today).isoformat()
-        w_rec = well_by_date.get(w_key, {})
-        e_ctl = round(float(w_rec.get("ctl") or 0), 1)
-        e_atl = round(float(w_rec.get("atl") or 0), 1)
-        e_tsb = round(e_ctl - e_atl, 1)
+        e_ctl, e_atl, e_tsb = pmc.get(min(sun, today), (0.0, 0.0, 0.0))
         is_current = hist_mon <= today <= sun
         day_texts = []
         for wd in range(7):
@@ -439,11 +481,8 @@ def fetch_intervals_data():
         wk = actual_weeks.get(mon_iso)
         has_actual = wk is not None and wk["sessions"] > 0
 
-        if sun_d <= today and sun_d.isoformat() in well_by_date:
-            w_rec = well_by_date[sun_d.isoformat()]
-            e_ctl = round(float(w_rec.get("ctl") or proj_ctl), 1)
-            e_atl = round(float(w_rec.get("atl") or proj_ctl), 1)
-            e_tsb = round(e_ctl - e_atl, 1)
+        if sun_d <= today and sun_d in pmc:
+            e_ctl, _, e_tsb = pmc[sun_d]
             proj_ctl = e_ctl
         else:
             daily_s = pw["tss"] / 7.0
@@ -479,7 +518,7 @@ def fetch_intervals_data():
         "latestRide": latest_ride_date.strftime("%Y/%m/%d"),
         "ctl": latest_ctl,
         "atl": latest_atl,
-        "tsb": round(latest_ctl - latest_atl, 1),
+        "tsb": latest_tsb,
         "peakCtl": peak_ctl,
         "weight": latest_weight,
         "histSwimH": tot_s,
