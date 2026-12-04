@@ -324,7 +324,23 @@ def fetch_intervals_data():
         seen.append((sp, ts))
         cleaned.append((sp, ts, a))
 
-    print(f"Pure Intervals.icu activities loaded: {len(cleaned)} (from {oldest} to {newest})")
+    # Diagnostic summary by source & 11/23 week raw inspection
+    src_counts = defaultdict(int)
+    type_counts = defaultdict(int)
+    for a in acts:
+        s_name = a.get("source") or "UNKNOWN"
+        if s_name == "STRAVA" and not (a.get("moving_time") or a.get("elapsed_time") or a.get("icu_training_load")):
+            s_name = "STRAVA_STUB_BLOCKED"
+        src_counts[s_name] += 1
+        type_counts[a.get("type") or "NONE"] += 1
+    print(f"RAW API count={len(acts)} | loaded={len(cleaned)} ({oldest} to {newest})")
+    print("BY_SOURCE:", dict(src_counts))
+    print("BY_TYPE:", dict(type_counts))
+    print("RAW_1123_WEEK:")
+    for a in sorted(acts, key=lambda x: x.get("start_date_local") or ""):
+        sdl = a.get("start_date_local") or ""
+        if "2026-11-23" <= sdl[:10] <= "2026-11-29":
+            print(f"  {sdl[:19]} | src={a.get('source')} | type={a.get('type')} | mov={a.get('moving_time')} | elap={a.get('elapsed_time')} | load={a.get('icu_training_load')} | ign={a.get('ignored')} | note={a.get('_note')}")
 
     actual_weeks = defaultdict(lambda: {
         "swim_h": 0.0, "bike_h": 0.0, "run_h": 0.0, "other_h": 0.0,
