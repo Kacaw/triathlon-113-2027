@@ -9,8 +9,10 @@ Intervals.icu API -> 2027 113 鐵人三項實績與 16 週週期儀表板自動�
 """
 import base64
 import datetime
+import html as html_lib
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.parse
@@ -250,6 +252,151 @@ def map_sport(t):
     return "Other"
 
 
+def _detect_interval_kind(a):
+    """Parse Intervals.icu interval_summary (e.g. ['12x 1m30s', '3x 10m 168w']) -> 'short' | 'long' | None."""
+    summary = a.get("interval_summary") or []
+    if isinstance(summary, str):
+        summary = [summary]
+    has_short = False
+    has_long = False
+    for line in summary:
+        s = str(line).lower()
+        # Match repetition count like "12x" or "3x"
+        m_rep = re.search(r"(\d+)\s*[x×]", s)
+        reps = int(m_rep.group(1)) if m_rep else 1
+        if reps < 2:
+            continue
+        # Parse duration in seconds if present (e.g. "1m30s", "10m", "45s")
+        tail = s[m_rep.end():]
+        m_dur = re.search(r"(\d+)\s*m(?:\s*(\d+)\s*s)?|(\d+)\s*s", tail)
+        sec = 0
+        if m_dur:
+            if m_dur.group(1):
+                sec = int(m_dur.group(1)) * 60 + int(m_dur.group(2) or 0)
+            elif m_dur.group(3):
+                sec = int(m_dur.group(3))
+        if 0 < sec <= 210 and reps >= 3:
+            has_short = True
+        elif 210 < sec <= 1200 and reps >= 2:
+            has_long = True
+    if has_long:
+        return "long"
+    if has_short:
+        return "short"
+    return None
+
+
+def classify_workout(sp, a, sec, km, avg_hr, np_w):
+    """
+    自動判別訓練核心分類，回傳 (label, css_class)。
+    優先順序：1) 手動標題關鍵字  2) 間歇／強度品質課  3) 耐力長課  4) 恢復課  5) 輕鬆有氧課
+    """
+    name = (a.get("name") or "").strip()
+    nl = name.lower()
+    mins = sec / 60.0
+    intensity = float(a.get("icu_intensity") or 0)
+    vi = float(a.get("icu_variability_index") or 0)
+    max_hr = float(a.get("max_heartrate") or 0)
+    int_kind = _detect_interval_kind(a)
+
+    if sp == "Run":
+        # 1. Manual title override
+        if any(k in nl for k in ("比賽", "race", "馬拉松", "路跑賽")):
+            return ("賽事", "cat-race")
+        if any(k in nl for k in ("恢復", "recovery")):
+            return ("恢復跑", "cat-rec")
+        if any(k in nl for k in ("短間歇", "400m", "400x", "400×", "200m")):
+            return ("短間歇", "cat-int")
+        if any(k in nl for k in ("長間歇", "1000m", "1600m", "2000m", "3000m", "間歇", "interval", "vo2")):
+            return ("長間歇", "cat-int")
+        if any(k in nl for k in ("節奏", "tempo", "閾值", "threshold", "乳酸")):
+            return ("節奏跑", "cat-tempo")
+        if any(k in nl for k in ("轉換", "brick")):
+            return ("轉換跑", "cat-tempo")
+        if any(k in nl for k in ("長跑", "lsd", "long run")):
+            return ("長跑", "cat-long")
+        if any(k in nl for k in ("輕鬆", "easy", "有氧")):
+            return ("輕鬆跑", "cat-easy")
+
+        # 2. Quality sessions FIRST (even if > 75 min, stays interval/tempo)
+        if int_kind == "short":
+            return ("短間歇", "cat-int")
+        if int_kind == "long" and (intensity >= 84 or avg_hr >= 134 or max_hr >= 146):
+            return ("長間歇", "cat-int")
+        if intensity >= 86 or (avg_hr >= 136 and mins >= 20):
+            return ("節奏跑", "cat-tempo")
+        # 3. Long run
+        if mins >= 75 or km >= 13.0:
+            return ("長跑", "cat-long")
+        # 4. Recovery run
+        if mins <= 35 and ((0 < avg_hr < 118) or (0 < intensity < 68)):
+            return ("恢復跑", "cat-rec")
+        # 5. Easy aerobic run
+        return ("輕鬆跑", "cat-easy")
+
+    if sp == "Bike":
+        # 1. Manual / MyWhoosh title override
+        if any(k in nl for k in ("ftp", "ramp test", "20m test")):
+            return ("FTP測試", "cat-int")
+        if any(k in nl for k in ("長騎", "long ride")):
+            return ("長騎", "cat-long")
+        if any(k in nl for k in ("恢復", "recovery", "陪")):
+            return ("恢復騎", "cat-rec")
+        if any(k in nl for k in ("低轉", "肌耐", "hill", "torque")):
+            return ("肌耐力騎", "cat-tempo")
+        if any(k in nl for k in ("vo2", "30/30", "30/15", "40/20", "間歇", "interval", "lactate", "spike", "ramps", "stepped")):
+            return ("間歇騎", "cat-int")
+        if any(k in nl for k in ("閾值", "threshold")):
+            return ("閾值騎", "cat-int")
+        if any(k in nl for k in ("甜蜜", "sweetspot", "sweet spot", "sst")):
+            return ("甜蜜點騎", "cat-tempo")
+        if any(k in nl for k in ("節奏", "tempo", "巡航")):
+            return ("節奏騎", "cat-tempo")
+        if any(k in nl for k in ("輕鬆", "easy", "endurance", "有氧")):
+            return ("長騎", "cat-long") if mins >= 90 else ("輕鬆騎", "cat-easy")
+
+        # 2. Quality sessions FIRST
+        if vi >= 1.10 and intensity >= 78:
+            return ("間歇騎", "cat-int")
+        if intensity >= 93:
+            return ("閾值騎", "cat-int")
+        if 84 <= intensity < 93:
+            return ("甜蜜點騎", "cat-tempo")
+        # 3. Long ride
+        if mins >= 90:
+            return ("長騎", "cat-long")
+        if 76 <= intensity < 84:
+            return ("節奏騎", "cat-tempo")
+        # 4. Recovery ride
+        if (0 < avg_hr < 105) or (0 < intensity < 60):
+            return ("恢復騎", "cat-rec")
+        # 5. Easy aerobic ride
+        return ("輕鬆騎", "cat-easy")
+
+    if sp == "Swim":
+        # 1. Manual title override
+        if any(k in nl for k in ("技術", "drill", "分解")):
+            return ("技術游", "cat-rec")
+        if any(k in nl for k in ("間歇", "100m", "200m", "300m", "閾值", "css")):
+            return ("間歇游", "cat-int")
+        if any(k in nl for k in ("長游", "連續", "模擬")):
+            return ("長游", "cat-long")
+        if any(k in nl for k in ("輕鬆", "恢復", "easy")):
+            return ("輕鬆游", "cat-easy")
+
+        # 2. Auto-detection
+        pace100 = (sec / (km * 10.0)) if (sec > 0 and km > 0) else 0
+        if km >= 1.8 or mins >= 48:
+            return ("長游", "cat-long")
+        if km >= 1.2 and 0 < pace100 <= 152:
+            return ("配速游", "cat-tempo")
+        if km < 1.2 or pace100 > 168 or (0 < avg_hr < 112 and km < 1.5):
+            return ("技術/輕鬆游", "cat-rec")
+        return ("有氧巡航游", "cat-easy")
+
+    return (a.get("type") or "其他", "cat-rec")
+
+
 def fmt_pace_run(mps):
     if not mps or mps <= 0:
         return ""
@@ -324,23 +471,7 @@ def fetch_intervals_data():
         seen.append((sp, ts))
         cleaned.append((sp, ts, a))
 
-    # Diagnostic summary by source & 11/23 week raw inspection
-    src_counts = defaultdict(int)
-    type_counts = defaultdict(int)
-    for a in acts:
-        s_name = a.get("source") or "UNKNOWN"
-        if s_name == "STRAVA" and not (a.get("moving_time") or a.get("elapsed_time") or a.get("icu_training_load")):
-            s_name = "STRAVA_STUB_BLOCKED"
-        src_counts[s_name] += 1
-        type_counts[a.get("type") or "NONE"] += 1
-    print(f"RAW API count={len(acts)} | loaded={len(cleaned)} ({oldest} to {newest})")
-    print("BY_SOURCE:", dict(src_counts))
-    print("BY_TYPE:", dict(type_counts))
-    print("RAW_1123_WEEK:")
-    for a in sorted(acts, key=lambda x: x.get("start_date_local") or ""):
-        sdl = a.get("start_date_local") or ""
-        if "2026-11-23" <= sdl[:10] <= "2026-11-29":
-            print(f"  {sdl[:19]} | src={a.get('source')} | type={a.get('type')} | mov={a.get('moving_time')} | elap={a.get('elapsed_time')} | load={a.get('icu_training_load')} | ign={a.get('ignored')} | note={a.get('_note')}")
+    print(f"Pure Intervals.icu activities loaded: {len(cleaned)} / raw={len(acts)} ({oldest} to {newest})")
 
     actual_weeks = defaultdict(lambda: {
         "swim_h": 0.0, "bike_h": 0.0, "run_h": 0.0, "other_h": 0.0,
@@ -367,13 +498,17 @@ def fetch_intervals_data():
         np_w = float(a.get("icu_weighted_avg_watts") or a.get("icu_average_watts") or 0)
         avg_mps = float(a.get("average_speed") or 0)
 
+        cat_label, cat_cls = classify_workout(sp, a, sec, km, avg_hr, np_w)
+        raw_title = html_lib.escape((a.get("name") or "").strip(), quote=True)
+        cat_html = f"<span class='cat-badge {cat_cls}' title='{raw_title}'>{cat_label}</span>"
+
         wk["tss"] += load
         wk["sessions"] += 1
         if sp == "Swim":
             wk["swim_h"] += hrs
             wk["swim_km"] += km
             pace = fmt_pace_swim(sec, km)
-            desc = f"<span class='tag-swim'>游</span> {mins:.0f}m / {km*1000:.0f}m"
+            desc = f"<span class='tag-swim'>游</span>{cat_html}{mins:.0f}m / {km*1000:.0f}m"
             if pace:
                 desc += f" ({pace})"
             desc += f" <span class='mini-tss'>L:{load:.0f}</span>"
@@ -381,19 +516,19 @@ def fetch_intervals_data():
             wk["bike_h"] += hrs
             wk["bike_km"] += km
             p_str = f" NP {np_w:.0f}W" if np_w > 0 else ""
-            desc = f"<span class='tag-bike'>騎</span> {mins:.0f}m / {km:.1f}km{p_str} <span class='mini-tss'>L:{load:.0f}</span>"
+            desc = f"<span class='tag-bike'>騎</span>{cat_html}{mins:.0f}m / {km:.1f}km{p_str} <span class='mini-tss'>L:{load:.0f}</span>"
         elif sp == "Run":
             wk["run_h"] += hrs
             wk["run_km"] += km
             pace = fmt_pace_run(avg_mps)
             hr_str = f" HR{avg_hr:.0f}" if avg_hr > 0 else ""
-            desc = f"<span class='tag-run'>跑</span> {mins:.0f}m / {km:.1f}km"
+            desc = f"<span class='tag-run'>跑</span>{cat_html}{mins:.0f}m / {km:.1f}km"
             if pace:
                 desc += f" ({pace}{hr_str})"
             desc += f" <span class='mini-tss'>L:{load:.0f}</span>"
         else:
             wk["other_h"] += hrs
-            desc = f"<span class='tag-rest'>{a.get('type', 'Other')}</span> {mins:.0f}m <span class='mini-tss'>L:{load:.0f}</span>"
+            desc = f"<span class='tag-rest'>{html_lib.escape(a.get('type') or 'Other')}</span> {mins:.0f}m <span class='mini-tss'>L:{load:.0f}</span>"
         wk["days"][d.weekday()].append(desc)
 
     combined = []
@@ -571,7 +706,7 @@ def generate_html(combined, meta):
     .legend span {{ display: inline-flex; align-items: center; gap: 5px; }}
     .dot {{ width: 10px; height: 10px; border-radius: 3px; display: inline-block; }}
     .table-wrap {{ overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 12px; }}
-    table {{ width: 100%; border-collapse: collapse; font-size: 0.8rem; min-width: 1080px; }}
+    table {{ width: 100%; border-collapse: collapse; font-size: 0.8rem; min-width: 1120px; }}
     th, td {{ border-bottom: 1px solid #1f2937; padding: 9px 7px; text-align: left; vertical-align: top; }}
     th {{ background: #0f172a; color: #cbd5e1; font-weight: 600; position: sticky; top: 0; z-index: 1; }}
     tr.is-hist td {{ background: rgba(15, 23, 42, 0.45); }}
@@ -585,6 +720,13 @@ def generate_html(combined, meta):
     .tag-bike {{ color: #86efac; font-weight: 700; }}
     .tag-run {{ color: #fdba74; font-weight: 700; }}
     .tag-rest {{ color: #64748b; }}
+    .cat-badge {{ display: inline-block; font-size: 0.67rem; font-weight: 600; padding: 0 5px; border-radius: 4px; margin: 0 4px 0 3px; vertical-align: baseline; white-space: nowrap; }}
+    .cat-rec {{ background: rgba(148, 163, 184, 0.18); color: #cbd5e1; }}
+    .cat-easy {{ background: rgba(34, 197, 94, 0.16); color: #86efac; }}
+    .cat-long {{ background: rgba(56, 189, 248, 0.18); color: #7dd3fc; }}
+    .cat-tempo {{ background: rgba(234, 179, 8, 0.18); color: #fde047; }}
+    .cat-int {{ background: rgba(244, 63, 94, 0.2); color: #fda4af; }}
+    .cat-race {{ background: rgba(168, 85, 247, 0.24); color: #d8b4fe; }}
     .mini-tss {{ display: inline-block; font-size: 0.69rem; color: #93c5fd; background: rgba(59, 130, 246, 0.14); padding: 0 4px; border-radius: 4px; margin-left: 2px; }}
     .act-box {{ margin-top: 5px; padding-top: 4px; border-top: 1px dashed #334155; color: #e2e8f0; font-size: 0.76rem; }}
     .done-check {{ transform: scale(1.12); cursor: pointer; accent-color: #22c55e; }}
