@@ -1,11 +1,47 @@
 [
   {
-    "external_id": "kacaw-2026-12-05-long-ride-120m",
+    "external_id": "kacaw-2026-12-08-sweetspot-30s",
     "category": "WORKOUT",
     "type": "Ride",
     "indoor": true,
-    "start_date_local": "2026-12-05T06:00:00",
-    "name": "120m 有氧耐力長騎（4x25m 含站姿舒緩）",
-    "description": "Warmup\n- 5m 55%\n- 5m 62%\n\nMain Set 4x\n- 14m 68%\n- 10m 76%\n- 1m 84%\n\nCooldown\n- 5m 60%\n- 5m 52%"
+    "start_date_local": "2026-12-08T06:00:00",
+    "name": "Sweetspot + 30s Finish (55m)",
+    "description": "Warmup\n- 3m 50%\n- 2m 62%\n- 1m 78%\n- 1m 110%\n- 2m 50%\n\nPrimer\n- 4m 92%\n- 3m 50%\n\nMain Set 2x\n- 14m 86%\n- 30s 140%\n- 4m 50%\n\nCooldown\n- 2m 50%"
+  },
+  {
+    "external_id": "kacaw-2026-12-09-aerobic-ramps",
+    "category": "WORKOUT",
+    "type": "Ride",
+    "indoor": true,
+    "start_date_local": "2026-12-09T06:00:00",
+    "name": "Aerobic Ramps 輕鬆波浪有氧 (45m)",
+    "description": "Warmup\n- 5m 55%\n\nMain Set 3x\n- 4m 62%\n- 4m 70%\n- 3m 78%\n\nCooldown\n- 4m 60%\n- 3m 50%"
+  },
+  {
+    "external_id": "kacaw-2026-12-10-spiked-tempo",
+    "category": "WORKOUT",
+    "type": "Ride",
+    "indoor": true,
+    "start_date_local": "2026-12-10T06:00:00",
+    "name": "Spiked Tempo 節奏巡航 (50m)",
+    "description": "Warmup\n- 3m 50%\n- 2m 62%\n- 1m 78%\n- 1m 110%\n- 2m 50%\n\nMain Set 3x\n- 3m 90%\n- 7m 78%\n- 2m 55%\n\nCooldown\n- 5m 50%"
+  },
+  {
+    "external_id": "kacaw-2026-12-11-recovery-openers",
+    "category": "WORKOUT",
+    "type": "Ride",
+    "indoor": true,
+    "start_date_local": "2026-12-11T06:00:00",
+    "name": "Active Recovery + Openers 恢復醒腳 (40m)",
+    "description": "Warmup\n- 20m 58%\n\nOpeners 4x\n- 30s 78%\n- 30s 55%\n\nCooldown\n- 11m 58%\n- 5m 50%"
+  },
+  {
+    "external_id": "kacaw-2026-12-12-tri-endurance-135m",
+    "category": "WORKOUT",
+    "type": "Ride",
+    "indoor": true,
+    "start_date_local": "2026-12-12T06:00:00",
+    "name": "Tri Endurance 2h15m 耐力長騎 (135m)",
+    "description": "Warmup\n- 3m 52%\n- 3m 62%\n\nOpeners 4x\n- 30s 82%\n- 30s 60%\n\nReset\n- 3m 58%\n\nMain Set 4x\n- 12m 68%\n- 10m 76%\n- 5m 82%\n- 1m 88%\n\nCooldown\n- 5m 60%\n- 5m 50%"
   }
 ]

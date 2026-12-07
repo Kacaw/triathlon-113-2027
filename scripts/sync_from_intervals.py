@@ -27,15 +27,15 @@ HISTORY_START = datetime.date(2026, 10, 5)  # 2026 年 10 月第一個完整週�
 PLANNED_WEEKS = [
     {
         "w": "W1", "mon_date": "2026-12-07", "dates": "12/07–12/13", "phase": "P1", "phaseName": "基礎收尾高峰", "type": "normal",
-        "swim": 1.6, "bike": 4.8, "run": 3.5, "tss": 580,
-        "mon": "休息 或 40m Z1 恢復騎",
-        "tue": "游 45m (10×100m 休20s) + 騎 55m Z2",
-        "wed": "田徑場 400m×14（休60–75s，基礎期收尾）",
-        "thu": "單車甜蜜點 2×20m @ 88–92% FTP (60m)",
-        "fri": "游 50m (3×400m+200m) + 輕鬆跑 40m",
-        "sat": "長騎 2h (50–55km，練 50g/h 補給) + 15m 轉換跑",
-        "sun": "長跑 95m (16–17km 純有氧 Z2)",
-        "focus": "銜接前 3 週 500+ 打底滿 4 週！單車首破 2 小時＋甜蜜點 2×20m。"
+        "swim": 1.6, "bike": 5.4, "run": 3.2, "tss": 585,
+        "mon": "中午上肢重訓 ＋ 晚恢復跑 20–25m ＋ 核心／徒手弓步蹲・登階",
+        "tue": "單車 Sweetspot+30s (55m) ＋ 晚游 50m（50%技術＋7–8×100m）",
+        "wed": "單車 Aerobic Ramps (45m) ＋ 晚田徑場 600m×8",
+        "thu": "單車 Spiked Tempo (50m) ＋ 晚游 50m（50%技術＋2×400m）",
+        "fri": "單車 Active Recovery+Openers (40m) ＋ 晚上休息",
+        "sat": "長騎 Tri Endurance 2h15m（練 50g/h 補給）",
+        "sun": "長跑 15K（約 90m 純有氧 Z2）",
+        "focus": "基礎收尾高峰（~585 Load）！週二 SST＋週三 600m×8＋週四 Spiked Tempo＋週六 2h15m＋游泳 50% 技術訓練。"
     },
     {
         "w": "W2", "mon_date": "2026-12-14", "dates": "12/14–12/20", "phase": "P1", "phaseName": "恢復＋校準 #1", "type": "deload",
