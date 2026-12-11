@@ -28,192 +28,193 @@ PLANNED_WEEKS = [
     {
         "w": "W1", "mon_date": "2026-12-07", "dates": "12/07–12/13", "phase": "P1", "phaseName": "基礎收尾高峰", "type": "normal",
         "swim": 1.6, "bike": 5.4, "run": 3.2, "tss": 585,
-        "mon": "中午上肢重訓 ＋ 晚恢復跑 20–25m ＋ 核心／徒手弓步蹲・登階",
-        "tue": "單車 Sweetspot+30s (55m) ＋ 晚游 50m（50%技術＋7–8×100m）",
-        "wed": "單車 Aerobic Ramps (45m) ＋ 晚田徑場 600m×8",
-        "thu": "單車 Spiked Tempo (50m) ＋ 晚游 50m（50%技術＋2×400m）",
-        "fri": "單車 Active Recovery+Openers (40m) ＋ 晚上休息",
-        "sat": "長騎 Tri Endurance 2h15m（練 50g/h 補給）",
-        "sun": "長跑 15K（約 90m 純有氧 Z2）",
+        "mon": "中午上肢重訓 ＋ 晚恢復跑 20–25m ＋ 核心／徒手弓步蹲・登階 <span class='plan-tss'>L:35</span>",
+        "tue": "單車 Sweetspot+30s (55m) <span class='plan-tss'>L:58</span> ＋ 晚游 50m（50%技術＋7–8×100m）<span class='plan-tss'>L:42</span>",
+        "wed": "單車 Aerobic Ramps (45m) <span class='plan-tss'>L:42</span> ＋ 晚田徑場 600m×8 <span class='plan-tss'>L:68</span>",
+        "thu": "單車 Spiked Tempo (50m) <span class='plan-tss'>L:52</span> ＋ 晚游 50m（50%技術＋2×400m）<span class='plan-tss'>L:43</span>",
+        "fri": "單車 Active Recovery+Openers (40m) <span class='plan-tss'>L:30</span> ＋ 晚上休息",
+        "sat": "長騎 Tri Endurance 2h15m（練 50g/h 補給）<span class='plan-tss'>L:120</span>",
+        "sun": "長跑 15K（約 90m 純有氧 Z2）<span class='plan-tss'>L:95</span>",
         "focus": "基礎收尾高峰（~585 Load）！週二 SST＋週三 600m×8＋週四 Spiked Tempo＋週六 2h15m＋游泳 50% 技術訓練。"
     },
     {
         "w": "W2", "mon_date": "2026-12-14", "dates": "12/14–12/20", "phase": "P1", "phaseName": "恢復＋校準 #1", "type": "deload",
         "swim": 1.3, "bike": 3.0, "run": 2.2, "tss": 360,
         "mon": "完全休息",
-        "tue": "游 40m (6×100m 輕鬆技術) + 騎 45m Z1-Z2",
-        "wed": "田徑場 400m×6（輕快流暢，維持彈性）",
-        "thu": "單車 20m FTP 測試 (55m，新鮮雙腿精準校準)",
-        "fri": "游 40m (1,400m 輕鬆巡航)",
-        "sat": "長騎縮短 75m (輕鬆有氧)",
-        "sun": "長跑縮短 65m (輕鬆有氧)",
+        "tue": "游 40m (6×100m 輕鬆技術) <span class='plan-tss'>L:32</span> ＋ 騎 45m Z1-Z2 <span class='plan-tss'>L:33</span>",
+        "wed": "田徑場 400m×6（輕快流暢，維持彈性）<span class='plan-tss'>L:45</span>",
+        "thu": "單車 20m FTP 測試 (55m，新鮮雙腿精準校準) <span class='plan-tss'>L:70</span>",
+        "fri": "游 40m (1,400m 輕鬆巡航) <span class='plan-tss'>L:35</span>",
+        "sat": "長騎縮短 75m (輕鬆有氧) <span class='plan-tss'>L:75</span>",
+        "sun": "長跑縮短 65m (輕鬆有氧) <span class='plan-tss'>L:70</span>",
         "focus": "收掉連 4 週 500+ 疲勞！週四用新鮮雙腿測 20m FTP，準備進專項建構。"
     },
     {
         "w": "W3", "mon_date": "2026-12-21", "dates": "12/21–12/27", "phase": "P2", "phaseName": "專項建構 I", "type": "normal",
         "swim": 1.6, "bike": 5.2, "run": 3.5, "tss": 600,
-        "mon": "休息 或 45m Z1 恢復騎",
-        "tue": "游 45m (6×200m CSS閾值 休20s) + 騎 55m Z2",
-        "wed": "早上自跑：1000m×5（閾值配速，休75–90s）",
-        "thu": "單車閾值 3×10m @ 95–100% FTP (58m)",
-        "fri": "游 50m (4×400m 練抬頭定位) + 輕鬆跑 40m",
-        "sat": "長騎 2h15m (55–65km) + 15m 轉換跑",
-        "sun": "長跑 95m (16km 穩定有氧)",
-        "focus": "提前進入專項建構期！全面升級中長段閾值（200m 游／10m 閾值騎／1000m 跑）。"
+        "mon": "休息 或 45m Z1 恢復騎 <span class='plan-tss'>L:30</span>",
+        "tue": "游 45m (6×200m CSS閾值 休20s) <span class='plan-tss'>L:42</span> ＋ 騎 55m Z2 <span class='plan-tss'>L:48</span>",
+        "wed": "早上自跑：1000m×5（閾值配速，休75–90s）<span class='plan-tss'>L:65</span>",
+        "thu": "單車閾值 3×10m @ 95–100% FTP (58m) <span class='plan-tss'>L:68</span>",
+        "fri": "游 50m (4×400m 練抬頭定位) <span class='plan-tss'>L:47</span> ＋ 輕鬆跑 40m <span class='plan-tss'>L:45</span>",
+        "sat": "長騎 2h15m (55–65km) <span class='plan-tss'>L:130</span> ＋ 15m 轉換跑 <span class='plan-tss'>L:20</span>",
+        "sun": "長跑 95m (16km 穩定有氧) <span class='plan-tss'>L:105</span>",
+        "focus": "進入 P2 專項建構（練 3 減 1）！全面升級中長段閾值（200m 游／10m 閾值騎／1000m 跑）。"
     },
     {
         "w": "W4", "mon_date": "2026-12-28", "dates": "12/28–01/03", "phase": "P2", "phaseName": "專項建構 I", "type": "normal",
         "swim": 1.7, "bike": 5.5, "run": 3.6, "tss": 640,
-        "mon": "休息 或 45m Z1 恢復騎",
-        "tue": "游 50m (6×200m 閾值) + 騎 55m Z2",
-        "wed": "早上自跑：1600m×3（閾值巡航，休90s）",
-        "thu": "單車低轉肌耐 3×10m @ 65–70rpm / 85–90% (58m)",
-        "fri": "游 50m (2×800m 含定位) + 輕鬆跑 40m",
-        "sat": "長騎 2h30m (65–70km，元旦連假) + 20m 轉換跑",
-        "sun": "長跑 100m (17km 穩定有氧)",
+        "mon": "休息 或 45m Z1 恢復騎 <span class='plan-tss'>L:30</span>",
+        "tue": "游 50m (6×200m 閾值) <span class='plan-tss'>L:46</span> ＋ 騎 55m Z2 <span class='plan-tss'>L:49</span>",
+        "wed": "早上自跑：1600m×3（閾值巡航，休90s）<span class='plan-tss'>L:68</span>",
+        "thu": "單車低轉肌耐 3×10m @ 65–70rpm / 85–90% (58m) <span class='plan-tss'>L:65</span>",
+        "fri": "游 50m (2×800m 含定位) <span class='plan-tss'>L:47</span> ＋ 輕鬆跑 40m <span class='plan-tss'>L:45</span>",
+        "sat": "長騎 2h30m (65–70km，元旦連假) <span class='plan-tss'>L:150</span> ＋ 20m 轉換跑 <span class='plan-tss'>L:25</span>",
+        "sun": "長跑 100m (17km 穩定有氧) <span class='plan-tss'>L:115</span>",
         "focus": "趁元旦連假拉出 2.5 小時長騎，週四導入低轉速肌耐力，週五升級 2×800m。"
     },
     {
         "w": "W5", "mon_date": "2027-01-04", "dates": "01/04–01/10", "phase": "P2", "phaseName": "專項高峰 I", "type": "normal",
         "swim": 1.7, "bike": 5.8, "run": 3.8, "tss": 680,
-        "mon": "休息 或 45m Z1 恢復騎",
-        "tue": "游 50m (7×200m 閾值) + 騎 55m Z2",
-        "wed": "早上自跑：2000m×3（閾值配速，休2m）",
-        "thu": "單車閾值 3×10m @ 95–100% FTP (58m)",
-        "fri": "游 50m (2×800m+400m) + 輕鬆跑 40m",
-        "sat": "長騎 2h45m (70–75km，含 2×20m 113賽速) + 20m 跑",
-        "sun": "長跑 105m (18–19km 穩定長跑)",
-        "focus": "專項第一波高峰（TSS ~680）：2000m×3 閾值跑＋長騎首加 113 賽速段。"
+        "mon": "休息 或 45m Z1 恢復騎 <span class='plan-tss'>L:30</span>",
+        "tue": "游 50m (7×200m 閾值) <span class='plan-tss'>L:48</span> ＋ 騎 55m Z2 <span class='plan-tss'>L:50</span>",
+        "wed": "早上自跑：2000m×3（閾值配速，休2m）<span class='plan-tss'>L:75</span>",
+        "thu": "單車閾值 3×10m @ 95–100% FTP (58m) <span class='plan-tss'>L:68</span>",
+        "fri": "游 50m (2×800m+400m) <span class='plan-tss'>L:49</span> ＋ 輕鬆跑 40m <span class='plan-tss'>L:45</span>",
+        "sat": "長騎 2h45m (70–75km，含 2×20m 113賽速) <span class='plan-tss'>L:170</span> ＋ 20m 跑 <span class='plan-tss'>L:25</span>",
+        "sun": "長跑 105m (18–19km 穩定長跑) <span class='plan-tss'>L:120</span>",
+        "focus": "P2 第一波高峰（Load ~680）：2000m×3 閾值跑＋長騎首加 113 賽速段。"
     },
     {
         "w": "W6", "mon_date": "2027-01-11", "dates": "01/11–01/17", "phase": "P2", "phaseName": "恢復週 #2", "type": "deload",
         "swim": 1.3, "bike": 3.4, "run": 2.4, "tss": 400,
         "mon": "完全休息",
-        "tue": "游 40m (4×200m 輕鬆) + 騎 45m Z2",
-        "wed": "早上自跑：1000m×3（輕鬆閾值）",
-        "thu": "單車輕鬆騎 45m (Z2，不拚強度)",
-        "fri": "游 40m (1,500m 輕鬆游)",
-        "sat": "長騎縮短 90m (Z2 輕鬆踩)",
-        "sun": "長跑縮短 70m (11–12km Z2)",
-        "focus": "練 3 減 1（W3–W5 → W6）！吸收第一波專項負荷，檢視體重是否逼近 68–69 kg。"
+        "tue": "游 40m (4×200m 輕鬆) <span class='plan-tss'>L:38</span> ＋ 騎 45m Z2 <span class='plan-tss'>L:42</span>",
+        "wed": "早上自跑：1000m×3（輕鬆閾值）<span class='plan-tss'>L:55</span>",
+        "thu": "單車輕鬆騎 45m (Z2，不拚強度) <span class='plan-tss'>L:42</span>",
+        "fri": "游 40m (1,500m 輕鬆游) <span class='plan-tss'>L:38</span>",
+        "sat": "長騎縮短 90m (Z2 輕鬆踩) <span class='plan-tss'>L:100</span>",
+        "sun": "長跑縮短 70m (11–12km Z2) <span class='plan-tss'>L:85</span>",
+        "focus": "P2 收尾恢復週（W3–W5 → W6）！吸收專項負荷，檢視體重是否逼近 68–69 kg。"
     },
     {
-        "w": "W7", "mon_date": "2027-01-18", "dates": "01/18–01/24", "phase": "P2", "phaseName": "專項強化 II", "type": "normal",
+        "w": "W7", "mon_date": "2027-01-18", "dates": "01/18–01/24", "phase": "P3", "phaseName": "巔峰建構", "type": "normal",
         "swim": 1.7, "bike": 6.0, "run": 3.7, "tss": 680,
-        "mon": "休息 或 45m Z1 恢復騎",
-        "tue": "游 50m (4×300m 略快賽速 休20s) + 騎 55m Z2",
-        "wed": "早上自跑：1600m×4（12K 目標賽速，休90s）",
-        "thu": "單車高甜蜜點 2×20m @ 92–96% FTP (60m)",
-        "fri": "游 50m (1,500m 連續游) + 輕鬆跑 40m",
-        "sat": "長騎 3h (75–80km，含 2×25m 賽速) + 20m 轉換跑",
-        "sun": "長跑 95m (16–17km Z2)",
-        "focus": "單車首次突破 3 小時（75–80 km），週五進入 1,500m 連續游不休。"
+        "mon": "休息 或 45m Z1 恢復騎 <span class='plan-tss'>L:30</span>",
+        "tue": "游 50m (4×300m 略快賽速 休20s) <span class='plan-tss'>L:48</span> ＋ 騎 55m Z2 <span class='plan-tss'>L:50</span>",
+        "wed": "早上自跑：1600m×4（12K 目標賽速，休90s）<span class='plan-tss'>L:75</span>",
+        "thu": "單車高甜蜜點 2×20m @ 92–96% FTP (60m) <span class='plan-tss'>L:72</span>",
+        "fri": "游 50m (1,500m 連續游) <span class='plan-tss'>L:48</span> ＋ 輕鬆跑 40m <span class='plan-tss'>L:45</span>",
+        "sat": "長騎 3h (75–80km，含 2×25m 賽速) <span class='plan-tss'>L:182</span> ＋ 20m 轉換跑 <span class='plan-tss'>L:25</span>",
+        "sun": "長跑 95m (16–17km Z2) <span class='plan-tss'>L:105</span>",
+        "focus": "進入 P3 巔峰建構（練 3 減 1）！單車首破 3 小時（75–80 km），週五進入 1,500m 連續游。"
     },
     {
         "w": "W8", "mon_date": "2027-01-25", "dates": "01/25–01/31", "phase": "P3", "phaseName": "巔峰建構", "type": "normal",
         "swim": 1.8, "bike": 6.3, "run": 3.8, "tss": 720,
-        "mon": "休息 或 45m Z1 恢復騎",
-        "tue": "游 50m (5×300m 休20s) + 騎 55m Z2",
-        "wed": "早上自跑：2000m×3（12K 目標賽速，休2m）",
-        "thu": "單車 113 連續巡航 1×35m @ 80–85% FTP (55m)",
-        "fri": "游 50m (1,600m 連續游) + 輕鬆跑 40m",
-        "sat": "長騎 3h15m (80km，練 65–70g/h 補給) + 25m 跑",
-        "sun": "長跑 100m (17–18km Z2)",
-        "focus": "TSS 站上 720！單車距離推到 80 km，週四練 35 分鐘連續賽速巡航。"
+        "mon": "休息 或 45m Z1 恢復騎 <span class='plan-tss'>L:32</span>",
+        "tue": "游 50m (5×300m 休20s) <span class='plan-tss'>L:50</span> ＋ 騎 55m Z2 <span class='plan-tss'>L:50</span>",
+        "wed": "早上自跑：2000m×3（12K 目標賽速，休2m）<span class='plan-tss'>L:78</span>",
+        "thu": "單車 113 連續巡航 1×35m @ 80–85% FTP (55m) <span class='plan-tss'>L:65</span>",
+        "fri": "游 50m (1,600m 連續游) <span class='plan-tss'>L:50</span> ＋ 輕鬆跑 40m <span class='plan-tss'>L:45</span>",
+        "sat": "長騎 3h15m (80km，練 65–70g/h 補給) <span class='plan-tss'>L:200</span> ＋ 25m 跑 <span class='plan-tss'>L:35</span>",
+        "sun": "長跑 100m (17–18km Z2) <span class='plan-tss'>L:115</span>",
+        "focus": "Load 站上 720！單車距離推到 80 km，週四練 35 分鐘連續賽速巡航。"
     },
     {
         "w": "W9", "mon_date": "2027-02-01", "dates": "02/01–02/07", "phase": "P3", "phaseName": "春節訓練營", "type": "normal",
         "swim": 1.8, "bike": 6.6, "run": 3.8, "tss": 760,
-        "mon": "休息 或 45m Z1 恢復騎",
-        "tue": "游 50m (5×300m 休20s) + 騎 55m Z2",
-        "wed": "早上自跑：3000m×2（12K 賽速，休2.5m）",
-        "thu": "單車高甜蜜點 2×20m @ 92–96% FTP (60m)",
-        "fri": "游 50m (1,700m 連續游) + 輕鬆跑 40m",
-        "sat": "🔥 春節長騎 3h15–3h30 (85km) + 20m 轉換跑",
-        "sun": "長跑 100m (17–18km 穩定有氧)",
-        "focus": "趁春節連假時間充裕吃下高量訓練營（TSS ~760），3000m×2 替 B 賽熱機！"
+        "mon": "休息 或 45m Z1 恢復騎 <span class='plan-tss'>L:35</span>",
+        "tue": "游 50m (5×300m 休20s) <span class='plan-tss'>L:52</span> ＋ 騎 55m Z2 <span class='plan-tss'>L:52</span>",
+        "wed": "早上自跑：3000m×2（12K 賽速，休2.5m）<span class='plan-tss'>L:82</span>",
+        "thu": "單車高甜蜜點 2×20m @ 92–96% FTP (60m) <span class='plan-tss'>L:74</span>",
+        "fri": "游 50m (1,700m 連續游) <span class='plan-tss'>L:52</span> ＋ 輕鬆跑 40m <span class='plan-tss'>L:48</span>",
+        "sat": "🔥 春節長騎 3h15–3h30 (85km) <span class='plan-tss'>L:220</span> ＋ 20m 轉換跑 <span class='plan-tss'>L:28</span>",
+        "sun": "長跑 100m (17–18km 穩定有氧) <span class='plan-tss'>L:117</span>",
+        "focus": "趁春節連假吃下最高量訓練營（Load ~760），3000m×2 替 B 賽熱機！"
     },
     {
         "w": "W10", "mon_date": "2027-02-08", "dates": "02/08–02/14", "phase": "P3", "phaseName": "恢復週 #3", "type": "deload",
         "swim": 1.4, "bike": 3.5, "run": 2.4, "tss": 420,
         "mon": "完全休息",
-        "tue": "游 40m (4×200m 輕鬆水感) + 騎 45m Z2",
-        "wed": "早上自跑：1000m×3（12K 賽速開腳，不累積疲勞）",
-        "thu": "單車輕鬆騎 45m（含 2×8m 賽速維持手感）",
-        "fri": "游 45m (1,500m 輕鬆巡航)",
-        "sat": "長騎縮短 90m (Z2 輕鬆踩)",
-        "sun": "長跑縮短 65m (輕鬆有氧)",
-        "focus": "練 3 減 1（W7–W9 → W10）！徹底恢復並替下週 2/21 12K B 賽養出新鮮雙腿。"
+        "tue": "游 40m (4×200m 輕鬆水感) <span class='plan-tss'>L:38</span> ＋ 騎 45m Z2 <span class='plan-tss'>L:42</span>",
+        "wed": "早上自跑：1000m×3（12K 賽速開腳，不累積疲勞）<span class='plan-tss'>L:55</span>",
+        "thu": "單車輕鬆騎 45m（含 2×8m 賽速維持手感）<span class='plan-tss'>L:48</span>",
+        "fri": "游 45m (1,500m 輕鬆巡航) <span class='plan-tss'>L:42</span>",
+        "sat": "長騎縮短 90m (Z2 輕鬆踩) <span class='plan-tss'>L:110</span>",
+        "sun": "長跑縮短 65m (輕鬆有氧) <span class='plan-tss'>L:85</span>",
+        "focus": "P3 收尾恢復週（W7–W9 → W10）！徹底恢復並替下週 2/21 12K B 賽養出新鮮雙腿。"
     },
     {
-        "w": "W11", "mon_date": "2027-02-15", "dates": "02/15–02/21", "phase": "P3", "phaseName": "B 級賽事週", "type": "brace",
-        "swim": 1.5, "bike": 3.6, "run": 2.8, "tss": 500,
+        "w": "W11", "mon_date": "2027-02-15", "dates": "02/15–02/21", "phase": "P4", "phaseName": "B 級賽事週", "type": "brace",
+        "swim": 1.5, "bike": 3.0, "run": 2.4, "tss": 440,
         "mon": "完全休息",
-        "tue": "游 45m (4×300m 輕鬆巡航) + 騎 45m Z2",
-        "wed": "田徑場 400m×6（陪兒子輕鬆開腳）",
-        "thu": "單車輕鬆騎 45m（含 3×3m 賽速維持手感）",
-        "fri": "游 45m (1,500m 輕鬆水感)",
-        "sat": "輕鬆單車 60m Z1-Z2（留腿給週日比賽）",
-        "sun": "🏁 2/21 12K 路跑 B 級賽（新鮮雙腿全力驗收！）",
-        "focus": "W10 剛恢復完、週六主動保腿，2/21 12K B 賽準備跑出漂亮成績！"
+        "tue": "游 45m (4×300m 輕鬆巡航) <span class='plan-tss'>L:45</span> ＋ 騎 45m Z2 <span class='plan-tss'>L:50</span>",
+        "wed": "田徑場 400m×6（陪兒子輕鬆開腳）<span class='plan-tss'>L:60</span>",
+        "thu": "單車輕鬆騎 45m（含 3×3m 賽速維持手感）<span class='plan-tss'>L:50</span>",
+        "fri": "游 45m (1,500m 輕鬆水感) <span class='plan-tss'>L:45</span>",
+        "sat": "輕鬆單車 60m Z1-Z2（留腿給週日比賽）<span class='plan-tss'>L:60</span>",
+        "sun": "🏁 2/21 12K 路跑 B 級賽（新鮮雙腿全力驗收！）<span class='plan-tss'>L:130</span>",
+        "focus": "進入 P4 賽事與模擬期！W10 剛恢復完、週六主動保腿，2/21 12K B 賽全力驗收！"
     },
     {
-        "w": "W12", "mon_date": "2027-02-22", "dates": "02/22–02/28", "phase": "P3", "phaseName": "113 終極模擬", "type": "normal",
-        "swim": 1.8, "bike": 6.5, "run": 3.2, "tss": 760,
+        "w": "W12", "mon_date": "2027-02-22", "dates": "02/22–02/28", "phase": "P4", "phaseName": "113 終極模擬", "type": "normal",
+        "swim": 1.8, "bike": 5.8, "run": 3.0, "tss": 700,
         "mon": "完全休息（B 賽後恢復）",
-        "tue": "游 50m (4×300m) + 騎 50m Z1 恢復騎",
-        "wed": "輕鬆跑 45m（B 賽後保護，不跑間歇）",
-        "thu": "單車 113 連續巡航 1×35m @ 80–85% FTP (55m)",
-        "fri": "游 50m (1,900m 一次游完 113 距離模擬)",
-        "sat": "🔥 終極模擬日：2/27 長騎 3h15–3h30 (85–90km) + 10km 轉換跑",
-        "sun": "輕鬆恢復跑 50m 或完全休息（接 228 連假充分恢復）",
-        "focus": "113 最關鍵的一週（TSS ~760）！2/27 完整演練 90km 補給、裝備與轉換跑。"
+        "tue": "游 50m (4×300m) <span class='plan-tss'>L:50</span> ＋ 騎 50m Z1 恢復騎 <span class='plan-tss'>L:42</span>",
+        "wed": "輕鬆跑 45m（B 賽後保護，不跑間歇）<span class='plan-tss'>L:53</span>",
+        "thu": "單車 113 連續巡航 1×35m @ 80–85% FTP (55m) <span class='plan-tss'>L:70</span>",
+        "fri": "游 50m (1,900m 一次游完 113 距離模擬) <span class='plan-tss'>L:60</span>",
+        "sat": "🔥 終極模擬日：2/27 長騎 3h15–3h30 (85–90km) <span class='plan-tss'>L:260</span> ＋ 10km 轉換跑 <span class='plan-tss'>L:105</span>",
+        "sun": "輕鬆恢復跑 50m 或完全休息（接 228 連假充分恢復）<span class='plan-tss'>L:60</span>",
+        "focus": "113 最關鍵模擬週（Load ~700）！2/27 完整演練 90km 補給、裝備與轉換跑。"
     },
     {
-        "w": "W13", "mon_date": "2027-03-01", "dates": "03/01–03/07", "phase": "P3", "phaseName": "恢復過渡 #4", "type": "deload",
+        "w": "W13", "mon_date": "2027-03-01", "dates": "03/01–03/07", "phase": "P4", "phaseName": "恢復過渡 #4", "type": "deload",
         "swim": 1.5, "bike": 3.8, "run": 2.7, "tss": 460,
         "mon": "完全休息（228 連假補眠）",
-        "tue": "游 45m (4×300m 輕鬆巡航) + 騎 45m Z2",
-        "wed": "早上自跑：8 km 穩定節奏跑（113 目標半馬配速）",
-        "thu": "單車 50m（含 2×12m 113 比賽瓦數）",
-        "fri": "游 45m (1,600m 巡航)",
-        "sat": "長騎縮短 105m (50km 輕鬆巡航) + 10m 轉換跑",
-        "sun": "長跑縮短 75m (12–13km 輕鬆有氧)",
-        "focus": "吸收終極模擬疲勞；3/7 起正式停止減重熱量赤字，體重定型於 66–68 kg！"
+        "tue": "游 45m (4×300m 輕鬆巡航) <span class='plan-tss'>L:45</span> ＋ 騎 45m Z2 <span class='plan-tss'>L:42</span>",
+        "wed": "早上自跑：8 km 穩定節奏跑（113 目標半馬配速）<span class='plan-tss'>L:73</span>",
+        "thu": "單車 50m（含 2×12m 113 比賽瓦數）<span class='plan-tss'>L:55</span>",
+        "fri": "游 45m (1,600m 巡航) <span class='plan-tss'>L:45</span>",
+        "sat": "長騎縮短 105m (50km 輕鬆巡航) <span class='plan-tss'>L:105</span> ＋ 10m 轉換跑 <span class='plan-tss'>L:15</span>",
+        "sun": "長跑縮短 75m (12–13km 輕鬆有氧) <span class='plan-tss'>L:80</span>",
+        "focus": "P4 收尾恢復週！吸收終極模擬疲勞；3/7 起停止減重熱量赤字，體重定型於 66–68 kg。"
     },
     {
-        "w": "W14", "mon_date": "2027-03-08", "dates": "03/08–03/14", "phase": "P4", "phaseName": "調整賽週", "type": "crace",
+        "w": "W14", "mon_date": "2027-03-08", "dates": "03/08–03/14", "phase": "P5", "phaseName": "調整賽週", "type": "crace",
         "swim": 1.5, "bike": 3.5, "run": 2.4, "tss": 460,
         "mon": "完全休息",
-        "tue": "游 45m (6×100m 賽速抓水) + 騎 45m Z2",
-        "wed": "早上自跑：1000m×3（113 賽速，休90s）",
-        "thu": "單車 45m（含 2×10m 113 比賽瓦數）",
-        "fri": "游 45m (1,400m 輕鬆水感)",
-        "sat": "🏁 3/13 太平洋馬拉松 12K（以 113 半馬配速順跑，勿力竭）",
-        "sun": "輕鬆長騎 90m（Z2 排乳酸、活動雙腿）",
-        "focus": "報 12K 當作最後一次 113 賽速節奏課順跑完賽，保護兩週後的 A 賽。"
+        "tue": "游 45m (6×100m 賽速抓水) <span class='plan-tss'>L:42</span> ＋ 騎 45m Z2 <span class='plan-tss'>L:43</span>",
+        "wed": "早上自跑：1000m×3（113 賽速，休90s）<span class='plan-tss'>L:55</span>",
+        "thu": "單車 45m（含 2×10m 113 比賽瓦數）<span class='plan-tss'>L:52</span>",
+        "fri": "游 45m (1,400m 輕鬆水感) <span class='plan-tss'>L:43</span>",
+        "sat": "🏁 3/13 太平洋馬拉松 12K（以 113 半馬配速順跑，勿力竭）<span class='plan-tss'>L:120</span>",
+        "sun": "輕鬆長騎 90m（Z2 排乳酸、活動雙腿）<span class='plan-tss'>L:105</span>",
+        "focus": "進入 P5 賽前減量期！報 12K 當作最後一次 113 賽速節奏課順跑完賽，保護兩週後的 A 賽。"
     },
     {
-        "w": "W15", "mon_date": "2027-03-15", "dates": "03/15–03/21", "phase": "P4", "phaseName": "減量 Taper", "type": "deload",
+        "w": "W15", "mon_date": "2027-03-15", "dates": "03/15–03/21", "phase": "P5", "phaseName": "減量 Taper", "type": "deload",
         "swim": 1.3, "bike": 3.0, "run": 1.9, "tss": 350,
         "mon": "完全休息",
-        "tue": "游 40m (6×100m 賽速抓水) + 騎 45m Z2",
-        "wed": "田徑場 400m×6（陪兒子輕快開腳，休90s）",
-        "thu": "單車 45m（含 3×5m 113 賽速瓦數）",
-        "fri": "游 40m (1,200m 輕鬆水感)",
-        "sat": "最後長騎 75m（輕鬆＋10m 賽速）+ 10m 轉換跑",
-        "sun": "輕鬆跑 50m（含 4 趟 20s 加速跑）",
+        "tue": "游 40m (6×100m 賽速抓水) <span class='plan-tss'>L:35</span> ＋ 騎 45m Z2 <span class='plan-tss'>L:40</span>",
+        "wed": "田徑場 400m×6（陪兒子輕快開腳，休90s）<span class='plan-tss'>L:48</span>",
+        "thu": "單車 45m（含 3×5m 113 賽速瓦數）<span class='plan-tss'>L:47</span>",
+        "fri": "游 40m (1,200m 輕鬆水感) <span class='plan-tss'>L:35</span>",
+        "sat": "最後長騎 75m（輕鬆＋10m 賽速）<span class='plan-tss'>L:75</span> ＋ 10m 轉換跑 <span class='plan-tss'>L:15</span>",
+        "sun": "輕鬆跑 50m（含 4 趟 20s 加速跑）<span class='plan-tss'>L:55</span>",
         "focus": "減量期把總量降約 45%，保留短段賽速維持神經彈性；檢查器材與胎壓。"
     },
     {
-        "w": "W16", "mon_date": "2027-03-22", "dates": "03/22–03/27", "phase": "P4", "phaseName": "113 比賽週", "type": "arace",
+        "w": "W16", "mon_date": "2027-03-22", "dates": "03/22–03/27", "phase": "P5", "phaseName": "113 比賽週", "type": "arace",
         "swim": 0.7, "bike": 1.1, "run": 0.6, "tss": 380,
         "mon": "完全休息（打包檢查清單）",
-        "tue": "游 30m (1,000m 輕鬆水感) + 騎 35m Z1-Z2",
-        "wed": "輕鬆跑 30m（含 3 趟 20s 加速跑）",
-        "thu": "單車 30m（含 2×3m 賽速開腳，開始碳水超補）",
-        "fri": "休息＋交車報到（可輕游 10m 或散步 15m）",
-        "sat": "🏆 3/27 113 鐵人三項正式開賽！穩配速、照表補給！",
+        "tue": "游 30m (1,000m 輕鬆水感) <span class='plan-tss'>L:25</span> ＋ 騎 35m Z1-Z2 <span class='plan-tss'>L:25</span>",
+        "wed": "輕鬆跑 30m（含 3 趟 20s 加速跑）<span class='plan-tss'>L:30</span>",
+        "thu": "單車 30m（含 2×3m 賽速開腳，開始碳水超補）<span class='plan-tss'>L:25</span>",
+        "fri": "休息＋交車報到（可輕游 10m 或散步 15m）<span class='plan-tss'>L:10</span>",
+        "sat": "🏆 3/27 113 鐵人三項正式開賽！穩配速、照表補給！<span class='plan-tss'>L:265</span>",
+        "sun": "賽後恢復與慶功",
         "focus": "TSB 回彈至 +8 至 +15，週四起碳水超補、早睡補眠，享受比賽！"
     },
 ]
@@ -261,12 +262,10 @@ def _detect_interval_kind(a):
     has_long = False
     for line in summary:
         s = str(line).lower()
-        # Match repetition count like "12x" or "3x"
         m_rep = re.search(r"(\d+)\s*[x×]", s)
         reps = int(m_rep.group(1)) if m_rep else 1
         if reps < 2:
             continue
-        # Parse duration in seconds if present (e.g. "1m30s", "10m", "45s")
         tail = s[m_rep.end():]
         m_dur = re.search(r"(\d+)\s*m(?:\s*(\d+)\s*s)?|(\d+)\s*s", tail)
         sec = 0
@@ -300,7 +299,6 @@ def classify_workout(sp, a, sec, km, avg_hr, np_w):
     int_kind = _detect_interval_kind(a)
 
     if sp == "Run":
-        # 1. Manual title override
         if any(k in nl for k in ("比賽", "race", "馬拉松", "路跑賽")):
             return ("賽事", "cat-race")
         if any(k in nl for k in ("恢復", "recovery")):
@@ -318,24 +316,19 @@ def classify_workout(sp, a, sec, km, avg_hr, np_w):
         if any(k in nl for k in ("輕鬆", "easy", "有氧")):
             return ("輕鬆跑", "cat-easy")
 
-        # 2. Quality sessions FIRST (even if > 75 min, stays interval/tempo)
         if int_kind == "short":
             return ("短間歇", "cat-int")
         if int_kind == "long" and (intensity >= 84 or avg_hr >= 134 or max_hr >= 146):
             return ("長間歇", "cat-int")
         if intensity >= 86 or (avg_hr >= 136 and mins >= 20):
             return ("節奏跑", "cat-tempo")
-        # 3. Long run
         if mins >= 75 or km >= 13.0:
             return ("長跑", "cat-long")
-        # 4. Recovery run
         if mins <= 35 and ((0 < avg_hr < 118) or (0 < intensity < 68)):
             return ("恢復跑", "cat-rec")
-        # 5. Easy aerobic run
         return ("輕鬆跑", "cat-easy")
 
     if sp == "Bike":
-        # 1. Manual / MyWhoosh title override
         if any(k in nl for k in ("ftp", "ramp test", "20m test")):
             return ("FTP測試", "cat-int")
         if any(k in nl for k in ("長騎", "long ride")):
@@ -355,26 +348,21 @@ def classify_workout(sp, a, sec, km, avg_hr, np_w):
         if any(k in nl for k in ("輕鬆", "easy", "endurance", "有氧")):
             return ("長騎", "cat-long") if mins >= 90 else ("輕鬆騎", "cat-easy")
 
-        # 2. Quality sessions FIRST
         if vi >= 1.10 and intensity >= 78:
             return ("間歇騎", "cat-int")
         if intensity >= 93:
             return ("閾值騎", "cat-int")
         if 84 <= intensity < 93:
             return ("甜蜜點騎", "cat-tempo")
-        # 3. Long ride
         if mins >= 90:
             return ("長騎", "cat-long")
         if 76 <= intensity < 84:
             return ("節奏騎", "cat-tempo")
-        # 4. Recovery ride
         if (0 < avg_hr < 105) or (0 < intensity < 60):
             return ("恢復騎", "cat-rec")
-        # 5. Easy aerobic ride
         return ("輕鬆騎", "cat-easy")
 
     if sp == "Swim":
-        # 1. Manual title override
         if any(k in nl for k in ("技術", "drill", "分解")):
             return ("技術游", "cat-rec")
         if any(k in nl for k in ("間歇", "100m", "200m", "300m", "閾值", "css")):
@@ -384,7 +372,6 @@ def classify_workout(sp, a, sec, km, avg_hr, np_w):
         if any(k in nl for k in ("輕鬆", "恢復", "easy")):
             return ("輕鬆游", "cat-easy")
 
-        # 2. Auto-detection
         pace100 = (sec / (km * 10.0)) if (sec > 0 and km > 0) else 0
         if km >= 1.8 or mins >= 48:
             return ("長游", "cat-long")
@@ -450,7 +437,6 @@ def fetch_intervals_data():
         if w.get("weight") is not None and float(w["weight"]) > 0:
             latest_weight = round(float(w["weight"]), 1)
 
-    # Pure Intervals.icu activities; strict 5-min same-sport dedup only (never drops multi-session days)
     cleaned = []
     seen = []
     for a in sorted(acts, key=lambda x: (x.get("start_date_local") or "", 1 if x.get("source") == "STRAVA" else 0)):
@@ -688,7 +674,8 @@ def generate_html(combined, meta):
     .b-p1 {{ background: rgba(6, 182, 212, 0.18); color: #67e8f9; }}
     .b-p2 {{ background: rgba(34, 197, 94, 0.18); color: #86efac; }}
     .b-p3 {{ background: rgba(249, 115, 22, 0.18); color: #fdba74; }}
-    .b-p4 {{ background: rgba(239, 68, 68, 0.18); color: #fca5a5; }}
+    .b-p4 {{ background: rgba(168, 85, 247, 0.18); color: #d8b4fe; }}
+    .b-p5 {{ background: rgba(239, 68, 68, 0.18); color: #fca5a5; }}
     .section {{ background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 18px; margin-bottom: 18px; }}
     .section-head {{ display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }}
     .section h2 {{ margin: 0; font-size: 1.15rem; }}
@@ -727,7 +714,8 @@ def generate_html(combined, meta):
     .cat-tempo {{ background: rgba(234, 179, 8, 0.18); color: #fde047; }}
     .cat-int {{ background: rgba(244, 63, 94, 0.2); color: #fda4af; }}
     .cat-race {{ background: rgba(168, 85, 247, 0.24); color: #d8b4fe; }}
-    .mini-tss {{ display: inline-block; font-size: 0.69rem; color: #93c5fd; background: rgba(59, 130, 246, 0.14); padding: 0 4px; border-radius: 4px; margin-left: 2px; }}
+    .mini-tss {{ display: inline-block; font-size: 0.69rem; color: #93c5fd; background: rgba(59, 130, 246, 0.14); padding: 0 4px; border-radius: 4px; margin-left: 2px; white-space: nowrap; }}
+    .plan-tss {{ display: inline-block; font-size: 0.68rem; color: #94a3b8; background: rgba(148, 163, 184, 0.12); border: 1px dashed rgba(148, 163, 184, 0.35); padding: 0 4px; border-radius: 4px; margin-left: 2px; white-space: nowrap; }}
     .act-box {{ margin-top: 5px; padding-top: 4px; border-top: 1px dashed #334155; color: #e2e8f0; font-size: 0.76rem; }}
     .done-check {{ transform: scale(1.12); cursor: pointer; accent-color: #22c55e; }}
     tr.row-done td {{ opacity: 0.52; }}
@@ -745,7 +733,7 @@ def generate_html(combined, meta):
       <div class="header-top">
         <div>
           <h1>2027 113 鐵人三項｜訓練實績與 16 週週期儀表板</h1>
-          <p>純 Intervals.icu（Coros ＋ MyWhoosh）自動同步實績 ＋ 16 週極簡高效率週期規劃</p>
+          <p>純 Intervals.icu（Coros ＋ MyWhoosh）自動同步實績 ＋ 16 週五階段週期規劃（各課表含預估負荷）</p>
         </div>
         <div class="sync-pill" id="syncPill"></div>
       </div>
@@ -756,17 +744,17 @@ def generate_html(combined, meta):
       <div class="section-head"><h2>三場賽事定位與銜接策略</h2></div>
       <div class="race-grid">
         <div class="race-card b-race">
-          <span class="badge b-b">B 級賽事｜賽前 5 週（W11）</span>
+          <span class="badge b-b">B 級賽事｜賽前 5 週（W11・P4）</span>
           <h3>2027/02/21（日）12K 路跑賽</h3>
           <p><strong>速度與閾值驗收。</strong>W10 剛好先恢復一週養腿，2/20 週六輕騎 60m 開腳，週日全力順跑 12K 檢驗成果，隔週進 113 終極模擬週。</p>
         </div>
         <div class="race-card c-race">
-          <span class="badge b-c">C 級調整賽｜賽前 2 週（W14）</span>
+          <span class="badge b-c">C 級調整賽｜賽前 2 週（W14・P5）</span>
           <h3>2027/03/13（六）太平洋馬拉松（報 12K）</h3>
           <p><strong>113 賽速微調（切勿報 21K）。</strong>距 113 僅 14 天，報 12K 並以 113 目標半馬配速（85–90% 體感）穩跑，週日接 90m 輕鬆單車。</p>
         </div>
         <div class="race-card">
-          <span class="badge b-a">A 級目標賽｜第 16 週（W16）</span>
+          <span class="badge b-a">A 級目標賽｜第 16 週（W16・P5）</span>
           <h3>2027/03/27（六）113 鐵人三項</h3>
           <p><strong>年度主戰場。</strong>3/15 起減量 Taper，3/24 起碳水超補，讓 TSB 回彈至 +8 至 +15，確保 90 km 單車後仍有新鮮雙腿跑完半馬。</p>
         </div>
@@ -775,7 +763,7 @@ def generate_html(combined, meta):
 
     <section class="section">
       <div class="section-head">
-        <h2>訓練趨勢總覽（10 月起實績 ⇄ 未來 16 週規劃）</h2>
+        <h2>訓練趨勢總覽（10 月起實績 ⇄ 未來 16 週五階段規劃）</h2>
         <div class="tabs" id="chartModeTabs">
           <button class="tab-btn active" data-mode="hours">各單項每週時數（小時）</button>
           <button class="tab-btn" data-mode="tss">每週 Load / TSS 與 CTL 趨勢</button>
@@ -783,7 +771,7 @@ def generate_html(combined, meta):
       </div>
       <div class="legend" id="chartLegend"></div>
       <div class="chart-wrap">
-        <svg id="mainChart" viewBox="0 0 1240 330" width="100%" style="min-width:920px;display:block;"></svg>
+        <svg id="mainChart" viewBox="0 0 1240 350" width="100%" style="min-width:920px;display:block;"></svg>
       </div>
       <div id="chartTooltip" style="margin-top:8px;font-size:0.84rem;color:#cbd5e1;min-height:22px;">
         點選或將滑鼠移至任一週柱狀圖上，可查看該週三項時數、每週 Load / TSS 與 CTL 細節。
@@ -792,14 +780,15 @@ def generate_html(combined, meta):
 
     <section class="section">
       <div class="section-head">
-        <h2>週訓練紀錄與課表總表（含單項時數 &amp; 每週 Load / TSS）</h2>
+        <h2>週訓練紀錄與課表總表（含單項時數 &amp; 每週／每日預估 Load）</h2>
         <div class="tabs" id="phaseTabs">
           <button class="tab-btn active" data-phase="all">全部週次（實績＋規劃）</button>
           <button class="tab-btn" data-phase="HIST">10 月起已訓練紀錄</button>
           <button class="tab-btn" data-phase="P1">P1 基礎收尾與校準（W1–W2）</button>
-          <button class="tab-btn" data-phase="P2">P2 專項建構（W3–W7）</button>
-          <button class="tab-btn" data-phase="P3">P3 巔峰・春節營・B賽（W8–W13）</button>
-          <button class="tab-btn" data-phase="P4">P4 調整賽與 113（W14–W16）</button>
+          <button class="tab-btn" data-phase="P2">P2 專項建構（W3–W6）</button>
+          <button class="tab-btn" data-phase="P3">P3 巔峰與春節營（W7–W10）</button>
+          <button class="tab-btn" data-phase="P4">P4 B賽與終極模擬（W11–W13）</button>
+          <button class="tab-btn" data-phase="P5">P5 C賽減量與 113（W14–W16）</button>
         </div>
       </div>
       <div class="table-wrap">
@@ -824,31 +813,33 @@ def generate_html(combined, meta):
     </section>
 
     <section class="section">
-      <div class="section-head"><h2>四階段極簡課表演進摘要</h2></div>
+      <div class="section-head"><h2>五階段極簡課表演進摘要</h2></div>
       <div class="ref-grid">
         <div class="ref-card">
-          <h3><span class="tag-swim">週二・週五 游泳四階段演進（45–50m）</span></h3>
+          <h3><span class="tag-swim">游泳五階段演進（45–50m）</span></h3>
           <ul>
-            <li><strong>P1 基礎</strong>：週二 <code>10×100m</code>（2:20–2:25，休20s）；週五 <code>3×400m</code>（2:30–2:35，休30s）。</li>
-            <li><strong>P2 專項</strong>：週二升級 <code>6→7×200m</code> CSS 閾值；週五升級 <code>4×400m → 2×800m</code>（練抬頭定位）。</li>
-            <li><strong>P3 巔峰</strong>：週二升級 <code>4→5×300m</code>；週五 <code>1,500m → 1,900m</code> 一次游完模擬。</li>
-            <li><strong>P4 減量</strong>：週二 <code>6×100m</code> 賽速抓水；週五 <code>1,000–1,400m</code> 輕鬆長划距。</li>
+            <li><strong>P1 基礎（W1–W2）</strong>：50% 短蛙鞋技術修正＋主課 <code>7–8×100m</code>／<code>2×400m</code>。</li>
+            <li><strong>P2 專項（W3–W6）</strong>：升級 <code>6→7×200m</code> CSS 閾值＋<code>4×400m → 2×800m</code>（練抬頭定位）。</li>
+            <li><strong>P3 巔峰（W7–W10）</strong>：升級 <code>4→5×300m</code>＋<code>1,500m → 1,700m</code> 連續游。</li>
+            <li><strong>P4 模擬（W11–W13）</strong>：W12 完成 <code>1,900m</code> 一次游完 113 距離模擬。</li>
+            <li><strong>P5 減量（W14–W16）</strong>：<code>6×100m</code> 賽速抓水＋<code>1,000–1,400m</code> 輕鬆長划距。</li>
           </ul>
         </div>
         <div class="ref-card">
-          <h3><span class="tag-bike">週四單車品質（55–60m，FTP 176W）</span></h3>
+          <h3><span class="tag-bike">單車品質五階段（FTP 176W）</span></h3>
           <ul>
-            <li><strong>P1 基礎</strong>：W1 甜蜜點 <code>2×20m</code>（155–164W）→ W2 恢復週新鮮雙腿測 20m FTP。</li>
-            <li><strong>P2 專項</strong>：輪替閾值 <code>3×10m</code>（95–100%）與低轉肌耐 <code>3×10m</code>（65–70 rpm @ 85–90%）。</li>
-            <li><strong>P3 巔峰</strong>：高甜蜜點 <code>2×20m</code>（92–96%）與 113 連續巡航 <code>1×35m</code>（80–85%）。</li>
-            <li><strong>P4 減量</strong>：<code>2×10m → 3×5m</code> 比賽瓦數開腳，保持腳感不積疲勞。</li>
+            <li><strong>P1 基礎（W1–W2）</strong>：W1 MyWhoosh 變化型課表（SST+30s / Spiked Tempo）→ W2 新鮮雙腿測 20m FTP。</li>
+            <li><strong>P2 專項（W3–W6）</strong>：輪替閾值 <code>3×10m</code>（95–100%）與低轉肌耐 <code>3×10m</code>（65–70 rpm）。</li>
+            <li><strong>P3 巔峰（W7–W10）</strong>：高甜蜜點 <code>2×20m</code>（92–96%）與 113 連續巡航 <code>1×35m</code>（80–85%），長騎推至 3h30m。</li>
+            <li><strong>P4 模擬（W11–W13）</strong>：W11 輕騎保腿給 B 賽 → W12 <code>85–90km</code>＋10km 轉換跑終極模擬。</li>
+            <li><strong>P5 減量（W14–W16）</strong>：<code>2×10m → 3×5m</code> 比賽瓦數開腳，維持腳感不積疲勞。</li>
           </ul>
         </div>
         <div class="ref-card">
-          <h3><span class="tag-run">週三跑步品質・減脂與補給守則</span></h3>
+          <h3><span class="tag-run">跑步品質・減脂與補給守則</span></h3>
           <ul>
-            <li><strong>四階段單一距離</strong>：P1 田徑場 <code>400×14</code> → P2 早上自跑 <code>1000×5 → 1600×3 → 2000×3</code> → P3 <code>1600×4 → 3000×2 → 8K 節奏跑</code> → P4 <code>1000×3 → 400×6</code>。</li>
-            <li><strong>體重（72 → 66–68 kg）</strong>：長課正常補碳，赤字留在輕鬆日（每日 -300~450 kcal），蛋白質 <strong>115–130g/天</strong>；<strong>3/7 起停止減重</strong>。</li>
+            <li><strong>五階段單一距離</strong>：P1 <code>600×8 / 400×6</code> → P2 <code>1000×5 → 1600×3 → 2000×3</code> → P3 <code>1600×4 → 2000×3 → 3000×2</code> → P4 <code>B賽 12K → 10km 轉換跑 → 8K 節奏</code> → P5 <code>C賽 12K → 400×6</code>。</li>
+            <li><strong>體重（70 → 66–68 kg）</strong>：長課正常補碳，赤字留在輕鬆日（每日 -300~450 kcal），蛋白質 <strong>115–130g/天</strong>；<strong>3/7 起停止減重</strong>。</li>
             <li><strong>113 補給</strong>：單車超過 90m 起，每小時練習吃進 <strong>50 → 70g 碳水</strong>＋電解質。</li>
           </ul>
         </div>
@@ -865,7 +856,7 @@ def generate_html(combined, meta):
     const META = {meta_json};
 
     document.getElementById("syncPill").textContent = `Intervals.icu 自動同步：${{META.syncedAt}}（最新紀錄 ${{META.latestRide}}）`;
-    const wtSub = META.weight ? `目前紀錄 ${{META.weight}} kg → 目標 66–68 kg` : `體重 72 → 66–68 kg｜W2 測 20m FTP`;
+    const wtSub = META.weight ? `目前紀錄 ${{META.weight}} kg → 目標 66–68 kg` : `體重 70 → 66–68 kg｜W2 測 20m FTP`;
     document.getElementById("kpiGrid").innerHTML = `
       <div class="kpi">
         <div class="label">目前體能狀態（Intervals.icu）</div>
@@ -884,7 +875,7 @@ def generate_html(combined, meta):
       </div>
       <div class="kpi">
         <div class="label">負荷與體重目標</div>
-        <div class="val">TSS 580 → 760</div>
+        <div class="val">Load 585 → 760</div>
         <div class="sub">${{wtSub}}</div>
       </div>
     `;
@@ -918,7 +909,7 @@ def generate_html(combined, meta):
           : `<input type="checkbox" class="done-check" data-w="${{item.w}}" ${{doneMap[item.w] ? "checked" : ""}} />`;
 
         let metricsHtml = `
-          <span class="badge ${{phaseClass}}">${{item.phaseName}}</span>
+          <span class="badge ${{phaseClass}}">${{item.phase !== "HIST" ? item.phase + " · " : ""}}${{item.phaseName}}</span>
           <div style="margin-top:4px;"><strong>${{totalH}}h</strong>｜<strong>Load ${{item.tss}}</strong></div>
           <div><span class="tag-swim">游 ${{item.swim}}h</span> · <span class="tag-bike">騎 ${{item.bike}}h</span> · <span class="tag-run">跑 ${{item.run}}h</span></div>
           <div style="color:#94a3b8;">CTL ${{item.ctl}}${{item.tsb !== null && item.tsb !== undefined ? "｜TSB " + item.tsb : "（預估）"}}</div>
@@ -971,12 +962,20 @@ def generate_html(combined, meta):
       }});
     }});
 
+    const PHASE_META = {{
+      P1: {{ label: "P1 基礎", bg: "rgba(6,182,212,0.08)", border: "#06b6d4", text: "#67e8f9" }},
+      P2: {{ label: "P2 專項建構", bg: "rgba(34,197,94,0.08)", border: "#22c55e", text: "#86efac" }},
+      P3: {{ label: "P3 巔峰春節營", bg: "rgba(249,115,22,0.08)", border: "#f97316", text: "#fdba74" }},
+      P4: {{ label: "P4 B賽・模擬", bg: "rgba(168,85,247,0.08)", border: "#a855f7", text: "#d8b4fe" }},
+      P5: {{ label: "P5 減量・113", bg: "rgba(239,68,68,0.08)", border: "#ef4444", text: "#fca5a5" }},
+    }};
+
     function renderChart() {{
       const svg = document.getElementById("mainChart");
       const legend = document.getElementById("chartLegend");
       const tooltip = document.getElementById("chartTooltip");
-      const W = 1240, H = 330;
-      const padL = 46, padR = 46, padT = 38, padB = 48;
+      const W = 1240, H = 350;
+      const padL = 46, padR = 46, padT = 56, padB = 48;
       const plotW = W - padL - padR;
       const plotH = H - padT - padB;
       const step = plotW / WEEKS.length;
@@ -987,13 +986,14 @@ def generate_html(combined, meta):
         <span><i class="dot" style="background:var(--swim)"></i>游泳（小時）</span>
         <span><i class="dot" style="background:var(--bike)"></i>自行車（小時）</span>
         <span><i class="dot" style="background:var(--run)"></i>跑步（小時）</span>
-        <span><i class="dot" style="background:#cbd5e1;opacity:0.45"></i>右側半透明為未來 16 週規劃</span>
+        <span><i class="dot" style="background:#cbd5e1;opacity:0.45"></i>淺色柱為恢復／減量週</span>
         <span><i class="dot" style="background:var(--race-b)"></i>2/21 B 賽</span>
         <span><i class="dot" style="background:var(--race-c)"></i>3/13 太平洋 12K</span>
         <span><i class="dot" style="background:var(--race-a)"></i>3/27 113 A 賽</span>
       ` : `
         <span><i class="dot" style="background:var(--tss)"></i>每週 Load / TSS（左軸）</span>
         <span><i class="dot" style="background:var(--ctl)"></i>體能負荷 CTL 曲線（右軸）</span>
+        <span><i class="dot" style="background:#cbd5e1;opacity:0.45"></i>淺色柱為恢復／減量週</span>
         <span><i class="dot" style="background:var(--race-b)"></i>2/21 B 賽</span>
         <span><i class="dot" style="background:var(--race-c)"></i>3/13 太平洋 12K</span>
         <span><i class="dot" style="background:var(--race-a)"></i>3/27 113 A 賽</span>
@@ -1002,10 +1002,28 @@ def generate_html(combined, meta):
       let html = "";
       const splitX = padL + splitIdx * step;
       html += `<rect x="${{padL}}" y="${{padT}}" width="${{splitX - padL}}" height="${{plotH}}" fill="rgba(148,163,184,0.05)"/>`;
-      html += `<rect x="${{splitX}}" y="${{padT}}" width="${{W - padR - splitX}}" height="${{plotH}}" fill="rgba(37,99,235,0.04)"/>`;
-      html += `<line x1="${{splitX}}" y1="${{padT - 10}}" x2="${{splitX}}" y2="${{padT + plotH}}" stroke="#38bdf8" stroke-dasharray="4,3" stroke-width="1.5"/>`;
-      html += `<text x="${{splitX - 6}}" y="${{padT - 14}}" text-anchor="end" fill="#94a3b8" font-size="11" font-weight="600">◀ 10 月起實績（Intervals.icu）</text>`;
-      html += `<text x="${{splitX + 6}}" y="${{padT - 14}}" text-anchor="start" fill="#7dd3fc" font-size="11" font-weight="600">未來 16 週規劃 ▶</text>`;
+
+      // Draw P1-P5 phase bands and header labels over planned weeks
+      let idx = splitIdx;
+      while (idx < WEEKS.length) {{
+        const ph = WEEKS[idx].phase;
+        let endIdx = idx;
+        while (endIdx + 1 < WEEKS.length && WEEKS[endIdx + 1].phase === ph) endIdx++;
+        const x1 = padL + idx * step;
+        const x2 = padL + (endIdx + 1) * step;
+        const pm = PHASE_META[ph] || {{ label: ph, bg: "rgba(37,99,235,0.05)", border: "#38bdf8", text: "#7dd3fc" }};
+        html += `<rect x="${{x1}}" y="${{padT}}" width="${{x2 - x1}}" height="${{plotH}}" fill="${{pm.bg}}"/>`;
+        html += `<rect x="${{x1 + 2}}" y="${{padT - 24}}" width="${{x2 - x1 - 4}}" height="18" rx="4" fill="${{pm.bg}}" stroke="${{pm.border}}" stroke-opacity="0.55" stroke-width="1"/>`;
+        html += `<text x="${{(x1 + x2) / 2}}" y="${{padT - 12}}" text-anchor="middle" fill="${{pm.text}}" font-size="10" font-weight="700">${{pm.label}}</text>`;
+        if (idx > splitIdx) {{
+          html += `<line x1="${{x1}}" y1="${{padT}}" x2="${{x1}}" y2="${{padT + plotH}}" stroke="${{pm.border}}" stroke-opacity="0.35" stroke-dasharray="3,3" stroke-width="1"/>`;
+        }}
+        idx = endIdx + 1;
+      }}
+
+      html += `<line x1="${{splitX}}" y1="${{padT - 32}}" x2="${{splitX}}" y2="${{padT + plotH}}" stroke="#38bdf8" stroke-dasharray="4,3" stroke-width="1.5"/>`;
+      html += `<text x="${{splitX - 6}}" y="${{padT - 34}}" text-anchor="end" fill="#94a3b8" font-size="11" font-weight="600">◀ 10 月起實績（Intervals.icu）</text>`;
+      html += `<text x="${{splitX + 6}}" y="${{padT - 34}}" text-anchor="start" fill="#7dd3fc" font-size="11" font-weight="600">未來 16 週五階段規劃 ▶</text>`;
 
       if (chartMode === "hours") {{
         const maxH = 14;
@@ -1024,7 +1042,7 @@ def generate_html(combined, meta):
           const yR = padT + plotH - hR;
           const yB = yR - hB;
           const yS = yB - hS;
-          const op = wk.isActual ? "0.95" : (wk.type === "deload" ? "0.45" : "0.72");
+          const op = wk.isActual ? "0.95" : (wk.type === "deload" ? "0.42" : "0.75");
 
           html += `<g class="bar-g" data-idx="${{i}}" style="cursor:pointer;">`;
           html += `<rect x="${{x}}" y="${{yR}}" width="${{barW}}" height="${{hR}}" fill="#f97316" opacity="${{op}}"/>`;
@@ -1054,7 +1072,7 @@ def generate_html(combined, meta):
           const tVal = wk.hasActual && wk.act_tss ? wk.act_tss : wk.tss;
           const hT = Math.min(plotH, (tVal / maxTss) * plotH);
           const yT = padT + plotH - hT;
-          const op = wk.isActual ? "0.85" : (wk.type === "deload" ? "0.35" : "0.55");
+          const op = wk.isActual ? "0.85" : (wk.type === "deload" ? "0.35" : "0.58");
           const yCtl = padT + plotH - (Math.min(maxCtl, wk.ctl) / maxCtl) * plotH;
           ctlPoints.push(`${{cx}},${{yCtl}}`);
 
@@ -1078,7 +1096,7 @@ def generate_html(combined, meta):
         const showTip = () => {{
           const wk = WEEKS[Number(g.dataset.idx)];
           const tot = (wk.swim + wk.bike + wk.run).toFixed(1);
-          const tag = wk.isActual ? "實績" : "規劃";
+          const tag = wk.isActual ? "實績" : wk.phase;
           tooltip.innerHTML = `<strong>[${{tag}}] ${{wk.w}}（${{wk.dates}}｜${{wk.phaseName}}）</strong>：總時 <strong>${{tot}}h</strong>（游 ${{wk.swim}}h・騎 ${{wk.bike}}h・跑 ${{wk.run}}h）｜週 Load <strong>${{wk.tss}}</strong>｜CTL <strong>${{wk.ctl}}</strong> — ${{wk.focus}}`;
         }};
         g.addEventListener("mouseenter", showTip);
