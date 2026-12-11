@@ -1,47 +1,38 @@
 [
   {
-    "external_id": "kacaw-2026-12-08-sweetspot-30s",
+    "external_id": "kacaw-2026-12-15-easy-spin-35m",
     "category": "WORKOUT",
     "type": "Ride",
     "indoor": true,
-    "start_date_local": "2026-12-08T06:00:00",
-    "name": "Sweetspot + 30s Finish (55m)",
-    "description": "Warmup\n- 3m 50%\n- 2m 62%\n- 1m 78%\n- 1m 110%\n- 2m 50%\n\nPrimer\n- 4m 92%\n- 3m 50%\n\nMain Set 2x\n- 14m 86%\n- 30s 140%\n- 4m 50%\n\nCooldown\n- 2m 50%"
+    "start_date_local": "2026-12-15T06:00:00",
+    "name": "W2 Easy Spin 輕鬆轉腿 (35m)",
+    "description": "Warmup\n- 5m 50%\n\nMain Set 2x\n- 6m 58%\n- 4m 65%\n\nCooldown\n- 6m 56%\n- 4m 48%"
   },
   {
-    "external_id": "kacaw-2026-12-09-aerobic-ramps",
+    "external_id": "kacaw-2026-12-17-recovery-spin-40m",
     "category": "WORKOUT",
     "type": "Ride",
     "indoor": true,
-    "start_date_local": "2026-12-09T06:00:00",
-    "name": "Aerobic Ramps 輕鬆波浪有氧 (45m)",
-    "description": "Warmup\n- 5m 55%\n\nMain Set 3x\n- 4m 62%\n- 4m 70%\n- 3m 78%\n\nCooldown\n- 4m 60%\n- 3m 50%"
+    "start_date_local": "2026-12-17T06:00:00",
+    "name": "W2 Recovery Spin 排乳酸恢復騎 (40m)",
+    "description": "Warmup\n- 5m 50%\n\nMain Set 3x\n- 5m 58%\n- 3m 66%\n- 2m 54%\n\nCooldown\n- 5m 50%"
   },
   {
-    "external_id": "kacaw-2026-12-10-spiked-tempo",
+    "external_id": "kacaw-2026-12-18-pre-ftp-openers-35m",
     "category": "WORKOUT",
     "type": "Ride",
     "indoor": true,
-    "start_date_local": "2026-12-10T06:00:00",
-    "name": "Spiked Tempo 節奏巡航 (50m)",
-    "description": "Warmup\n- 3m 50%\n- 2m 62%\n- 1m 78%\n- 1m 110%\n- 2m 50%\n\nMain Set 3x\n- 3m 90%\n- 7m 78%\n- 2m 55%\n\nCooldown\n- 5m 50%"
+    "start_date_local": "2026-12-18T06:00:00",
+    "name": "W2 Pre-FTP Openers 輕快喚醒 (35m)",
+    "description": "Warmup\n- 12m 55%\n\nOpeners 3x\n- 30s 85%\n- 2m30s 52%\n\nEasy Spin\n- 9m 56%\n\nCooldown\n- 5m 48%"
   },
   {
-    "external_id": "kacaw-2026-12-11-recovery-openers",
+    "external_id": "kacaw-2026-12-19-ftp-20m-test",
     "category": "WORKOUT",
     "type": "Ride",
     "indoor": true,
-    "start_date_local": "2026-12-11T06:00:00",
-    "name": "Active Recovery + Openers 恢復醒腳 (40m)",
-    "description": "Warmup\n- 20m 58%\n\nOpeners 4x\n- 30s 78%\n- 30s 55%\n\nCooldown\n- 11m 58%\n- 5m 50%"
-  },
-  {
-    "external_id": "kacaw-2026-12-12-tri-endurance-135m",
-    "category": "WORKOUT",
-    "type": "Ride",
-    "indoor": true,
-    "start_date_local": "2026-12-12T06:00:00",
-    "name": "Tri Endurance 2h15m 耐力長騎 (135m)",
-    "description": "Warmup\n- 3m 52%\n- 3m 62%\n\nOpeners 4x\n- 30s 82%\n- 30s 60%\n\nReset\n- 3m 58%\n\nMain Set 4x\n- 12m 68%\n- 10m 76%\n- 5m 82%\n- 1m 88%\n\nCooldown\n- 5m 60%\n- 5m 50%"
+    "start_date_local": "2026-12-19T06:00:00",
+    "name": "W2 20m Standard FTP Test 標準測試 (55m)",
+    "description": "Warmup\n- 5m 50%\n- 5m 65%\n\nOpeners 3x\n- 1m 90%\n- 1m 55%\n\nReset\n- 3m 55%\n\nBlowout Primer\n- 5m 100%\n\nRecovery\n- 6m 52%\n\n20m FTP Test (ERG off, target 182-195W)\n- 20m freeride\n\nCooldown\n- 5m 50%"
   }
 ]

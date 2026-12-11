@@ -38,16 +38,16 @@ PLANNED_WEEKS = [
         "focus": "基礎收尾高峰（~585 Load）！週二 SST＋週三 600m×8＋週四 Spiked Tempo＋週六 2h15m＋游泳 50% 技術訓練。"
     },
     {
-        "w": "W2", "mon_date": "2026-12-14", "dates": "12/14–12/20", "phase": "P1", "phaseName": "恢復＋校準 #1", "type": "deload",
-        "swim": 1.3, "bike": 3.0, "run": 2.2, "tss": 360,
+        "w": "W2", "mon_date": "2026-12-14", "dates": "12/14–12/20", "phase": "P1", "phaseName": "恢復＋三項測試 #1", "type": "deload",
+        "swim": 1.4, "bike": 3.0, "run": 1.8, "tss": 360,
         "mon": "完全休息",
-        "tue": "游 40m (6×100m 輕鬆技術) <span class='plan-tss'>L:32</span> ＋ 騎 45m Z1-Z2 <span class='plan-tss'>L:33</span>",
-        "wed": "田徑場 400m×6（輕快流暢，維持彈性）<span class='plan-tss'>L:45</span>",
-        "thu": "單車 20m FTP 測試 (55m，新鮮雙腿精準校準) <span class='plan-tss'>L:70</span>",
-        "fri": "游 40m (1,400m 輕鬆巡航) <span class='plan-tss'>L:35</span>",
-        "sat": "長騎縮短 75m (輕鬆有氧) <span class='plan-tss'>L:75</span>",
-        "sun": "長跑縮短 65m (輕鬆有氧) <span class='plan-tss'>L:70</span>",
-        "focus": "收掉連 4 週 500+ 疲勞！週四用新鮮雙腿測 20m FTP，準備進專項建構。"
+        "tue": "單車輕鬆轉腿 35m Z1 <span class='plan-tss'>L:25</span> ＋ 晚 🏊 游泳 CSS 測試（400m＋200m 徒手，45m）<span class='plan-tss'>L:38</span>",
+        "wed": "晚田徑場 🏃 COROS 跑步能力測試（40–45m，校準 LTHR／閾值配速）<span class='plan-tss'>L:62</span>",
+        "thu": "單車排乳酸恢復騎 40m Z1-Z2 <span class='plan-tss'>L:28</span> ＋ 晚 🏊 技術／輕鬆游 40m（短蛙鞋修正＋6×100m）<span class='plan-tss'>L:32</span>",
+        "fri": "單車輕快喚醒 35m（含 3×30s 開腳）<span class='plan-tss'>L:25</span> ＋ 晚上休息",
+        "sat": "🚴 20m 標準 FTP 測試（55m，開 COROS 雙錄驗收）＋ 15m Z1 收操 <span class='plan-tss'>L:85</span>",
+        "sun": "🏃 輕鬆有氧跑 55–60m（純 Z2 聊天配速）<span class='plan-tss'>L:65</span>",
+        "focus": "恢復＋三項門檻校準週（360 Load）！週二 CSS 游測 → 週三 COROS 跑測 → 週六 20m FTP（雙錄驗收高瓦數誤差）。"
     },
     {
         "w": "W3", "mon_date": "2026-12-21", "dates": "12/21–12/27", "phase": "P2", "phaseName": "專項建構 I", "type": "normal",
