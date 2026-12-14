@@ -39,15 +39,15 @@ PLANNED_WEEKS = [
     },
     {
         "w": "W2", "mon_date": "2026-12-14", "dates": "12/14–12/20", "phase": "P1", "phaseName": "恢復＋三項測試 #1", "type": "deload",
-        "swim": 1.4, "bike": 3.0, "run": 1.8, "tss": 360,
-        "mon": "完全休息",
+        "swim": 1.4, "bike": 2.8, "run": 1.8, "tss": 355,
+        "mon": "完全休息（可陪小孩輕鬆 Z1 慢跑 ≤25m）",
         "tue": "單車輕鬆轉腿 35m Z1 <span class='plan-tss'>L:25</span> ＋ 晚 🏊 游泳 CSS 測試（400m＋200m 徒手，45m）<span class='plan-tss'>L:38</span>",
-        "wed": "晚田徑場 🏃 COROS 跑步能力測試（40–45m，校準 LTHR／閾值配速）<span class='plan-tss'>L:62</span>",
-        "thu": "單車排乳酸恢復騎 40m Z1-Z2 <span class='plan-tss'>L:28</span> ＋ 晚 🏊 技術／輕鬆游 40m（短蛙鞋修正＋6×100m）<span class='plan-tss'>L:32</span>",
-        "fri": "單車輕快喚醒 35m（含 3×30s 開腳）<span class='plan-tss'>L:25</span> ＋ 晚上休息",
+        "wed": "晚陪兒子輕鬆騎車或 Z1 慢跑（≤30m，隔天跑測前開腳）<span class='plan-tss'>L:23</span>",
+        "thu": "早 🏃 COROS 跑步能力測試（40–45m，校準 LTHR／閾值配速）<span class='plan-tss'>L:62</span> ＋ 晚 🏊 技術／輕鬆游 40m（短蛙鞋＋6×100m）<span class='plan-tss'>L:32</span>",
+        "fri": "單車輕快喚醒 35m（含 3×30s 開腳）<span class='plan-tss'>L:25</span> ＋ 中午可輕量上肢核心／晚休息",
         "sat": "🚴 20m 標準 FTP 測試（55m，開 COROS 雙錄驗收）＋ 15m Z1 收操 <span class='plan-tss'>L:85</span>",
         "sun": "🏃 輕鬆有氧跑 55–60m（純 Z2 聊天配速）<span class='plan-tss'>L:65</span>",
-        "focus": "恢復＋三項門檻校準週（360 Load）！週二 CSS 游測 → 週三 COROS 跑測 → 週六 20m FTP（雙錄驗收高瓦數誤差）。"
+        "focus": "恢復＋三項門檻校準週（355 Load）！週二 CSS 游測 → 週四早 COROS 跑測 → 週六 20m FTP（雙錄驗收高瓦數誤差）。"
     },
     {
         "w": "W3", "mon_date": "2026-12-21", "dates": "12/21–12/27", "phase": "P2", "phaseName": "專項建構 I", "type": "normal",
