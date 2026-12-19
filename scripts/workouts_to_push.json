@@ -9,20 +9,20 @@
     "description": "Warmup\n- 5m 50%\n\nMain Set 2x\n- 6m 58%\n- 4m 65%\n\nCooldown\n- 6m 56%\n- 4m 48%"
   },
   {
-    "external_id": "kacaw-2026-12-18-pre-ftp-openers-35m",
+    "external_id": "kacaw-2026-12-19-pre-ftp-openers-35m",
     "category": "WORKOUT",
     "type": "Ride",
     "indoor": true,
-    "start_date_local": "2026-12-18T06:00:00",
+    "start_date_local": "2026-12-19T16:00:00",
     "name": "W2 Pre-FTP Openers 輕快喚醒 (35m)",
     "description": "Warmup\n- 12m 55%\n\nOpeners 3x\n- 30s 85%\n- 2m30s 52%\n\nEasy Spin\n- 9m 56%\n\nCooldown\n- 5m 48%"
   },
   {
-    "external_id": "kacaw-2026-12-19-ftp-20m-test",
+    "external_id": "kacaw-2026-12-20-ftp-20m-test",
     "category": "WORKOUT",
     "type": "Ride",
     "indoor": true,
-    "start_date_local": "2026-12-19T06:00:00",
+    "start_date_local": "2026-12-20T06:00:00",
     "name": "W2 20m Standard FTP Test 標準測試 (55m)",
     "description": "Warmup\n- 5m 50%\n- 5m 65%\n\nOpeners 3x\n- 1m 90%\n- 1m 55%\n\nReset\n- 3m 55%\n\nBlowout Primer\n- 5m 100%\n\nRecovery\n- 6m 52%\n\n20m FTP Test (ERG off, target 182-195W)\n- 20m freeride\n\nCooldown\n- 5m 50%"
   }

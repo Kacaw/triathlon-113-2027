@@ -44,10 +44,10 @@ PLANNED_WEEKS = [
         "tue": "單車輕鬆轉腿 35m Z1 <span class='plan-tss'>L:25</span> ＋ 晚 🏊 游泳 CSS 測試（400m＋200m 徒手，45m）<span class='plan-tss'>L:38</span>",
         "wed": "晚陪兒子輕鬆騎車或 Z1 慢跑（≤30m，隔天跑測前開腳）<span class='plan-tss'>L:23</span>",
         "thu": "早 🏃 COROS 跑步能力測試（40–45m，校準 LTHR／閾值配速）<span class='plan-tss'>L:62</span> ＋ 晚 🏊 技術／輕鬆游 40m（短蛙鞋＋6×100m）<span class='plan-tss'>L:32</span>",
-        "fri": "單車輕快喚醒 35m（含 3×30s 開腳）<span class='plan-tss'>L:25</span> ＋ 中午可輕量上肢核心／晚休息",
-        "sat": "🚴 20m 標準 FTP 測試（55m，開 COROS 雙錄驗收）＋ 15m Z1 收操 <span class='plan-tss'>L:85</span>",
-        "sun": "🏃 輕鬆有氧跑 55–60m（純 Z2 聊天配速）<span class='plan-tss'>L:65</span>",
-        "focus": "恢復＋三項門檻校準週（355 Load）！週二 CSS 游測 → 週四早 COROS 跑測 → 週六 20m FTP（雙錄驗收高瓦數誤差）。"
+        "fri": "🏊 技術主軸游 1,300m（drill-swim 交替，輕鬆配速 2:36–2:42）<span class='plan-tss'>L:53</span>",
+        "sat": "條件式輕鬆跑 20m（無症狀才跑）＋ 🚴 Pre-FTP Openers 35m（含 3×30s 開腳）<span class='plan-tss'>L:25</span>",
+        "sun": "🚴 20m 標準 FTP 測試（55m，開 COROS 雙錄驗收）＋ 15m Z1 收操 <span class='plan-tss'>L:85</span>",
+        "focus": "恢復＋門檻校準週（355 Load）！週二 CSS 游測完成（2:27/100m），跑測延後，FTP 測試改週日；游泳改技術主軸排課（DEC-004）。"
     },
     {
         "w": "W3", "mon_date": "2026-12-21", "dates": "12/21–12/27", "phase": "P2", "phaseName": "專項建構 I", "type": "normal",
