@@ -47,7 +47,7 @@ PLANNED_WEEKS = [
         "fri": "🏊 技術主軸游 1,300m（drill-swim 交替，輕鬆配速 2:36–2:42）<span class='plan-tss'>L:53</span>",
         "sat": "條件式輕鬆跑 20m（無症狀才跑）＋ 🚴 Pre-FTP Openers 35m（含 3×30s 開腳）<span class='plan-tss'>L:25</span>",
         "sun": "🚴 20m 標準 FTP 測試（55m，開 COROS 雙錄驗收）＋ 15m Z1 收操 <span class='plan-tss'>L:85</span>",
-        "focus": "恢復＋門檻校準週（355 Load）！週二 CSS 游測完成（2:27/100m），跑測延後，FTP 測試改週日；游泳改技術主軸排課（DEC-004）。"
+        "focus": "恢復＋門檻校準週（355 Load）！CSS 2:27/100m；FTP 測試完成：曲柄 20m 192W → FTP 182W（曲柄口徑），訓練台 186W → MyWhoosh ERG 設 177W，雙口徑採用（DEC-005）；跑測延後，游泳技術主軸（DEC-004）。"
     },
     {
         "w": "W3", "mon_date": "2026-12-21", "dates": "12/21–12/27", "phase": "P2", "phaseName": "專項建構 I", "type": "normal",
@@ -826,7 +826,7 @@ def generate_html(combined, meta):
           </ul>
         </div>
         <div class="ref-card">
-          <h3><span class="tag-bike">單車品質五階段（FTP 176W）</span></h3>
+          <h3><span class="tag-bike">單車品質五階段（FTP 182W 曲柄口徑；MyWhoosh ERG 177W 訓練台口徑）</span></h3>
           <ul>
             <li><strong>P1 基礎（W1–W2）</strong>：W1 MyWhoosh 變化型課表（SST+30s / Spiked Tempo）→ W2 新鮮雙腿測 20m FTP。</li>
             <li><strong>P2 專項（W3–W6）</strong>：輪替閾值 <code>3×10m</code>（95–100%）與低轉肌耐 <code>3×10m</code>（65–70 rpm）。</li>
