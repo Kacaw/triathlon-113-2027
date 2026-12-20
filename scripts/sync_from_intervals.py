@@ -51,15 +51,15 @@ PLANNED_WEEKS = [
     },
     {
         "w": "W3", "mon_date": "2026-12-21", "dates": "12/21–12/27", "phase": "P2", "phaseName": "專項建構 I", "type": "normal",
-        "swim": 1.6, "bike": 5.2, "run": 3.5, "tss": 600,
-        "mon": "休息 或 45m Z1 恢復騎 <span class='plan-tss'>L:30</span>",
-        "tue": "游 45m (6×200m CSS閾值 休20s) <span class='plan-tss'>L:42</span> ＋ 騎 55m Z2 <span class='plan-tss'>L:48</span>",
-        "wed": "早上自跑：1000m×5（閾值配速，休75–90s）<span class='plan-tss'>L:65</span>",
-        "thu": "單車閾值 3×10m @ 95–100% FTP (58m) <span class='plan-tss'>L:68</span>",
-        "fri": "游 50m (4×400m 練抬頭定位) <span class='plan-tss'>L:47</span> ＋ 輕鬆跑 40m <span class='plan-tss'>L:45</span>",
-        "sat": "長騎 2h15m (55–65km) <span class='plan-tss'>L:130</span> ＋ 15m 轉換跑 <span class='plan-tss'>L:20</span>",
-        "sun": "長跑 95m (16km 穩定有氧) <span class='plan-tss'>L:105</span>",
-        "focus": "進入 P2 專項建構（練 3 減 1）！全面升級中長段閾值（200m 游／10m 閾值騎／1000m 跑）。"
+        "swim": 1.5, "bike": 5.4, "run": 2.6, "tss": 485,
+        "mon": "🏃 輕鬆跑 28m（6:10–6:30/km＋末段 2×15s 微順跑檢核腳踝）<span class='plan-tss'>L:24</span>",
+        "tue": "🚴 Z2＋雙錄階梯 55m（ERG 100/130/160W 各5m）<span class='plan-tss'>L:41</span> ＋ 🏊 CSS驗證 6×200m @4:54 休25s（1,900m）<span class='plan-tss'>L:48</span>",
+        "wed": "🏃 6×800m @3:30–3:34/趟（4:22–4:28/km，走休2m）<span class='plan-tss'>L:65</span>",
+        "thu": "🚴 簡單騎恢復轉腿 45m <span class='plan-tss'>L:26</span> ＋ 🏊 技術游 1,400m（握拳＋單臂）<span class='plan-tss'>L:29</span>",
+        "fri": "🚴 甜區驗證 90m：3×10m @88–90% FTP（曲柄160–164W）＋Z2延伸 <span class='plan-tss'>L:81</span>（休假不游泳）",
+        "sat": "🏃 輕鬆跑 10–12km 上限70m（5:55–6:15/km）<span class='plan-tss'>L:62</span>",
+        "sun": "🚴 長騎 2h15m Z2（曲柄118–131W，碳水50–60g/h，無轉換跑）<span class='plan-tss'>L:98</span>",
+        "focus": "雙閾值驗證＋跑步速度受控重返週（~485 Load，三方討論 DEC-006）！週二 CSS 6×200m 驗證＋雙錄階梯、週三 6×800m、週五甜區驗證 FTP 182W；原計畫 600 不照衝，W4 約515／W5 約555／W6 減量約380 依本週結果再定。"
     },
     {
         "w": "W4", "mon_date": "2026-12-28", "dates": "12/28–01/03", "phase": "P2", "phaseName": "專項建構 I", "type": "normal",
