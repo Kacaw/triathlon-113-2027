@@ -1,115 +1,213 @@
 [
-  {
-    "external_id": "kacaw-2026-12-15-easy-spin-35m",
-    "category": "WORKOUT",
-    "type": "Ride",
-    "indoor": true,
-    "start_date_local": "2026-12-15T06:00:00",
-    "name": "W2 Easy Spin 輕鬆轉腿 (35m)",
-    "description": "Warmup\n- 5m 50%\n\nMain Set 2x\n- 6m 58%\n- 4m 65%\n\nCooldown\n- 6m 56%\n- 4m 48%"
-  },
-  {
-    "external_id": "kacaw-2026-12-19-pre-ftp-openers-35m",
-    "category": "WORKOUT",
-    "type": "Ride",
-    "indoor": true,
-    "start_date_local": "2026-12-19T16:00:00",
-    "name": "W2 Pre-FTP Openers 輕快喚醒 (35m)",
-    "description": "Warmup\n- 12m 55%\n\nOpeners 3x\n- 30s 85%\n- 2m30s 52%\n\nEasy Spin\n- 9m 56%\n\nCooldown\n- 5m 48%"
-  },
-  {
-    "external_id": "kacaw-2026-12-20-ftp-20m-test",
-    "category": "WORKOUT",
-    "type": "Ride",
-    "indoor": true,
-    "start_date_local": "2026-12-20T06:00:00",
-    "name": "W2 20m Standard FTP Test 標準測試 (55m)",
-    "description": "Warmup\n- 5m 50%\n- 5m 65%\n\nOpeners 3x\n- 1m 90%\n- 1m 55%\n\nReset\n- 3m 55%\n\nBlowout Primer\n- 5m 100%\n\nRecovery\n- 6m 52%\n\n20m FTP Test (ERG off, target 182-195W)\n- 20m freeride\n\nCooldown\n- 5m 50%"
-  },
-  {
-    "external_id": "kacaw-2026-12-21-easy-run-28m",
-    "category": "WORKOUT",
-    "type": "Run",
-    "indoor": false,
-    "start_date_local": "2026-12-21T06:00:00",
-    "name": "W3 輕鬆跑＋腳踝檢核 (28m)",
-    "description": "輕鬆跑 23m：6:10-6:30/km，HR<126，RPE 2-3，步頻>=172\n末段 2x15s 微順跑（約5:00/km，休45s慢跑）檢核左腳踝落地\n緩和 3m 極慢跑\n檢核：全程無感＋隔日晨起無僵硬，週三間歇才照跑",
-    "moving_time": 1680
-  },
-  {
-    "external_id": "kacaw-2026-12-22-z2-dualrecord-55m",
-    "category": "WORKOUT",
-    "type": "Ride",
-    "indoor": true,
-    "start_date_local": "2026-12-22T06:00:00",
-    "name": "W3 Z2＋雙錄階梯 (55m)",
-    "description": "Warmup\n- 5m 50%\n- 5m 60%\n\nDual-record steps (ERG 100/130/160W)\n- 5m 56%\n- 5m 73%\n- 5m 90%\n\nZ2\n- 25m 65%\n\nCooldown\n- 5m 50%\n\n雙錄：COROS曲柄＋MyWhoosh，記錄100/130/160W三段兩邊平均瓦數"
-  },
-  {
-    "external_id": "kacaw-2026-12-22-css-validation",
-    "category": "WORKOUT",
-    "type": "Swim",
-    "indoor": false,
-    "start_date_local": "2026-12-22T19:30:00",
-    "name": "W3 CSS驗證 6x200m (1900m)",
-    "description": "熱身 300m：100m輕鬆＋4x50m（25m握拳抓水+25m游，休15s）\n啟動 200m：4x50m（25m單臂軸線+25m游，休15s）\n主課 6x200m @4:54/趟，休25s，前100m不快於2:25，逐趟記秒數與划數\n緩和 200m\n通過：6趟極差<=5s、後段划數增加<=2；第4趟起掉速至5:02+且划數暴增，最後2趟降至5:00/趟",
-    "moving_time": 3000
-  },
-  {
-    "external_id": "kacaw-2026-12-23-6x800m",
-    "category": "WORKOUT",
-    "type": "Run",
-    "indoor": false,
-    "start_date_local": "2026-12-23T06:00:00",
-    "name": "W3 6x800m 間歇",
-    "description": "熱身慢跑12m＋3x60m漸速跑（漸加至4:20/km，走回60s）——最後檢核點，腳踝異狀就降級\n主課 6x800m @3:30-3:34/趟（4:22-4:28/km），前2趟壓3:34、最快不快於3:28，走休2分鐘\n緩和慢跑10m\n停損：不適>=2/10、步態改變、麻木放射痛立即停；連續2趟慢於3:39且RPE>=8就收在4趟",
-    "moving_time": 3480
-  },
-  {
-    "external_id": "kacaw-2026-12-24-recovery-ride-45m",
-    "category": "WORKOUT",
-    "type": "Ride",
-    "indoor": true,
-    "start_date_local": "2026-12-24T06:00:00",
-    "name": "W3 簡單騎 恢復轉腿 (45m)",
-    "description": "Warmup\n- 10m 55%\n\nRecovery\n- 25m 62%\n\nCooldown\n- 10m 55%\n\n間歇隔日恢復騎，不加瓦"
-  },
-  {
-    "external_id": "kacaw-2026-12-24-swim-technique-1400",
-    "category": "WORKOUT",
-    "type": "Swim",
-    "indoor": false,
-    "start_date_local": "2026-12-24T19:30:00",
-    "name": "W3 游泳技術 (1400m)",
-    "description": "熱身 200m輕鬆\n主題A握拳抓水 6x50m（25m握拳+25m高肘抱水游，休15s）\n主題B單臂軸線 6x50m（25m單臂+25m完整游，休15s）\n技術轉移 4x100m @2:36-2:40/100m，休20s\n緩和 200m\n全程RPE 3-4，輕鬆配速2:36-2:42/100m",
-    "moving_time": 2400
-  },
-  {
-    "external_id": "kacaw-2026-12-25-sweetspot-validation-90m",
-    "category": "WORKOUT",
-    "type": "Ride",
-    "indoor": true,
-    "start_date_local": "2026-12-25T09:00:00",
-    "name": "W3 甜區驗證 3x10m (90m)",
-    "description": "Warmup\n- 5m 50%\n- 5m 60%\n- 5m 70%\n\nSweet Spot 3x\n- 10m 89%\n- 5m 52%\n\nZ2\n- 25m 67%\n\nCooldown\n- 5m 50%\n\n甜區曲柄160-164W/ERG156-159W，HR136-144，RPE6.5-7.5\n若HR>=147且RPE>=8：判定FTP182W高估，當場降5%完成"
-  },
-  {
-    "external_id": "kacaw-2026-12-26-easy-run-12k",
-    "category": "WORKOUT",
-    "type": "Run",
-    "indoor": false,
-    "start_date_local": "2026-12-26T07:00:00",
-    "name": "W3 輕鬆跑 10-12km (上限70m)",
-    "description": "輕鬆跑10-12km，上限70分鐘，5:55-6:15/km，HR118-128，RPE3-4\n平坦路面，不追配速\n週四晨起腳踝僵硬加重則砍半或取消，不補量",
-    "moving_time": 4200
-  },
-  {
-    "external_id": "kacaw-2026-12-27-long-ride-2h15",
-    "category": "WORKOUT",
-    "type": "Ride",
-    "indoor": false,
-    "start_date_local": "2026-12-27T07:00:00",
-    "name": "W3 長騎 Z2 (2h15m)",
-    "description": "Warmup\n- 15m 60%\n\nZ2 Long\n- 110m 68%\n\nCooldown\n- 10m 55%\n\n曲柄118-131W（65-72% FTP），碳水50-60g/h，無轉換跑"
-  }
+ {
+  "external_id": "kacaw-2026-12-15-easy-spin-35m",
+  "category": "WORKOUT",
+  "type": "Ride",
+  "indoor": true,
+  "start_date_local": "2026-12-15T06:00:00",
+  "name": "W2 Easy Spin 輕鬆轉腿 (35m)",
+  "description": "Warmup\n- 5m 50%\n\nMain Set 2x\n- 6m 58%\n- 4m 65%\n\nCooldown\n- 6m 56%\n- 4m 48%"
+ },
+ {
+  "external_id": "kacaw-2026-12-19-pre-ftp-openers-35m",
+  "category": "WORKOUT",
+  "type": "Ride",
+  "indoor": true,
+  "start_date_local": "2026-12-19T16:00:00",
+  "name": "W2 Pre-FTP Openers 輕快喚醒 (35m)",
+  "description": "Warmup\n- 12m 55%\n\nOpeners 3x\n- 30s 85%\n- 2m30s 52%\n\nEasy Spin\n- 9m 56%\n\nCooldown\n- 5m 48%"
+ },
+ {
+  "external_id": "kacaw-2026-12-20-ftp-20m-test",
+  "category": "WORKOUT",
+  "type": "Ride",
+  "indoor": true,
+  "start_date_local": "2026-12-20T06:00:00",
+  "name": "W2 20m Standard FTP Test 標準測試 (55m)",
+  "description": "Warmup\n- 5m 50%\n- 5m 65%\n\nOpeners 3x\n- 1m 90%\n- 1m 55%\n\nReset\n- 3m 55%\n\nBlowout Primer\n- 5m 100%\n\nRecovery\n- 6m 52%\n\n20m FTP Test (ERG off, target 182-195W)\n- 20m freeride\n\nCooldown\n- 5m 50%"
+ },
+ {
+  "external_id": "kacaw-2026-12-21-easy-run-28m",
+  "category": "WORKOUT",
+  "type": "Run",
+  "indoor": false,
+  "start_date_local": "2026-12-21T06:00:00",
+  "name": "W3 輕鬆跑＋腳踝檢核 (28m)",
+  "description": "輕鬆跑 23m：6:10-6:30/km，HR<126，RPE 2-3，步頻>=172\n末段 2x15s 微順跑（約5:00/km，休45s慢跑）檢核左腳踝落地\n緩和 3m 極慢跑\n檢核：全程無感＋隔日晨起無僵硬，週三間歇才照跑",
+  "moving_time": 1680
+ },
+ {
+  "external_id": "kacaw-2026-12-22-z2-dualrecord-55m",
+  "category": "WORKOUT",
+  "type": "Ride",
+  "indoor": true,
+  "start_date_local": "2026-12-22T06:00:00",
+  "name": "W3 Z2＋雙錄階梯 (55m)",
+  "description": "Warmup\n- 5m 50%\n- 5m 60%\n\nDual-record steps (ERG 100/130/160W)\n- 5m 56%\n- 5m 73%\n- 5m 90%\n\nZ2\n- 25m 65%\n\nCooldown\n- 5m 50%\n\n雙錄：COROS曲柄＋MyWhoosh，記錄100/130/160W三段兩邊平均瓦數"
+ },
+ {
+  "external_id": "kacaw-2026-12-22-css-validation",
+  "category": "WORKOUT",
+  "type": "Swim",
+  "indoor": false,
+  "start_date_local": "2026-12-22T19:30:00",
+  "name": "W3 CSS驗證 6x200m (1900m)",
+  "description": "熱身 300m：100m輕鬆＋4x50m（25m握拳抓水+25m游，休15s）\n啟動 200m：4x50m（25m單臂軸線+25m游，休15s）\n主課 6x200m @4:54/趟，休25s，前100m不快於2:25，逐趟記秒數與划數\n緩和 200m\n通過：6趟極差<=5s、後段划數增加<=2；第4趟起掉速至5:02+且划數暴增，最後2趟降至5:00/趟",
+  "moving_time": 3000
+ },
+ {
+  "external_id": "kacaw-2026-12-24-recovery-ride-45m",
+  "category": "WORKOUT",
+  "type": "Ride",
+  "indoor": true,
+  "start_date_local": "2026-12-24T06:00:00",
+  "name": "W3 簡單騎 恢復轉腿 (45m)",
+  "description": "Warmup\n- 10m 55%\n\nRecovery\n- 25m 62%\n\nCooldown\n- 10m 55%\n\n間歇隔日恢復騎，不加瓦"
+ },
+ {
+  "external_id": "kacaw-2026-12-24-swim-technique-1400",
+  "category": "WORKOUT",
+  "type": "Swim",
+  "indoor": false,
+  "start_date_local": "2026-12-24T19:30:00",
+  "name": "W3 游泳技術 (1400m)",
+  "description": "熱身 200m輕鬆\n主題A握拳抓水 6x50m（25m握拳+25m高肘抱水游，休15s）\n主題B單臂軸線 6x50m（25m單臂+25m完整游，休15s）\n技術轉移 4x100m @2:36-2:40/100m，休20s\n緩和 200m\n全程RPE 3-4，輕鬆配速2:36-2:42/100m",
+  "moving_time": 2400
+ },
+ {
+  "external_id": "kacaw-2026-12-25-sweetspot-validation-90m",
+  "category": "WORKOUT",
+  "type": "Ride",
+  "indoor": true,
+  "start_date_local": "2026-12-25T09:00:00",
+  "name": "W3 甜區驗證 3x10m (90m)",
+  "description": "Warmup\n- 5m 50%\n- 5m 60%\n- 5m 70%\n\nSweet Spot 3x\n- 10m 89%\n- 5m 52%\n\nZ2\n- 25m 67%\n\nCooldown\n- 5m 50%\n\n甜區曲柄160-164W/ERG156-159W，HR136-144，RPE6.5-7.5\n若HR>=147且RPE>=8：判定FTP182W高估，當場降5%完成"
+ },
+ {
+  "external_id": "kacaw-2026-12-26-easy-run-12k",
+  "category": "WORKOUT",
+  "type": "Run",
+  "indoor": false,
+  "start_date_local": "2026-12-26T07:00:00",
+  "name": "W3 輕鬆跑 10-12km (上限70m)",
+  "description": "輕鬆跑10-12km，上限70分鐘，5:55-6:15/km，HR118-128，RPE3-4\n平坦路面，不追配速\n週四晨起腳踝僵硬加重則砍半或取消，不補量",
+  "moving_time": 4200
+ },
+ {
+  "external_id": "kacaw-2026-12-27-long-ride-2h15",
+  "category": "WORKOUT",
+  "type": "Ride",
+  "indoor": false,
+  "start_date_local": "2026-12-27T07:00:00",
+  "name": "W3 長騎 Z2 (2h15m)",
+  "description": "Warmup\n- 15m 60%\n\nZ2 Long\n- 110m 68%\n\nCooldown\n- 10m 55%\n\n曲柄118-131W（65-72% FTP），碳水50-60g/h，無轉換跑"
+ },
+ {
+  "external_id": "kacaw-2026-12-23-6x800m",
+  "category": "WORKOUT",
+  "type": "Run",
+  "indoor": false,
+  "start_date_local": "2026-12-23T06:00:00",
+  "name": "W3 閾值 6x1000m @4:45-4:50",
+  "description": "熱身15m輕鬆跑+2x15s漸加速檢核左腳踝\n主課 6x1000m @4:45-4:50/km，第一趟壓4:50，硬上限不快於4:42，休90s慢跑\n緩和10m\n停損：腳踝>2/10、刺痛或步態改變即停；RPE達8.5提前收尾\nDEC-007：使用者2026-12-22拍板直接6趟（CSS驗證後不累）",
+  "moving_time": 3600
+ },
+ {
+  "external_id": "kacaw-2026-12-29-bike-vo2",
+  "category": "WORKOUT",
+  "type": "Ride",
+  "indoor": true,
+  "start_date_local": "2026-12-29T06:00:00",
+  "name": "W4 單車VO2 4x3m @110-112%",
+  "description": "Warmup\n- 10m 55%\n- 2m 75%\n- 3m 50%\n\nVO2max\n- 3m 110%\n- 3m 52%\n- 3m 110%\n- 3m 52%\n- 3m 112%\n- 3m 52%\n- 3m 112%\n\nCooldown\n- 10m 50%\n\n曲柄200-204W/ERG195-198W，踏頻90-100，坐姿；前提12/25甜區驗證通過"
+ },
+ {
+  "external_id": "kacaw-2026-12-29-swim-tech",
+  "category": "WORKOUT",
+  "type": "Swim",
+  "indoor": true,
+  "start_date_local": "2026-12-29T19:30:00",
+  "name": "W4 游泳技術 (1400m)",
+  "description": "技術游1400m：握拳抓水+單臂軸線 drill-swim交替，輕鬆配速2:36-2:42/100m",
+  "moving_time": 2400
+ },
+ {
+  "external_id": "kacaw-2026-12-30-easy-run",
+  "category": "WORKOUT",
+  "type": "Run",
+  "indoor": false,
+  "start_date_local": "2026-12-30T06:00:00",
+  "name": "W4 輕鬆跑 35m",
+  "description": "輕鬆跑35m Z2，5:50-6:20/km，RPE2-3，兩堂品質間緩衝",
+  "moving_time": 2100
+ },
+ {
+  "external_id": "kacaw-2026-12-31-threshold-run",
+  "category": "WORKOUT",
+  "type": "Run",
+  "indoor": false,
+  "start_date_local": "2026-12-31T06:00:00",
+  "name": "W4 閾值 5x1000m",
+  "description": "熱身15m+漸加速\n主課 5x1000m @4:40-4:48/km（依12/23校準），休75-90s慢跑\n緩和10m\n停損：腳踝>2/10或步態改變即停",
+  "moving_time": 3300
+ },
+ {
+  "external_id": "kacaw-2026-12-31-swim-tech",
+  "category": "WORKOUT",
+  "type": "Swim",
+  "indoor": true,
+  "start_date_local": "2026-12-31T19:30:00",
+  "name": "W4 游泳技術 (1400m)",
+  "description": "技術游1400m：握拳抓水+單臂軸線 drill-swim交替，輕鬆配速2:36-2:42/100m",
+  "moving_time": 2400
+ },
+ {
+  "external_id": "kacaw-2027-01-01-easy-run",
+  "category": "WORKOUT",
+  "type": "Run",
+  "indoor": false,
+  "start_date_local": "2027-01-01T07:00:00",
+  "name": "W4 輕鬆跑+strides 30m",
+  "description": "輕鬆跑25m Z2 + 4x15s strides（休45s走），腳踝微緊省略strides",
+  "moving_time": 1800
+ },
+ {
+  "external_id": "kacaw-2027-01-01-swim-tech",
+  "category": "WORKOUT",
+  "type": "Swim",
+  "indoor": true,
+  "start_date_local": "2027-01-01T19:30:00",
+  "name": "W4 游泳技術 (1200m) 待確認",
+  "description": "技術游1200m輕鬆；1/1元旦兒子泳課停課，本人能否游待確認，不能游直接刪",
+  "moving_time": 2100
+ },
+ {
+  "external_id": "kacaw-2027-01-02-long-ride",
+  "category": "WORKOUT",
+  "type": "Ride",
+  "indoor": false,
+  "start_date_local": "2027-01-02T07:00:00",
+  "name": "W4 長騎 2h30m 含甜區2x15m",
+  "description": "Warmup\n- 15m 60%\n\nZ2\n- 45m 68%\n\nSweet Spot\n- 15m 89%\n- 10m 60%\n- 15m 89%\n\nZ2\n- 40m 68%\n\nCooldown\n- 10m 55%\n\n甜區曲柄160-164W/ERG156-159W，碳水50-60g/h"
+ },
+ {
+  "external_id": "kacaw-2027-01-02-brick-run",
+  "category": "WORKOUT",
+  "type": "Run",
+  "indoor": false,
+  "start_date_local": "2027-01-02T09:45:00",
+  "name": "W4 轉換跑 15m",
+  "description": "下車即跑15m純Z2找步頻，腳踝有感跳過",
+  "moving_time": 900
+ },
+ {
+  "external_id": "kacaw-2027-01-03-long-run",
+  "category": "WORKOUT",
+  "type": "Run",
+  "indoor": false,
+  "start_date_local": "2027-01-03T07:00:00",
+  "name": "W4 輕鬆長跑 80m",
+  "description": "輕鬆長跑80m純Z2 5:40-6:10/km，本週不加次閾值；前20m檢核腳踝與沉重感",
+  "moving_time": 4800
+ }
 ]

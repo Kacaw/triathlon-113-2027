@@ -54,24 +54,24 @@ PLANNED_WEEKS = [
         "swim": 1.5, "bike": 5.4, "run": 2.6, "tss": 485,
         "mon": "🏃 輕鬆跑 28m（6:10–6:30/km＋末段 2×15s 微順跑檢核腳踝）<span class='plan-tss'>L:24</span>",
         "tue": "🚴 Z2＋雙錄階梯 55m（ERG 100/130/160W 各5m）<span class='plan-tss'>L:41</span> ＋ 🏊 CSS驗證 6×200m @4:54 休25s（1,900m）<span class='plan-tss'>L:48</span>",
-        "wed": "🏃 6×800m @3:30–3:34/趟（4:22–4:28/km，走休2m）<span class='plan-tss'>L:65</span>",
+        "wed": "🏃 閾值 6×1000m @4:45–4:50/km（休90s慢跑，第一趟壓4:50）<span class='plan-tss'>L:70</span>",
         "thu": "🚴 簡單騎恢復轉腿 45m <span class='plan-tss'>L:26</span> ＋ 🏊 技術游 1,400m（握拳＋單臂）<span class='plan-tss'>L:29</span>",
         "fri": "🚴 甜區驗證 90m：3×10m @88–90% FTP（曲柄160–164W）＋Z2延伸 <span class='plan-tss'>L:81</span>（休假不游泳）",
         "sat": "🏃 輕鬆跑 10–12km 上限70m（5:55–6:15/km）<span class='plan-tss'>L:62</span>",
         "sun": "🚴 長騎 2h15m Z2（曲柄118–131W，碳水50–60g/h，無轉換跑）<span class='plan-tss'>L:98</span>",
-        "focus": "雙閾值驗證＋跑步速度受控重返週（~485 Load，三方討論 DEC-006）！週二 CSS 6×200m 驗證＋雙錄階梯、週三 6×800m、週五甜區驗證 FTP 182W；原計畫 600 不照衝，W4 約515／W5 約555／W6 減量約380 依本週結果再定。"
+        "focus": "驗證週（~490 Load，DEC-006/007）！週二 CSS 6×200m 驗證通過（平均4:52，CSS維持2:27）、週三改閾值 6×1000m（單車扛VO2、跑步練閾值）、週五甜區驗證 FTP 182W；W4 模板V約515／W5 約555／W6 減量約380。"
     },
     {
         "w": "W4", "mon_date": "2026-12-28", "dates": "12/28–01/03", "phase": "P2", "phaseName": "專項建構 I", "type": "normal",
-        "swim": 1.7, "bike": 5.5, "run": 3.6, "tss": 640,
-        "mon": "休息 或 45m Z1 恢復騎 <span class='plan-tss'>L:30</span>",
-        "tue": "游 50m (6×200m 閾值) <span class='plan-tss'>L:46</span> ＋ 騎 55m Z2 <span class='plan-tss'>L:49</span>",
-        "wed": "早上自跑：1600m×3（閾值巡航，休90s）<span class='plan-tss'>L:68</span>",
-        "thu": "單車低轉肌耐 3×10m @ 65–70rpm / 85–90% (58m) <span class='plan-tss'>L:65</span>",
-        "fri": "游 50m (2×800m 含定位) <span class='plan-tss'>L:47</span> ＋ 輕鬆跑 40m <span class='plan-tss'>L:45</span>",
-        "sat": "長騎 2h30m (65–70km，元旦連假) <span class='plan-tss'>L:150</span> ＋ 20m 轉換跑 <span class='plan-tss'>L:25</span>",
-        "sun": "長跑 100m (17km 穩定有氧) <span class='plan-tss'>L:115</span>",
-        "focus": "趁元旦連假拉出 2.5 小時長騎，週四導入低轉速肌耐力，週五升級 2×800m。"
+        "swim": 1.7, "bike": 3.4, "run": 3.2, "tss": 515,
+        "mon": "休息",
+        "tue": "🚴 單車VO2 4×3m @110–112% FTP（曲柄200–204W）<span class='plan-tss'>L:51</span> ＋ 晚 🏊 技術游 1,400m <span class='plan-tss'>L:30</span>",
+        "wed": "🏃 輕鬆跑 35m Z2 <span class='plan-tss'>L:38</span>",
+        "thu": "🏃 閾值 5×1000m @4:40–4:48/km <span class='plan-tss'>L:70</span> ＋ 晚 🏊 技術游 1,400m <span class='plan-tss'>L:30</span>",
+        "fri": "🏃 輕鬆跑 30m＋strides <span class='plan-tss'>L:36</span> ＋ 🏊 技術游 1,200m（1/1待確認）<span class='plan-tss'>L:26</span>",
+        "sat": "🚴 長騎 2h30m 含甜區 2×15m @88–90% FTP <span class='plan-tss'>L:130</span> ＋ 15m 轉換跑 <span class='plan-tss'>L:20</span>",
+        "sun": "🏃 輕鬆長跑 80m 純Z2 <span class='plan-tss'>L:85</span>",
+        "focus": "模板V（DEC-007，~515 Load）：週二單車扛VO2、週四跑閾值、週六長騎含甜區，品質間隔48h；游泳二四五技術短課。車VO2前提：12/25甜區驗證通過。"
     },
     {
         "w": "W5", "mon_date": "2027-01-04", "dates": "01/04–01/10", "phase": "P2", "phaseName": "專項高峰 I", "type": "normal",
