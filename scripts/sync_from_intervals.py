@@ -67,7 +67,7 @@ PLANNED_WEEKS = [
         "mon": "休息",
         "tue": "🚴 單車VO2 4×3m @110–112% FTP（曲柄200–204W）<span class='plan-tss'>L:51</span> ＋ 晚 🏊 技術游 1,400m <span class='plan-tss'>L:30</span>",
         "wed": "🏃 輕鬆跑 35m Z2 <span class='plan-tss'>L:38</span>",
-        "thu": "🏃 閾值 5×1000m @4:40–4:48/km <span class='plan-tss'>L:70</span> ＋ 晚 🏊 技術游 1,400m <span class='plan-tss'>L:30</span>",
+        "thu": "🏃 閾值 4×1600m @4:45–4:48/km 休90s <span class='plan-tss'>L:78</span> ＋ 晚 🏊 技術游 1,400m <span class='plan-tss'>L:30</span>",
         "fri": "🏃 輕鬆跑 30m＋strides <span class='plan-tss'>L:36</span> ＋ 🏊 技術游 1,200m（1/1待確認）<span class='plan-tss'>L:26</span>",
         "sat": "🚴 長騎 2h30m 含甜區 2×15m @88–90% FTP <span class='plan-tss'>L:130</span> ＋ 15m 轉換跑 <span class='plan-tss'>L:20</span>",
         "sun": "🏃 輕鬆長跑 80m 純Z2 <span class='plan-tss'>L:85</span>",
@@ -143,7 +143,7 @@ PLANNED_WEEKS = [
         "fri": "游 45m (1,500m 輕鬆巡航) <span class='plan-tss'>L:42</span>",
         "sat": "長騎縮短 90m (Z2 輕鬆踩) <span class='plan-tss'>L:110</span>",
         "sun": "長跑縮短 65m (輕鬆有氧) <span class='plan-tss'>L:85</span>",
-        "focus": "P3 收尾恢復週（W7–W9 → W10）！徹底恢復並替下週 2/21 12K B 賽養出新鮮雙腿。"
+        "focus": "2/11–2/12 放假安排 Big Day（選手2026-12-23指示），其後接恢復週養腿至 2/21 12K B 賽；W10 原恢復週定位待重排。"
     },
     {
         "w": "W11", "mon_date": "2027-02-15", "dates": "02/15–02/21", "phase": "P4", "phaseName": "B 級賽事週", "type": "brace",
@@ -155,7 +155,7 @@ PLANNED_WEEKS = [
         "fri": "游 45m (1,500m 輕鬆水感) <span class='plan-tss'>L:45</span>",
         "sat": "輕鬆單車 60m Z1-Z2（留腿給週日比賽）<span class='plan-tss'>L:60</span>",
         "sun": "🏁 2/21 12K 路跑 B 級賽（新鮮雙腿全力驗收！）<span class='plan-tss'>L:130</span>",
-        "focus": "進入 P4 賽事與模擬期！W10 剛恢復完、週六主動保腿，2/21 12K B 賽全力驗收！"
+        "focus": "Big Day 後恢復週＋2/21 12K B 賽全力驗收（選手2026-12-23指示，細節待排）。"
     },
     {
         "w": "W12", "mon_date": "2027-02-22", "dates": "02/22–02/28", "phase": "P4", "phaseName": "113 終極模擬", "type": "normal",

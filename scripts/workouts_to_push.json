@@ -147,9 +147,9 @@
   "type": "Run",
   "indoor": false,
   "start_date_local": "2026-12-31T06:00:00",
-  "name": "W4 閾值 5x1000m",
-  "description": "熱身15m+漸加速\n主課 5x1000m @4:40-4:48/km（依12/23校準），休75-90s慢跑\n緩和10m\n停損：腳踝>2/10或步態改變即停",
-  "moving_time": 3300
+  "name": "W4 閾值 4x1600m @4:45-4:48",
+  "description": "熱身15m+漸加速\n主課 4x1600m @4:45-4:48/km，休90s慢跑（守滿90s）\n緩和10m\n停損：腳踝>2/10或步態改變即停",
+  "moving_time": 3900
  },
  {
   "external_id": "kacaw-2026-12-31-swim-tech",
