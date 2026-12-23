@@ -55,7 +55,7 @@ PLANNED_WEEKS = [
         "mon": "🏃 輕鬆跑 28m（6:10–6:30/km＋末段 2×15s 微順跑檢核腳踝）<span class='plan-tss'>L:24</span>",
         "tue": "🚴 Z2＋雙錄階梯 55m（ERG 100/130/160W 各5m）<span class='plan-tss'>L:41</span> ＋ 🏊 CSS驗證 6×200m @4:54 休25s（1,900m）<span class='plan-tss'>L:48</span>",
         "wed": "🏃 閾值 6×1000m @4:45–4:50/km（休90s慢跑，第一趟壓4:50）<span class='plan-tss'>L:70</span>",
-        "thu": "🚴 簡單騎恢復轉腿 45m <span class='plan-tss'>L:26</span> ＋ 🏊 技術游 1,400m（握拳＋單臂）<span class='plan-tss'>L:29</span>",
+        "thu": "🚴 低Z3騎 60m 3×5m @76–80% FTP（取消游泳，三方版）<span class='plan-tss'>L:43</span>",
         "fri": "🚴 甜區驗證 90m：3×10m @88–90% FTP（曲柄160–164W）＋Z2延伸 <span class='plan-tss'>L:81</span>（休假不游泳）",
         "sat": "🏃 輕鬆跑 10–12km 上限70m（5:55–6:15/km）<span class='plan-tss'>L:62</span>",
         "sun": "🚴 長騎 2h15m Z2（曲柄118–131W，碳水50–60g/h，無轉換跑）<span class='plan-tss'>L:98</span>",
