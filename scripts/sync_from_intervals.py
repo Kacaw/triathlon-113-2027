@@ -58,14 +58,14 @@ PLANNED_WEEKS = [
         "thu": "🚴 低Z3騎 60m 3×5m @76–80% FTP（取消游泳，三方版）<span class='plan-tss'>L:43</span>",
         "fri": "🚴 甜區驗證 90m：3×10m @88–90% FTP（曲柄160–164W）＋Z2延伸 <span class='plan-tss'>L:81</span>（休假不游泳）",
         "sat": "🏃 輕鬆跑 10–12km 上限70m（5:55–6:15/km）<span class='plan-tss'>L:62</span>",
-        "sun": "🚴 長騎 2h15m Z2（曲柄118–131W，碳水50–60g/h，無轉換跑）<span class='plan-tss'>L:98</span>",
+        "sun": "🚴 結構化長騎 2h15m 起伏段3×6m@80%＋末段低甜區 <span class='plan-tss'>L:105</span>",
         "focus": "驗證週（~490 Load，DEC-006/007）！週二 CSS 6×200m 驗證通過（平均4:52，CSS維持2:27）、週三改閾值 6×1000m（單車扛VO2、跑步練閾值）、週五甜區驗證 FTP 182W；W4 模板V約515／W5 約555／W6 減量約380。"
     },
     {
         "w": "W4", "mon_date": "2026-12-28", "dates": "12/28–01/03", "phase": "P2", "phaseName": "專項建構 I", "type": "normal",
         "swim": 1.7, "bike": 3.4, "run": 3.2, "tss": 515,
         "mon": "休息",
-        "tue": "🚴 單車VO2 4×3m @110–112% FTP（曲柄200–204W）<span class='plan-tss'>L:51</span> ＋ 晚 🏊 技術游 1,400m <span class='plan-tss'>L:30</span>",
+        "tue": "🚴 單車VO2 5×3m @110–112% FTP（曲柄200–204W）<span class='plan-tss'>L:51</span> ＋ 晚 🏊 技術游 1,400m <span class='plan-tss'>L:30</span>",
         "wed": "🏃 輕鬆跑 35m Z2 <span class='plan-tss'>L:38</span>",
         "thu": "🏃 閾值 4×1600m @4:45–4:48/km 休90s <span class='plan-tss'>L:78</span> ＋ 晚 🏊 技術游 1,400m <span class='plan-tss'>L:30</span>",
         "fri": "🏃 輕鬆跑 30m＋strides <span class='plan-tss'>L:36</span> ＋ 🏊 技術游 1,200m（1/1待確認）<span class='plan-tss'>L:26</span>",
