@@ -57,8 +57,8 @@ PLANNED_WEEKS = [
         "wed": "🏃 閾值 6×1000m @4:45–4:50/km（休90s慢跑，第一趟壓4:50）<span class='plan-tss'>L:70</span>",
         "thu": "🚴 低Z3騎 60m 3×5m @76–80% FTP（取消游泳，三方版）<span class='plan-tss'>L:43</span>",
         "fri": "🚴 甜區驗證 90m：3×10m @88–90% FTP（曲柄160–164W）＋Z2延伸 <span class='plan-tss'>L:81</span>（休假不游泳）",
-        "sat": "🏃 輕鬆跑 10–12km 上限70m（5:55–6:15/km）<span class='plan-tss'>L:62</span>",
-        "sun": "🚴 結構化長騎 2h15m 起伏段3×6m@80%＋末段低甜區 <span class='plan-tss'>L:105</span>",
+        "sat": "🚴 結構化長騎 2h15m 起伏段3×6m@80%＋末段低甜區 <span class='plan-tss'>L:105</span>",
+        "sun": "🏃 輕鬆跑 10–12km 上限70m（長騎隔天守輕鬆端）<span class='plan-tss'>L:66</span>",
         "focus": "驗證週（~490 Load，DEC-006/007）！週二 CSS 6×200m 驗證通過（平均4:52，CSS維持2:27）、週三改閾值 6×1000m（單車扛VO2、跑步練閾值）、週五甜區驗證 FTP 182W；W4 模板V約515／W5 約555／W6 減量約380。"
     },
     {
