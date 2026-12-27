@@ -68,7 +68,7 @@ PLANNED_WEEKS = [
         "tue": "🚴 單車VO2 5×3m @110–112% FTP（曲柄200–204W）<span class='plan-tss'>L:51</span> ＋ 晚 🏊 技術游 1,400m <span class='plan-tss'>L:30</span>",
         "wed": "🏃 輕鬆跑 35m Z2 <span class='plan-tss'>L:38</span>",
         "thu": "🏃 閾值 4×1600m @4:45–4:48/km 休90s <span class='plan-tss'>L:78</span> ＋ 晚 🏊 技術游 1,400m <span class='plan-tss'>L:30</span>",
-        "fri": "🏃 輕鬆跑 30m＋strides <span class='plan-tss'>L:36</span> ＋ 🏊 技術游 1,200m（1/1待確認）<span class='plan-tss'>L:26</span>",
+        "fri": "🏃 輕鬆跑 30m＋strides <span class='plan-tss'>L:29</span>（1/1游泳取消）",
         "sat": "🚴 長騎 2h30m 含甜區 2×15m @88–90% FTP <span class='plan-tss'>L:130</span> ＋ 15m 轉換跑 <span class='plan-tss'>L:20</span>",
         "sun": "🏃 輕鬆長跑 80m 純Z2 <span class='plan-tss'>L:85</span>",
         "focus": "模板V（DEC-007，~515 Load）：週二單車扛VO2、週四跑閾值、週六長騎含甜區，品質間隔48h；游泳二四五技術短課。車VO2前提：12/25甜區驗證通過。"
